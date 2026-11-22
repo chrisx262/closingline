@@ -24,3 +24,10 @@ checked_at_utc,season,week,kind,team,player,status,starter,note
 2026-11-15T20:09Z,2026,10,range,SF,C.McCaffrey,confirmed,,"active, starting"
 2026-11-16T00:10Z,2026,10,pick,PIT,Jaylen Warren,confirmed,,"active, starting"
 2026-11-16T00:10Z,2026,10,range,PIT,J.Warren,confirmed,,"active, starting"
+2026-11-22T16:45Z,2026,11,pick,DAL,Dak Prescott,confirmed,,"active, starting"
+2026-11-22T16:45Z,2026,11,range,DAL,D.Prescott,confirmed,,"active, starting"
+2026-11-22T16:45Z,2026,11,range,TEN,C.Ward,confirmed,,"active, starting"
+2026-11-22T16:45Z,2026,11,range,TEN,T.Pollard,confirmed,,"active, starting"
+2026-11-22T16:45Z,2026,11,range,KC,P.Mahomes,confirmed,,"active, starting"
+2026-11-22T16:45Z,2026,11,range,KC,K.Walker,OUT,Emmett Johnson,replaced by E.Johnson (1 starts)
+2026-11-22T16:45Z,2026,11,range,PHI,J.Milton,confirmed,,"active, starting"
