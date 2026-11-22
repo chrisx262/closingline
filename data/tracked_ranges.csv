@@ -35,8 +35,8 @@ logged_at_utc,season,week,list,pos,player,team,opp,games,floor,typical,ceiling,d
 2026-11-19T07:13Z,2026,11,ours,QB,P.Mahomes,KC,ARI,9,165,263,382,175,297,324,inside,247,249.5,+16,,
 2026-11-19T07:13Z,2026,11,eric,RB,K.Walker,KC,ARI,8,36,110,177,43,151,,void,82,,+16,,
 2026-11-19T07:13Z,2026,11,eric,QB,J.Milton,PHI,PIT,1,169,169,169,143,409,141,below,212,185.5,-4.5,OVER 185.5 yds,
-2026-11-19T07:13Z,2026,11,both,RB,O.Hampton,LAC,NYJ,6,33,63,105,36,157,,,72,62.5,+3,,
-2026-11-19T07:13Z,2026,11,ours,QB,G.Smith,NYJ,LAC,10,119,223,321,123,384,,,231,217.5,-3,OVER 217.5 yds,Questionable
+2026-11-19T07:13Z,2026,11,both,RB,O.Hampton,LAC,NYJ,6,33,63,105,36,157,89,inside,72,62.5,+3,,
+2026-11-19T07:13Z,2026,11,ours,QB,G.Smith,NYJ,LAC,10,119,223,321,123,384,176,inside,231,217.5,-3,OVER 217.5 yds,Questionable
 2026-11-19T07:13Z,2026,11,ours,QB,B.Nix,DEN,LV,9,107,191,288,192,374,,,215,214.5,+10,OVER 214.5 yds; UNDER 32.5 att (proj 29.4),
 2026-11-19T07:13Z,2026,11,both,RB,J.Coleman,DEN,LV,2,41,49,57,36,177,,,75,67.5,+10,,
 2026-11-19T07:13Z,2026,11,ours,RB,A.Jeanty,LV,DEN,6,22,47,102,33,173,,,65,33.5,-10,no bet - underdog; book line says backup,
