@@ -31,3 +31,7 @@ checked_at_utc,season,week,kind,team,player,status,starter,note
 2026-11-22T16:45Z,2026,11,range,KC,P.Mahomes,confirmed,,"active, starting"
 2026-11-22T16:45Z,2026,11,range,KC,K.Walker,OUT,Emmett Johnson,replaced by E.Johnson (1 starts)
 2026-11-22T16:45Z,2026,11,range,PHI,J.Milton,confirmed,,"active, starting"
+2026-11-22T16:56Z,2026,11,range,BUF,J.Allen,confirmed,,"active, starting"
+2026-11-22T16:56Z,2026,11,range,MIA,K.McCord,confirmed,,"active, starting"
+2026-11-22T16:56Z,2026,11,range,CHI,D.Swift,confirmed,,"active, starting"
+2026-11-22T16:56Z,2026,11,range,TB,B.Mayfield,confirmed,,"active, starting"
