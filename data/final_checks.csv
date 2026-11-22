@@ -37,3 +37,7 @@ checked_at_utc,season,week,kind,team,player,status,starter,note
 2026-11-22T16:56Z,2026,11,range,TB,B.Mayfield,confirmed,,"active, starting"
 2026-11-22T19:49Z,2026,11,range,LAC,O.Hampton,confirmed,,"active, starting"
 2026-11-22T19:49Z,2026,11,range,NYJ,G.Smith,confirmed,,"active, starting"
+2026-11-22T20:10Z,2026,11,pick,DEN,Bo Nix,confirmed,,"active, starting"
+2026-11-22T20:10Z,2026,11,range,DEN,B.Nix,confirmed,,"active, starting"
+2026-11-22T20:10Z,2026,11,range,DEN,J.Coleman,confirmed,,"active, starting"
+2026-11-22T20:10Z,2026,11,range,LV,A.Jeanty,confirmed,,"active, starting"
