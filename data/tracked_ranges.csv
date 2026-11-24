@@ -40,6 +40,6 @@ logged_at_utc,season,week,list,pos,player,team,opp,games,floor,typical,ceiling,d
 2026-11-19T07:13Z,2026,11,ours,QB,B.Nix,DEN,LV,9,107,191,288,192,374,225,inside,215,214.5,+10,OVER 214.5 yds; UNDER 32.5 att (proj 29.4),
 2026-11-19T07:13Z,2026,11,both,RB,J.Coleman,DEN,LV,2,41,49,57,36,177,111,above,75,67.5,+10,,
 2026-11-19T07:13Z,2026,11,ours,RB,A.Jeanty,LV,DEN,6,22,47,102,33,173,79,inside,65,33.5,-10,no bet - underdog; book line says backup,
-2026-11-19T07:13Z,2026,11,ours,RB,R.White,WAS,CIN,2,47,51,55,45,127,,,78,,-6.5,,
-2026-11-19T07:13Z,2026,11,eric,QB,J.Burrow,CIN,WAS,9,190,306,462,143,379,,,282,305.5,+6.5,UNDER 38.5 att (proj 33.1),
+2026-11-19T07:13Z,2026,11,ours,RB,R.White,WAS,CIN,2,47,51,55,45,127,,void,78,,-6.5,,
+2026-11-19T07:13Z,2026,11,eric,QB,J.Burrow,CIN,WAS,9,190,306,462,143,379,300,inside,282,305.5,+6.5,UNDER 38.5 att (proj 33.1),
 2026-11-22T16:45Z,2026,11,eric,RB,E.Johnson,KC,ARI,1,101,101,101,43,151,105,above,,,,,
