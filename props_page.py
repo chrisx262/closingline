@@ -49,6 +49,8 @@ table.pp td.n{text-align:right;font-variant-numeric:tabular-nums}
 .fin{font-size:.6rem;font-weight:800;color:var(--dim)}.fin.ok{color:var(--up)}
 .fin.bad,.fin.warn{color:var(--down)}
 .pnote{color:var(--dim);font-size:.68rem;line-height:1.6;max-width:72ch}
+.gday{margin-bottom:14px}.gday .bad{color:var(--down)}
+tr.callrow td{background:rgba(46,204,113,.07)}
 </style>
 """
 
@@ -63,6 +65,15 @@ CONTENT = """
 
 <section>
   <div class="pstat" id="pstat"></div>
+  <h2>Game <em>day</em></h2>
+  <p class="pnote">Runs by itself 90 minutes before each kickoff, when the inactives come out:
+  inactive players are dropped, then weather (open-air stadiums only), the game total and every
+  QB, RB, WR and TE line. Floor / typical / ceiling = his lowest, trimmed-average and highest
+  game this season. OVER = typical at or above the line and over it in 60%+ of his games, with
+  QB and outside-WR overs skipped in rain, wind 15+ mph or snow and in games with a total of
+  40.5 or less, and RB rushing overs only for the favored team. Receivers and these rules are
+  untested &mdash; small stakes. Results fill in after each game.</p>
+  <div id="pgameday"></div>
   <h2>This week's <em>picks</em></h2>
   <div id="ppicks"></div>
   <h2>Projections, floor &amp; <em>ceiling</em></h2>
@@ -116,7 +127,45 @@ function finTxt(f){
     esc(f.status==='confirmed'?'active, starting':f.status+' &ndash; '+f.note)+'</span>';
 }
 
+var GSTAT={pass_yds:'pass yds',pass_attempts:'pass att',rush_yds:'rush yds',rec_yds:'rec yds'};
+function renderGameDay(games){
+  var el=document.getElementById('pgameday');
+  if(!games||!games.length){el.innerHTML='<div class="empty">Nothing yet &mdash; each game appears '+
+    'here 90 minutes before kickoff.</div>';return;}
+  el.innerHTML=games.map(function(c){
+    var k=new Date(c.kick), w=c.weather||{};
+    var head='<h3>'+esc(c.game)+' &middot; '+k.toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})+
+      '</h3><div class="basis">'+(w.bad?'<b class="bad">&#9888; bad weather</b> ':'')+esc(w.text)+
+      ' &middot; total '+esc(c.total==null?'n/a':c.total)+
+      (c.out&&c.out.length?' &middot; out: '+esc(c.out.join(', ')):'')+'</div>';
+    var calls=c.rows.filter(function(r){return r.call==='OVER'||r.call==='UNDER';});
+    function res(r){
+      if(r.actual===null||r.actual===undefined)return c.graded?'<span class="res pend">no stats</span>':'';
+      var won=r.call==='UNDER'?r.actual<r.line:r.actual>r.line;
+      return '<b>'+esc(r.actual)+'</b>'+(r.call==='OVER'||r.call==='UNDER'?
+        ' <span class="'+(won?'hit':'miss')+'">'+(won?'&#10003;':'&#10007;')+'</span>':'');
+    }
+    var t='<table class="pp"><tr><th>Player</th><th>Stat</th><th class="n">Line</th>'+
+      '<th class="n">Floor</th><th class="n">Typ</th><th class="n">Ceil</th><th class="n">Over</th>'+
+      '<th>Call</th><th>Result</th></tr>';
+    c.rows.forEach(function(r){
+      var cl=r.call==='OVER'||r.call==='UNDER';
+      t+='<tr'+(cl?' class="callrow"':'')+'><td><b>'+esc(r.player)+'</b><br><span style="color:var(--dim);font-size:.66rem">'+
+        esc(r.pos)+' &middot; '+esc(r.team)+' &middot; '+esc(r.n)+' games &middot; last 3: '+esc((r.last3||[]).join(', '))+
+        '</span></td><td>'+esc(GSTAT[r.stat]||r.stat)+'</td><td class="n">'+esc(r.line)+'</td>'+
+        '<td class="n">'+esc(r.floor)+'</td><td class="n">'+esc(Math.round(r.typical))+'</td>'+
+        '<td class="n">'+esc(r.ceiling)+'</td><td class="n">'+esc(r.over)+'/'+esc(r.n)+'</td>'+
+        '<td>'+(r.call?'<span class="'+(cl?'lean':'fin warn')+'">'+esc(r.call+(cl?' '+r.line:''))+'</span><br>':'')+
+        '<span style="color:var(--dim);font-size:.64rem">'+esc(r.why||'')+'</span></td><td>'+res(r)+'</td></tr>';
+    });
+    return '<div class="dbox gday">'+head+'<p class="pnote">'+(calls.length?'<b>Calls:</b> '+calls.map(function(r){
+      return esc(r.player+' '+r.call.toLowerCase()+' '+r.line+' '+(GSTAT[r.stat]||r.stat));}).join(' &middot; '):
+      'No calls in this game.')+'</p><div class="pscroll">'+t+'</table></div></div>';
+  }).join('');
+}
+
 function renderProps(d){
+  renderGameDay(d.game_day);
   document.getElementById('pweek').innerHTML=
     'Season <b>'+esc(d.season)+'</b> &middot; Week <b>'+esc(d.week)+'</b>'+
     ' &middot; defenses ranked through week '+esc(d.through_week);

@@ -276,6 +276,24 @@ check("props board serves defense form (blitz, 4-man yds/att, last 3)",
       all({"ypa", "ypa_last3", "blitz", "four_ypa"} <= set(x)
           for x in _pb.get("defense_stats", {}).values()) and _pb.get("defense_stats"))
 check("props page renders the defense form table", 'id="pform"' in c.get("/props").text)
+check("props page has the game-day section", 'id="pgameday"' in c.get("/props").text)
+check("props board returns a game_day list", isinstance(_pb.get("game_day"), list))
+import importlib.util as _ilu
+_gs = _ilu.spec_from_file_location("game_day", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts", "game_day.py"))
+_gd = _ilu.module_from_spec(_gs); _gs.loader.exec_module(_gd)
+_row = lambda **k: {"n": 8, "typical": 60.0, "line": 50.5, "over_rate": 0.75, "over": 6, **k}
+_wx_bad, _wx_ok = {"bad": True}, {"bad": False}
+check("game day: WR over blocked in bad weather", _gd.call("rec_yds", "WR", _row(), _wx_bad, 47.5, 3, None, False)[0] == "")
+check("game day: TE over survives bad weather", _gd.call("rec_yds", "TE", _row(), _wx_bad, 47.5, 3, None, False)[0] == "OVER")
+check("game day: QB over blocked by a low total", _gd.call("pass_yds", "QB", _row(line=200.5, typical=240), _wx_ok, 38.5, 3, None, False)[0] == "")
+check("game day: RB rushing over needs the team favored",
+      _gd.call("rush_yds", "RB", _row(), _wx_ok, 47.5, -3, None, False)[0] == "watch" and
+      _gd.call("rush_yds", "RB", _row(), _wx_ok, 47.5, 3, None, False)[0] == "OVER")
+check("game day: 1-2 game players get no call", _gd.call("rec_yds", "WR", _row(n=2), _wx_ok, 47.5, 3, None, False)[0] == "")
+check("game day: attempts under only when favored vs a worst-8 D with a 3+ gap",
+      _gd.call("pass_attempts", "QB", _row(), _wx_ok, 47.5, 3, 3.5, True)[0] == "UNDER" and
+      _gd.call("pass_attempts", "QB", _row(), _wx_ok, 47.5, 3, 2.0, True)[0] == "" and
+      _gd.call("pass_attempts", "QB", _row(), _wx_ok, 47.5, -3, 3.5, True)[0] == "watch")
 check("props picks and ranges carry their 90-minute final check (or null)",
       all("final" in r for r in _pb["picks"] + _pb["ranges"]))
 check("grader matches pbp short names to ESPN full names",

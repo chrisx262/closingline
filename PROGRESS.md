@@ -769,3 +769,13 @@ pushing to GitHub does NOT deploy. Ship with `railway up --detach` from
   data/backups/split_prices_before_2026-11-14.txt. Re-run finds 0. Survivor
   board scan: no implausible win probs left. 8 picks touched (listed in the
   backup file) left as recorded — owner decision pending.
+
+## 2026-11-29 — Game-day report (props)
+- New scripts/game_day.py, launchd com.closingline.gameday (every 10 min). 90 min before each
+  kickoff (once inactives post, or at 60 min): drops inactives, pulls weather (Open-Meteo,
+  open-air stadiums only), game total (ESPN), and every QB/RB/WR/TE yardage + QB attempts line;
+  floor / typical / ceiling per player; calls by the rules from graded weeks (weather, low total,
+  RB favored only, 3+ games, attempts-under tested rule). Writes data/game_day.json, publishes,
+  and fills actuals after each game. Shown in the new "Game day" section on /props.
+- Receiver calls and the weather/total filters are untested; labeled small stakes on the page.
+- Week 12 first look written (props_week --week 12 --write).

@@ -1565,8 +1565,15 @@ def props_board():
     zones = {"graded": len(graded),
              "floor": sum(1 for r in graded if r["hit_floor"]),
              "typical": sum(1 for r in graded if r["hit_typical"])}
+    # game-day report (scripts/game_day.py): written 90 minutes before each kickoff
+    try:
+        gd = _json.load(open(os.path.join(base, "game_day.json")))
+        game_day = gd["games"] if (gd.get("season"), gd.get("week")) == \
+            (board.get("season"), board.get("week")) else []
+    except FileNotFoundError:
+        game_day = []
     return {**board, "picks": picks, "record": record,
-            "ranges": ranges, "range_zones": zones,
+            "ranges": ranges, "range_zones": zones, "game_day": game_day,
             "note": ("Logged before kickoff and never edited. Small samples: "
                      "a lead is not proven until it wins live.")}
 
