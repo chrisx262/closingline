@@ -56,3 +56,6 @@ checked_at_utc,season,week,kind,team,player,status,starter,note
 2026-11-29T20:04Z,2026,12,range,ARI,J.Johnson,confirmed,,"active, starting"
 2026-11-29T20:04Z,2026,12,range,WAS,J.Daniels,confirmed,,"active, starting"
 2026-11-29T20:04Z,2026,12,range,WAS,J.Croskey-Merritt,confirmed,,"active, starting"
+2026-11-30T00:07Z,2026,12,range,CLE,D.Watson,confirmed,,"active, starting"
+2026-11-30T00:07Z,2026,12,range,CLE,Q.Judkins,confirmed,,"active, starting"
+2026-11-30T00:07Z,2026,12,range,LV,A.Jeanty,confirmed,,"active, starting"
