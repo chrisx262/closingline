@@ -1572,7 +1572,12 @@ def props_board():
             (board.get("season"), board.get("week")) else []
     except FileNotFoundError:
         game_day = []
-    return {**board, "picks": picks, "record": record,
+    # the day's 4 best bets, picked by game_day.py from the tested rules
+    try:
+        best4 = list(_csv.DictReader(open(os.path.join(base, "best4.csv"))))
+    except FileNotFoundError:
+        best4 = []
+    return {**board, "best4": best4, "best4_record": rec(best4), "picks": picks, "record": record,
             "ranges": ranges, "range_zones": zones, "game_day": game_day,
             "note": ("Logged before kickoff and never edited. Small samples: "
                      "a lead is not proven until it wins live.")}

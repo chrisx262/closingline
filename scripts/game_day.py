@@ -64,6 +64,12 @@ MARKETS = [("player_pass_yds", "pass_yds"), ("player_pass_attempts", "pass_attem
 VOL = {"pass_yds": ("att", 15), "pass_attempts": ("att", 15),
        "rush_yds": ("car", 5), "rec_yds": ("tgt", 2)}
 LOW_TOTAL = 40.5
+# Chris, 2026-11-29 after week 12 went 18-18: fewer, stronger calls
+MIN_RATE = 0.7          # over the line in 70%+ of his games
+MIN_LINE = 15           # no tiny lines (0.5-14.5 yds) -- noise
+BEST = os.path.join(ROOT, "data", "best4.csv")
+BEST_FIELDS = ["logged_at_utc", "season", "week", "day", "event", "player", "pos", "team",
+               "opp", "stat", "side", "line", "price", "why", "status", "result", "actual"]
 WINDOW, LATE = fc.WINDOW, fc.LATE
 
 
@@ -169,7 +175,11 @@ def call(stat, pos, row, wx, total, fav, att_line_gap, worst_opp):
                 return "UNDER", "favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)"
             return "watch", "underdog - trailing teams keep throwing"
         return "", ""
-    if typ < line or rate < 0.6:
+    if line < MIN_LINE:
+        return "", "line too small"
+    if pos == "RB" and stat == "rec_yds":
+        return "", ""
+    if typ < line or rate < MIN_RATE:
         return "", ""
     low = total is not None and float(total) <= LOW_TOTAL
     if pos == "RB" or stat == "rush_yds":
@@ -220,7 +230,7 @@ def build_card(g, season, week, pbp_logs, pos_of, spreads, lists, att_proj):
                 continue                    # QB scramble yards: not something we bet
             v = [pbp_logs[k][stat] for k in keys]
             row = {"player": player, "pos": pos, "team": team, "opp": opp, "stat": stat,
-                   "line": ln[0], "over_price": ln[1], "n": len(v),
+                   "line": ln[0], "over_price": ln[1], "under_price": ln[2], "n": len(v),
                    "floor": round(min(v)), "typical": round(trim(v), 1), "ceiling": round(max(v)),
                    "last3": [round(x) for x in v[-3:]], "over": sum(x > ln[0] for x in v),
                    "over_rate": round(sum(x > ln[0] for x in v) / len(v), 2), "actual": None}
@@ -238,6 +248,78 @@ def build_card(g, season, week, pbp_logs, pos_of, spreads, lists, att_proj):
             "checked_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")}
 
 
+def first_look(season, week):
+    """This week's projections vs the worst 8 (systems/props_week.py rows)."""
+    path = os.path.join(ROOT, "data", "tracked_ranges.csv")
+    rows = list(csv.DictReader(open(path))) if os.path.exists(path) else []
+    return [r for r in rows if r["season"] == str(season) and r["week"] == str(week)
+            and r["zone"] != "void" and r.get("proj")]
+
+
+def candidates(card, proj_rows):
+    """Best-4 candidates from the TESTED rules only, best first:
+      2.x  QB attempts UNDER: favored vs a worst-8 pass D, line 3+ above (16-5)
+      1.x  RB rushing OVER vs a worst-8 run D: projection 10+ over the line and
+           his team favored (21-10)
+      0.x  QB passing OVER vs a worst-8 pass D: projection 10+ over the line,
+           not in bad weather or a low total (projection-based, not proven)
+    Receiver calls stay on the card but never make the best 4: replaying week 12,
+    stricter receiver filters went 2-6."""
+    wx, total = card["weather"], card["total"]
+    low = total is not None and float(total) <= LOW_TOTAL
+    out = []
+    for r in card["rows"]:
+        if r["call"] == "UNDER":
+            out.append((2.0 + (r["line"] - r["typical"]) / 100, r, r["why"])); continue
+        if r["stat"] not in ("rush_yds", "pass_yds"):
+            continue
+        pos = "RB" if r["stat"] == "rush_yds" else "QB"
+        fl = next((x for x in proj_rows if x["pos"] == pos and x["team"] == r["team"]
+                   and gp.same(r["player"], x["player"])), None)
+        if not fl:
+            continue
+        gap = float(fl["proj"]) - r["line"]
+        if gap < 10:
+            continue
+        if pos == "RB" and r.get("fav_by", 0) > 0:
+            out.append((1.0 + gap / 1000, r, f"projection {fl['proj']} vs line {r['line']:g}, "
+                        "favored, worst-8 run D (tested 21-10)"))
+        elif pos == "QB" and not low and not wx["bad"]:
+            out.append((gap / 1000, r, f"projection {fl['proj']} vs line {r['line']:g}, "
+                        "worst-8 pass D"))
+    return out
+
+
+def pick_best(cards, proj_rows, n=4):
+    """Up to n bets across the day's games from candidates(); one per player, two
+    per game at most (bets in one game rise and fall together)."""
+    calls = sorted(((sc, c["id"], dict(r, why=why)) for c in cards
+                    for sc, r, why in candidates(c, proj_rows)), key=lambda x: -x[0])
+    out, per_game, seen = [], defaultdict(int), set()
+    for _, gid, r in calls:
+        if r["player"] in seen or per_game[gid] >= 2:
+            continue
+        out.append((gid, r)); seen.add(r["player"]); per_game[gid] += 1
+        if len(out) == n:
+            break
+    return out
+
+
+def et_day(kick):
+    return (kick - timedelta(hours=5)).strftime("%Y-%m-%d")
+
+
+def read_best():
+    return list(csv.DictReader(open(BEST))) if os.path.exists(BEST) else []
+
+
+def write_best(rows):
+    with open(BEST, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=BEST_FIELDS)
+        w.writeheader()
+        w.writerows(rows)
+
+
 def grade(card):
     b = gp.box(card["id"])
     for r in card["rows"]:
@@ -246,15 +328,67 @@ def grade(card):
     card["graded"] = True
 
 
+def current_week(season):
+    r = requests.get(f"{gp.ESPN}/scoreboard", timeout=30).json()
+    return r.get("week", {}).get("number")
+
+
 def main(now, only=None):
     board = json.load(open(pw.BOARD))
     season, week = board["season"], board["week"]
+    cur = current_week(season)
+    if cur and cur > week:
+        # new week: rebuild the first look (worst-8 lists, floor/ceiling rows)
+        p = subprocess.run([sys.executable, os.path.join(ROOT, "systems", "props_week.py"),
+                            fc.pbp_path(season), "--week", str(cur), "--write"],
+                           cwd=ROOT, capture_output=True, text=True)
+        log(f"first look week {cur}: {p.returncode} {p.stderr.strip()[-200:]}")
+        board = json.load(open(pw.BOARD))
+        week = board["week"]
     data = json.load(open(OUT)) if os.path.exists(OUT) else {}
     if (data.get("season"), data.get("week")) != (season, week):
         data = {"season": season, "week": week, "games": []}
     have = {c["id"]: c for c in data["games"]}
     changed, setup = False, None
-    for g in scoreboard(season, week):
+    best = read_best()
+    sched = scoreboard(season, week)
+
+    def ready():
+        nonlocal setup
+        if setup is None:
+            pbp = fc.pbp_path(season)
+            lists = board["defenses"]["pass"]
+            qb = {k: v for k, v in pw.pb.load(pbp).items() if k[0] < week}
+            att_proj = {}
+            for n in ("ours", "eric"):
+                att = sorted(v[0] for k, v in qb.items()
+                             if v[0] >= pw.pb.MIN_ATT and k[4] in lists[n])
+                att_proj[n] = sum(att[1:-1]) / len(att[1:-1])
+            setup = (logs(pbp, week), positions(season), pw.odds_events(), lists, att_proj)
+        return setup
+
+    # grade the best 4 once their games are final
+    finals = {g["id"] for g in sched if g["final"]}
+    boxes = {}
+    for b in best:
+        if b["result"] or b["event"] not in finals or b["status"] == "OUT":
+            if b["status"] == "OUT" and not b["result"]:
+                b["result"] = "void"; changed = True
+            continue
+        boxes.setdefault(b["event"], gp.box(b["event"]))
+        vals = boxes[b["event"]].get((b["team"], b["stat"]), {})
+        a = next((v for nm, v in vals.items() if gp.same(nm, b["player"])), None)
+        if a is None:
+            b["result"], b["actual"] = "void", ""
+        else:
+            ln = float(b["line"])
+            b["actual"] = f"{a:g}"
+            b["result"] = "push" if a == ln else (
+                "win" if (a > ln) == (b["side"] == "Over") else "loss")
+        changed = True
+        log(f"best 4 {b['player']}: {b['actual'] or '-'} -> {b['result']}")
+
+    for g in sched:
         card = have.get(g["id"])
         if card and not card["graded"] and g["final"]:
             grade(card); changed = True
@@ -267,17 +401,30 @@ def main(now, only=None):
         if not only and not all(posted.get(t, (0, False))[1] for t in g["teams"]) \
                 and now < g["kick"] - LATE:
             log(f"{g['name']}: inactives not posted yet"); continue
-        if setup is None:
-            pbp = fc.pbp_path(season)
-            lists = board["defenses"]["pass"]
-            qb = {k: v for k, v in pw.pb.load(pbp).items() if k[0] < week}
-            att_proj = {}
-            for n in ("ours", "eric"):
-                att = sorted(v[0] for k, v in qb.items()
-                             if v[0] >= pw.pb.MIN_ATT and k[4] in lists[n])
-                att_proj[n] = sum(att[1:-1]) / len(att[1:-1])
-            setup = (logs(pbp, week), positions(season), pw.odds_events(), lists, att_proj)
-        card = build_card(g, season, week, *setup)
+        card = build_card(g, season, week, *ready())
+        day = et_day(g["kick"])
+        if not any(b["day"] == day for b in best):
+            # first window of the day: pick the day's best 4 from every game still
+            # to come today (later games use the injury report; their own 90-minute
+            # check marks a pick OUT if he is inactive)
+            later = [x for x in sched if x["state"] == "pre" and x["id"] != g["id"]
+                     and et_day(x["kick"]) == day]
+            pool = [card] + [build_card(x, season, week, *ready()) for x in later]
+            stamp = now.strftime("%Y-%m-%dT%H:%MZ")
+            for gid, r in pick_best(pool, first_look(season, week)):
+                best.append({"logged_at_utc": stamp, "season": season, "week": week,
+                             "day": day, "event": gid, "player": r["player"], "pos": r["pos"],
+                             "team": r["team"], "opp": r["opp"], "stat": r["stat"],
+                             "side": "Under" if r["call"] == "UNDER" else "Over",
+                             # rows reaching here are UNDER calls or projection overs
+                             "line": r["line"], "price": r.get("under_price", "") if r["call"] == "UNDER"
+                             else r["over_price"], "why": r["why"], "status": "", "result": "", "actual": ""})
+                log(f"best 4 ({day}): {r['player']} {r['line']} {r['stat']} - {r['why']}")
+            changed = True
+        for b in best:
+            if b["event"] == g["id"] and not b["status"]:
+                gone = any(gp.same(o, b["player"]) for o in card["out"])
+                b["status"] = "OUT" if gone else "confirmed"
         data["games"].append(card); changed = True
         log(f"{g['name']}: {len(card['rows'])} lines, "
             f"{sum(1 for r in card['rows'] if r['call'] in ('OVER', 'UNDER'))} calls, "
@@ -285,6 +432,7 @@ def main(now, only=None):
     if changed:
         data["games"].sort(key=lambda c: c["kick"])
         json.dump(data, open(OUT, "w"), indent=1)
+        write_best(best)
     return changed
 
 
@@ -297,7 +445,8 @@ def publish():
             time.sleep(20)
         log(f"$ {' '.join(cmd[:3])} -> {p.returncode} {p.stderr.strip()[-200:]}")
         return p.returncode == 0
-    run("git", "add", "data/game_day.json")
+    run("git", "add", "data/game_day.json", "data/best4.csv", "data/props_board.json",
+        "data/tracked_ranges.csv")
     if not run("git", "commit", "-m", "Game-day report\n\n"
                "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"):
         return

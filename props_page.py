@@ -69,10 +69,17 @@ CONTENT = """
   <p class="pnote">Runs by itself 90 minutes before each kickoff, when the inactives come out:
   inactive players are dropped, then weather (open-air stadiums only), the game total and every
   QB, RB, WR and TE line. Floor / typical / ceiling = his lowest, trimmed-average and highest
-  game this season. OVER = typical at or above the line and over it in 60%+ of his games, with
+  game this season. OVER = typical at or above the line and over it in 70%+ of his games (lines of 15+ yards; no RB receiving), with
   QB and outside-WR overs skipped in rain, wind 15+ mph or snow and in games with a total of
   40.5 or less, and RB rushing overs only for the favored team. Receivers and these rules are
   untested &mdash; small stakes. Results fill in after each game.</p>
+  <h3>Best 4 bets</h3>
+  <p class="pnote">Picked by themselves at the first kickoff window of each game day, from the
+  tested rules only: QB attempts unders (favored, worst-8 pass D, 16-5), then RB rushing overs
+  (favored, worst-8 run D, projection 10+ over the line, 21-10), then QB passing overs vs a
+  worst-8 pass D (good weather, normal total). At most two per game. Logged before kickoff and
+  never edited; a player ruled inactive is void.</p>
+  <div id="pbest4"></div>
   <div id="pgameday"></div>
   <h2>This week's <em>picks</em></h2>
   <div id="ppicks"></div>
@@ -164,8 +171,28 @@ function renderGameDay(games){
   }).join('');
 }
 
+function renderBest4(d){
+  var rows=(d.best4||[]).filter(function(b){return String(b.week)===String(d.week);});
+  var el=document.getElementById('pbest4');
+  if(!rows.length){el.innerHTML='<div class="empty">Picked automatically at the first '+
+    'kickoff window of each game day.</div>';return;}
+  var t='<table class="pp"><tr><th>Day</th><th>Bet</th><th>Price</th><th>Why</th><th>Result</th></tr>';
+  rows.forEach(function(b){
+    var st=b.status==='OUT'?'<span class="fin bad">OUT &ndash; void</span><br>':
+      (b.status==='confirmed'?'<span class="fin ok">&#10003; active</span><br>':'');
+    var res=b.result?('<span class="res '+esc(b.result)+'">'+esc(b.result)+(b.actual?' ('+esc(b.actual)+')':'')+'</span>'):
+      '<span class="res pend">pending</span>';
+    t+='<tr><td>'+esc(b.day.slice(5))+'</td><td><b>'+esc(b.player)+'</b> '+esc(b.side)+' '+esc(b.line)+' '+
+      esc(GSTAT[b.stat]||b.stat)+'<br><span style="color:var(--dim);font-size:.66rem">'+esc(b.team)+' vs '+
+      esc(b.opp)+'</span><br>'+st+'</td><td class="n">'+esc(b.price)+'</td><td><span style="font-size:.66rem">'+
+      esc(b.why)+'</span></td><td>'+res+'</td></tr>';
+  });
+  el.innerHTML='<p class="pnote">Season record: <b>'+recTxt(d.best4_record)+'</b></p><div class="pscroll">'+t+'</table></div>';
+}
+
 function renderProps(d){
   renderGameDay(d.game_day);
+  renderBest4(d);
   document.getElementById('pweek').innerHTML=
     'Season <b>'+esc(d.season)+'</b> &middot; Week <b>'+esc(d.week)+'</b>'+
     ' &middot; defenses ranked through week '+esc(d.through_week);

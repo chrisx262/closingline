@@ -289,6 +289,20 @@ check("game day: QB over blocked by a low total", _gd.call("pass_yds", "QB", _ro
 check("game day: RB rushing over needs the team favored",
       _gd.call("rush_yds", "RB", _row(), _wx_ok, 47.5, -3, None, False)[0] == "watch" and
       _gd.call("rush_yds", "RB", _row(), _wx_ok, 47.5, 3, None, False)[0] == "OVER")
+check("game day: tiny lines get no call", _gd.call("rec_yds", "TE", _row(line=9.5, typical=20), _wx_ok, 47.5, 3, None, False)[0] == "")
+check("game day: RB receiving gets no call", _gd.call("rec_yds", "RB", _row(), _wx_ok, 47.5, 3, None, False)[0] == "")
+_card = lambda gid, rows, bad=False, total=47.5: {"id": gid, "weather": {"bad": bad}, "total": total, "rows": rows}
+_r = lambda p, stat, line, **k: {"player": p, "team": "AAA", "stat": stat, "line": line, "typical": line,
+                                 "call": "", "why": "", "fav_by": 3, **k}
+_fl = [{"pos": "RB", "team": "AAA", "player": "R%d" % i, "proj": "90"} for i in range(4)] + \
+      [{"pos": "QB", "team": "AAA", "player": "Q1", "proj": "300"}]
+_b = _gd.pick_best([_card("g1", [_r("R0", "rush_yds", 60.5), _r("R1", "rush_yds", 60.5), _r("R2", "rush_yds", 60.5)]),
+                    _card("g2", [_r("Q1", "pass_yds", 240.5), _r("R3", "rush_yds", 60.5, fav_by=-3)])], _fl)
+check("best 4: at most two per game, underdog RBs left out", [g for g, _ in _b] == ["g1", "g1", "g2"]
+      and all(r["player"] != "R3" for _, r in _b))
+check("best 4: QB passing over skipped in bad weather",
+      not _gd.pick_best([_card("g", [_r("Q1", "pass_yds", 240.5)], bad=True)], _fl))
+check("props page has the best-4 box", 'id="pbest4"' in c.get("/props").text)
 check("game day: 1-2 game players get no call", _gd.call("rec_yds", "WR", _row(n=2), _wx_ok, 47.5, 3, None, False)[0] == "")
 check("game day: attempts under only when favored vs a worst-8 D with a 3+ gap",
       _gd.call("pass_attempts", "QB", _row(), _wx_ok, 47.5, 3, 3.5, True)[0] == "UNDER" and
