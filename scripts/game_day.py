@@ -203,8 +203,13 @@ def build_card(g, season, week, pbp_logs, pos_of, spreads, lists, att_proj):
                 dropped.add(player); continue
             ln = pw.line(odds, mk, player)
             vol, mn = VOL[stat]
-            keys = sorted((k for k in pbp_logs if k[1] in g["teams"] and gp.same(player, k[0])
-                           and pbp_logs[k][vol] >= mn), key=lambda k: k[2])
+            # a QB traded mid-season keeps his starts for the old team (Brissett,
+            # Cousins wk 12); others stay team-only, since short names collide
+            # ("J.Williams" is Jameson and Javonte)
+            here = {k[0] for k in pbp_logs if k[1] in g["teams"] and gp.same(player, k[0])}
+            keys = sorted((k for k in pbp_logs if k[0] in here and pbp_logs[k][vol] >= mn
+                           and (k[1] in g["teams"] or stat in ("pass_yds", "pass_attempts"))),
+                          key=lambda k: k[2])
             if not ln or not keys:
                 continue
             team = keys[-1][1]
