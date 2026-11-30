@@ -68,7 +68,7 @@ LOW_TOTAL = 40.5
 MIN_RATE = 0.7          # over the line in 70%+ of his games
 MIN_LINE = 15           # no tiny lines (0.5-14.5 yds) -- noise
 BEST = os.path.join(ROOT, "data", "best4.csv")
-BEST_FIELDS = ["logged_at_utc", "season", "week", "day", "event", "player", "pos", "team",
+BEST_FIELDS = ["logged_at_utc", "season", "week", "day", "kind", "event", "player", "pos", "team",
                "opp", "stat", "side", "line", "price", "why", "status", "result", "actual"]
 WINDOW, LATE = fc.WINDOW, fc.LATE
 
@@ -310,6 +310,7 @@ def pick_best(cards, proj_rows, n=4):
 
 
 def et_day(kick):
+    """US Eastern calendar day of a kickoff (EST; close enough for the date)."""
     return (kick - timedelta(hours=5)).strftime("%Y-%m-%d")
 
 
@@ -406,25 +407,33 @@ def main(now, only=None):
                 and now < g["kick"] - LATE:
             log(f"{g['name']}: inactives not posted yet"); continue
         card = build_card(g, season, week, *ready())
-        day = et_day(g["kick"])
-        if not any(b["day"] == day for b in best):
-            # first window of the day: pick the day's best 4 from every game still
-            # to come today (later games use the injury report; their own 90-minute
-            # check marks a pick OUT if he is inactive)
-            later = [x for x in sched if x["state"] == "pre" and x["id"] != g["id"]
-                     and et_day(x["kick"]) == day]
-            pool = [card] + [build_card(x, season, week, *ready()) for x in later]
-            stamp = now.strftime("%Y-%m-%dT%H:%MZ")
-            for gid, r in pick_best(pool, first_look(season, week)):
-                best.append({"logged_at_utc": stamp, "season": season, "week": week,
-                             "day": day, "event": gid, "player": r["player"], "pos": r["pos"],
-                             "team": r["team"], "opp": r["opp"], "stat": r["stat"],
-                             "side": "Under" if r["call"] == "UNDER" else "Over",
-                             # rows reaching here are UNDER calls or projection overs
-                             "line": r["line"], "price": r.get("under_price", "") if r["call"] == "UNDER"
-                             else r["over_price"], "why": r["why"], "status": "", "result": "", "actual": ""})
-                log(f"best 4 ({day}): {r['player']} {r['line']} {r['stat']} - {r['why']}")
-            changed = True
+        stamp = now.strftime("%Y-%m-%dT%H:%MZ")
+        proj_rows = first_look(season, week)
+
+        def log_pick(kind, gid, r):
+            best.append({"logged_at_utc": stamp, "season": season, "week": week,
+                         "day": et_day(g["kick"]), "kind": kind, "event": gid,
+                         "player": r["player"], "pos": r["pos"], "team": r["team"],
+                         "opp": r["opp"], "stat": r["stat"],
+                         "side": "Under" if r["call"] == "UNDER" else "Over",
+                         # rows reaching here are UNDER calls or projection overs
+                         "line": r["line"], "price": r.get("under_price", "")
+                         if r["call"] == "UNDER" else r["over_price"],
+                         "why": r["why"], "status": "", "result": "", "actual": ""})
+            log(f"best ({kind}): {r['player']} {r['line']} {r['stat']} - {r['why']}")
+
+        if not data.get("week_picked"):
+            # first window of the week (usually Thursday): the week's best 4 from
+            # every game still to come. Later games use the injury report; each
+            # game's own 90-minute check marks a pick OUT if he is inactive
+            rest = [x for x in sched if x["state"] == "pre" and x["id"] != g["id"]]
+            pool = [card] + [build_card(x, season, week, *ready()) for x in rest]
+            for gid, r in pick_best(pool, proj_rows):
+                log_pick("week", gid, r)
+            data["week_picked"] = stamp
+        # this game's own best (up to 2), picked with the inactives in hand
+        for gid, r in pick_best([card], proj_rows, n=2):
+            log_pick("game", gid, r)
         for b in best:
             if b["event"] == g["id"] and not b["status"]:
                 gone = any(gp.same(o, b["player"]) for o in card["out"])

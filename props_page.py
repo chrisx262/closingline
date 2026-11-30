@@ -73,8 +73,9 @@ CONTENT = """
   QB and outside-WR overs skipped in rain, wind 15+ mph or snow and in games with a total of
   40.5 or less, and RB rushing overs only for the favored team. Receivers and these rules are
   untested &mdash; small stakes. Results fill in after each game.</p>
-  <h3>Best 4 bets</h3>
-  <p class="pnote">Picked by themselves at the first kickoff window of each game day, from the
+  <h3>Best bets</h3>
+  <p class="pnote">Picked by themselves &mdash; the week's best 4 at the first kickoff window of
+  the week, and up to 2 per game 90 minutes before that game &mdash; from the
   tested rules only: QB attempts unders (favored, worst-8 pass D, 16-5), then RB rushing overs
   (favored, worst-8 run D, projection 10+ over the line, 21-10), then QB passing overs vs a
   worst-8 pass D (good weather, normal total). At most two per game. Logged before kickoff and
@@ -172,22 +173,28 @@ function renderGameDay(games){
 }
 
 function renderBest4(d){
-  var rows=(d.best4||[]).filter(function(b){return String(b.week)===String(d.week);});
-  var el=document.getElementById('pbest4');
-  if(!rows.length){el.innerHTML='<div class="empty">Picked automatically at the first '+
-    'kickoff window of each game day.</div>';return;}
-  var t='<table class="pp"><tr><th>Day</th><th>Bet</th><th>Price</th><th>Why</th><th>Result</th></tr>';
-  rows.forEach(function(b){
-    var st=b.status==='OUT'?'<span class="fin bad">OUT &ndash; void</span><br>':
-      (b.status==='confirmed'?'<span class="fin ok">&#10003; active</span><br>':'');
-    var res=b.result?('<span class="res '+esc(b.result)+'">'+esc(b.result)+(b.actual?' ('+esc(b.actual)+')':'')+'</span>'):
-      '<span class="res pend">pending</span>';
-    t+='<tr><td>'+esc(b.day.slice(5))+'</td><td><b>'+esc(b.player)+'</b> '+esc(b.side)+' '+esc(b.line)+' '+
-      esc(GSTAT[b.stat]||b.stat)+'<br><span style="color:var(--dim);font-size:.66rem">'+esc(b.team)+' vs '+
-      esc(b.opp)+'</span><br>'+st+'</td><td class="n">'+esc(b.price)+'</td><td><span style="font-size:.66rem">'+
-      esc(b.why)+'</span></td><td>'+res+'</td></tr>';
-  });
-  el.innerHTML='<p class="pnote">Season record: <b>'+recTxt(d.best4_record)+'</b></p><div class="pscroll">'+t+'</table></div>';
+  var all=(d.best4||[]).filter(function(b){return String(b.week)===String(d.week);});
+  var R=d.best4_record||{};
+  function table(rows,kind,empty){
+    if(!rows.length)return '<div class="empty">'+empty+'</div>';
+    var t='<table class="pp"><tr><th>'+(kind==='week'?'Day':'Game')+'</th><th>Bet</th><th>Price</th><th>Why</th><th>Result</th></tr>';
+    rows.forEach(function(b){
+      var st=b.status==='OUT'?'<span class="fin bad">OUT &ndash; void</span><br>':
+        (b.status==='confirmed'?'<span class="fin ok">&#10003; active</span><br>':'');
+      var res=b.result?('<span class="res '+esc(b.result)+'">'+esc(b.result)+(b.actual?' ('+esc(b.actual)+')':'')+'</span>'):
+        '<span class="res pend">pending</span>';
+      t+='<tr><td>'+(kind==='week'?esc(b.day.slice(5)):esc(b.team)+' vs '+esc(b.opp))+'</td><td><b>'+esc(b.player)+'</b> '+
+        esc(b.side)+' '+esc(b.line)+' '+esc(GSTAT[b.stat]||b.stat)+'<br>'+st+'</td><td class="n">'+esc(b.price)+
+        '</td><td><span style="font-size:.66rem">'+esc(b.why)+'</span></td><td>'+res+'</td></tr>';
+    });
+    return '<div class="pscroll">'+t+'</table></div>';
+  }
+  document.getElementById('pbest4').innerHTML=
+    '<p class="pnote"><b>Best 4 of the week</b> &middot; season record <b>'+recTxt(R.week)+'</b></p>'+
+    table(all.filter(function(b){return b.kind==='week';}),'week','Picked at the first kickoff window of the week.')+
+    '<p class="pnote"><b>Best per game</b> (up to 2, picked with the inactives in hand) &middot; season record <b>'+
+    recTxt(R.game)+'</b></p>'+
+    table(all.filter(function(b){return b.kind==='game';}),'game','Each game adds its picks 90 minutes before kickoff.');
 }
 
 function renderProps(d){

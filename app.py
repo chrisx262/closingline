@@ -1577,7 +1577,9 @@ def props_board():
         best4 = list(_csv.DictReader(open(os.path.join(base, "best4.csv"))))
     except FileNotFoundError:
         best4 = []
-    return {**board, "best4": best4, "best4_record": rec(best4), "picks": picks, "record": record,
+    return {**board, "best4": best4,
+            "best4_record": {k: rec([b for b in best4 if b.get("kind") == k])
+                             for k in ("week", "game")}, "picks": picks, "record": record,
             "ranges": ranges, "range_zones": zones, "game_day": game_day,
             "note": ("Logged before kickoff and never edited. Small samples: "
                      "a lead is not proven until it wins live.")}
