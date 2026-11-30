@@ -116,8 +116,12 @@ def positions(season):
     return {r["full_name"]: r["position"] for r in csv.DictReader(open(path))}
 
 
+# roofed stadiums ESPN doesn't flag as indoor (SoFi has a fixed canopy)
+COVERED = {"LA", "LAC"}
+
+
 def weather(home, kick, indoor):
-    if indoor:
+    if indoor or home in COVERED:
         return {"indoor": True, "bad": False, "text": "indoors"}
     if home not in OPEN_AIR:
         return {"indoor": False, "bad": False, "text": "no forecast for this stadium"}
