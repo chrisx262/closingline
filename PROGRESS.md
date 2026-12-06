@@ -779,3 +779,7 @@ pushing to GitHub does NOT deploy. Ship with `railway up --detach` from
   and fills actuals after each game. Shown in the new "Game day" section on /props.
 - Receiver calls and the weather/total filters are untested; labeled small stakes on the page.
 - Week 12 first look written (props_week --week 12 --write).
+
+## 2026-12-06 — Game day: early look
+- `scripts/game_day.py --preview` builds early-look cards (floor/typical/ceiling vs the posted lines, weather, total) for every game still to come, with no picks. The normal 90-minute run replaces each one with the real card once the inactives are posted. The page labels them "early look".
+- If ESPN's scoreboard hiccups (SSL errors on Dec 4-5), the job keeps the current week and tries again next run instead of crashing.

@@ -334,11 +334,14 @@ def grade(card):
 
 
 def current_week(season):
-    r = requests.get(f"{gp.ESPN}/scoreboard", timeout=30).json()
+    try:
+        r = requests.get(f"{gp.ESPN}/scoreboard", timeout=30).json()
+    except requests.RequestException:
+        return None                 # ESPN hiccup: keep this week, retry next run
     return r.get("week", {}).get("number")
 
 
-def main(now, only=None):
+def main(now, only=None, preview=False):
     board = json.load(open(pw.BOARD))
     season, week = board["season"], board["week"]
     cur = current_week(season)
@@ -398,8 +401,16 @@ def main(now, only=None):
         if card and not card["graded"] and g["final"]:
             grade(card); changed = True
             log(f"{g['name']}: graded"); continue
-        if card or g["state"] != "pre" or (only and g["id"] != only):
+        if (card and not card.get("preview")) or g["state"] != "pre" \
+                or (only and g["id"] != only):
             continue
+        if preview and not card:
+            # early look (before inactives): ranges only, no picks; the
+            # 90-minute window rebuilds it with the inactives in hand
+            card = build_card(g, season, week, *ready())
+            card["preview"] = True
+            data["games"].append(card); changed = True
+            log(f"{g['name']}: early look, {len(card['rows'])} lines"); continue
         if not only and now < g["kick"] - WINDOW:
             continue
         posted = fc.inactives(g["id"])
@@ -438,7 +449,8 @@ def main(now, only=None):
             if b["event"] == g["id"] and not b["status"]:
                 gone = any(gp.same(o, b["player"]) for o in card["out"])
                 b["status"] = "OUT" if gone else "confirmed"
-        data["games"].append(card); changed = True
+        data["games"] = [c for c in data["games"] if c["id"] != g["id"]] + [card]
+        changed = True
         log(f"{g['name']}: {len(card['rows'])} lines, "
             f"{sum(1 for r in card['rows'] if r['call'] in ('OVER', 'UNDER'))} calls, "
             f"weather {card['weather']['text']}")
@@ -472,5 +484,5 @@ if __name__ == "__main__":
     if "--now" in sys.argv:
         now = datetime.fromisoformat(sys.argv[sys.argv.index("--now") + 1])
     only = sys.argv[sys.argv.index("--game") + 1] if "--game" in sys.argv else None
-    if main(now, only) and "--no-publish" not in sys.argv:
+    if main(now, only, "--preview" in sys.argv) and "--no-publish" not in sys.argv:
         publish()

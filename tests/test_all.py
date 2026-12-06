@@ -303,6 +303,40 @@ check("best 4: at most two per game, underdog RBs left out", [g for g, _ in _b] 
 check("best 4: QB passing over skipped in bad weather",
       not _gd.pick_best([_card("g", [_r("Q1", "pass_yds", 240.5)], bad=True)], _fl))
 check("props page has the best-4 box", 'id="pbest4"' in c.get("/props").text)
+# early look: a preview card holds ranges only, and the 90-minute run replaces it
+import tempfile as _tf, json
+from datetime import datetime as _dt, timedelta as _td, timezone as _tz
+_tmp = _tf.mkdtemp()
+_save = {k: getattr(_gd, k) for k in ("OUT", "BEST", "current_week", "scoreboard", "build_card",
+                                       "first_look", "log", "read_best", "write_best")}
+_save_inact = _gd.fc.inactives
+_kick = _dt(2026, 12, 6, 18, 0, tzinfo=_tz.utc)
+_gd.OUT = os.path.join(_tmp, "gd.json")
+_gd.current_week = lambda s: None
+_gd.scoreboard = lambda s, w: [{"id": "g1", "name": "A @ B", "kick": _kick, "state": "pre",
+                                "final": False, "teams": ["AAA", "BBB"], "home": "BBB",
+                                "indoor": True, "total": 47.5}]
+_gd.build_card = lambda g, *a: {"id": g["id"], "kick": g["kick"].isoformat(), "out": [],
+                                "rows": [], "graded": False, "total": 47.5,
+                                "weather": {"text": "indoors", "bad": False}}
+_gd.first_look = lambda s, w: []
+_gd.log = lambda m: None
+_gd.read_best = lambda: []
+_gd.write_best = lambda b: None
+_gd.fc.inactives = lambda gid: {"AAA": (set(), True), "BBB": (set(), True)}
+_gd.main(_kick - _td(hours=6), preview=True)
+_pv = json.load(open(_gd.OUT))
+_gd.main(_kick - _td(hours=3))                  # still early: the preview stays
+_still = json.load(open(_gd.OUT))
+_gd.main(_kick - _td(minutes=80))               # window: rebuilt for real
+_fin = json.load(open(_gd.OUT))
+for _k, _v in _save.items(): setattr(_gd, _k, _v)
+_gd.fc.inactives = _save_inact
+check("game day: early look builds a preview card", [c.get("preview") for c in _pv["games"]] == [True])
+check("game day: preview kept until the 90-minute window", _still["games"][0].get("preview") is True)
+check("game day: window replaces the preview (one card, not a preview)",
+      len(_fin["games"]) == 1 and not _fin["games"][0].get("preview"))
+check("props page labels early-look cards", "early look" in c.get("/props").text)
 check("game day: 1-2 game players get no call", _gd.call("rec_yds", "WR", _row(n=2), _wx_ok, 47.5, 3, None, False)[0] == "")
 check("game day: attempts under only when favored vs a worst-8 D with a 3+ gap",
       _gd.call("pass_attempts", "QB", _row(), _wx_ok, 47.5, 3, 3.5, True)[0] == "UNDER" and

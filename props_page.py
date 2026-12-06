@@ -145,7 +145,8 @@ function renderGameDay(games){
     var head='<h3>'+esc(c.game)+' &middot; '+k.toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})+
       '</h3><div class="basis">'+(w.bad?'<b class="bad">&#9888; bad weather</b> ':'')+esc(w.text)+
       ' &middot; total '+esc(c.total==null?'n/a':c.total)+
-      (c.out&&c.out.length?' &middot; out: '+esc(c.out.join(', ')):'')+'</div>';
+      (c.out&&c.out.length?' &middot; out: '+esc(c.out.join(', ')):'')+
+      (c.preview?' &middot; <b>early look</b> &mdash; rechecked with inactives 90 min before kickoff':'')+'</div>';
     var calls=c.rows.filter(function(r){return r.call==='OVER'||r.call==='UNDER';});
     function res(r){
       if(r.actual===null||r.actual===undefined)return c.graded?'<span class="res pend">no stats</span>':'';
