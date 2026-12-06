@@ -65,3 +65,5 @@ checked_at_utc,season,week,kind,team,player,status,starter,note
 2026-12-06T16:46Z,2026,13,range,TEN,C.Ward,confirmed,,"active, starting"
 2026-12-06T16:46Z,2026,13,range,WAS,J.Daniels,confirmed,,"active, starting"
 2026-12-06T16:46Z,2026,13,range,TB,B.Mayfield,confirmed,,"active, starting"
+2026-12-06T16:56Z,2026,13,range,JAX,B.Tuten,OUT,Chris Rodriguez Jr.,Chris Rodriguez Jr. has no starts this season - no range
+2026-12-06T16:56Z,2026,13,range,GB,J.Jacobs,confirmed,,"active, starting"
