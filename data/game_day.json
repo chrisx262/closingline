@@ -6147,7 +6147,7 @@
      ],
      "over": 0,
      "over_rate": 0.0,
-     "actual": null,
+     "actual": 286.0,
      "call": "",
      "why": "fewer than 3 games",
      "fav_by": -2.0
@@ -6170,7 +6170,7 @@
      ],
      "over": 0,
      "over_rate": 0.0,
-     "actual": null,
+     "actual": 29.0,
      "call": "",
      "why": "fewer than 3 games",
      "fav_by": -2.0
@@ -6195,7 +6195,7 @@
      ],
      "over": 2,
      "over_rate": 0.29,
-     "actual": null,
+     "actual": 10.0,
      "call": "",
      "why": "",
      "fav_by": 2.0
@@ -6220,7 +6220,7 @@
      ],
      "over": 6,
      "over_rate": 0.6,
-     "actual": null,
+     "actual": 45.0,
      "call": "",
      "why": "",
      "fav_by": 2.0
@@ -6245,7 +6245,7 @@
      ],
      "over": 4,
      "over_rate": 0.8,
-     "actual": null,
+     "actual": 14.0,
      "call": "",
      "why": "line too small",
      "fav_by": 2.0
@@ -6270,7 +6270,7 @@
      ],
      "over": 5,
      "over_rate": 1.0,
-     "actual": null,
+     "actual": 29.0,
      "call": "",
      "why": "line too small",
      "fav_by": 2.0
@@ -6295,7 +6295,7 @@
      ],
      "over": 5,
      "over_rate": 0.45,
-     "actual": null,
+     "actual": 63.0,
      "call": "",
      "why": "",
      "fav_by": -2.0
@@ -6320,7 +6320,7 @@
      ],
      "over": 4,
      "over_rate": 0.5,
-     "actual": null,
+     "actual": 0.0,
      "call": "",
      "why": "",
      "fav_by": -2.0
@@ -6345,7 +6345,7 @@
      ],
      "over": 8,
      "over_rate": 0.73,
-     "actual": null,
+     "actual": 24.0,
      "call": "",
      "why": "",
      "fav_by": -2.0
@@ -6370,7 +6370,7 @@
      ],
      "over": 4,
      "over_rate": 0.67,
-     "actual": null,
+     "actual": -7.0,
      "call": "",
      "why": "line too small",
      "fav_by": -2.0
@@ -6395,7 +6395,7 @@
      ],
      "over": 6,
      "over_rate": 0.67,
-     "actual": null,
+     "actual": 15.0,
      "call": "",
      "why": "",
      "fav_by": 2.0
@@ -6420,7 +6420,7 @@
      ],
      "over": 2,
      "over_rate": 0.5,
-     "actual": null,
+     "actual": 25.0,
      "call": "",
      "why": "",
      "fav_by": 2.0
@@ -6445,7 +6445,7 @@
      ],
      "over": 7,
      "over_rate": 0.64,
-     "actual": null,
+     "actual": 83.0,
      "call": "",
      "why": "",
      "fav_by": 2.0
@@ -6470,7 +6470,7 @@
      ],
      "over": 2,
      "over_rate": 0.5,
-     "actual": null,
+     "actual": 48.0,
      "call": "",
      "why": "",
      "fav_by": 2.0
@@ -6495,7 +6495,7 @@
      ],
      "over": 7,
      "over_rate": 0.64,
-     "actual": null,
+     "actual": 59.0,
      "call": "",
      "why": "",
      "fav_by": -2.0
@@ -6520,7 +6520,7 @@
      ],
      "over": 7,
      "over_rate": 0.78,
-     "actual": null,
+     "actual": 7.0,
      "call": "",
      "why": "low game total (36.5)",
      "fav_by": -2.0
@@ -6545,7 +6545,7 @@
      ],
      "over": 2,
      "over_rate": 0.5,
-     "actual": null,
+     "actual": 29.0,
      "call": "",
      "why": "",
      "fav_by": -2.0
@@ -6570,7 +6570,7 @@
      ],
      "over": 5,
      "over_rate": 1.0,
-     "actual": null,
+     "actual": 31.0,
      "call": "",
      "why": "line too small",
      "fav_by": -2.0
@@ -6595,7 +6595,7 @@
      ],
      "over": 8,
      "over_rate": 0.8,
-     "actual": null,
+     "actual": 5.0,
      "call": "",
      "why": "low game total (36.5)",
      "fav_by": 2.0
@@ -6620,7 +6620,7 @@
      ],
      "over": 9,
      "over_rate": 0.9,
-     "actual": null,
+     "actual": 28.0,
      "call": "",
      "why": "low game total (36.5)",
      "fav_by": -2.0
@@ -6645,13 +6645,13 @@
      ],
      "over": 6,
      "over_rate": 0.67,
-     "actual": null,
+     "actual": 54.0,
      "call": "",
      "why": "line too small",
      "fav_by": -2.0
     }
    ],
-   "graded": false,
+   "graded": true,
    "checked_at": "2026-12-07T00:09Z"
   },
   {
