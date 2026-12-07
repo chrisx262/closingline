@@ -1,5 +1,5 @@
 logged_at_utc,season,week,day,kind,event,player,pos,team,opp,stat,side,line,price,why,status,result,actual
-2026-12-04T00:09Z,2026,13,2026-12-03,week,401873106,Jordan Mason,RB,MIN,CAR,rush_yds,Over,54.5,-114,"projection 74 vs line 54.5, favored, worst-8 run D (tested 21-10)",confirmed,,
+2026-12-04T00:09Z,2026,13,2026-12-03,week,401873106,Jordan Mason,RB,MIN,CAR,rush_yds,Over,54.5,-114,"projection 74 vs line 54.5, favored, worst-8 run D (tested 21-10)",confirmed,win,55
 2026-12-04T00:09Z,2026,13,2026-12-03,week,401873108,Zach Charbonnet,RB,SEA,DAL,rush_yds,Over,68.5,-114,"projection 80 vs line 68.5, favored, worst-8 run D (tested 21-10)",,,
 2026-12-04T00:09Z,2026,13,2026-12-03,week,401873101,Baker Mayfield,QB,TB,LAC,pass_yds,Over,201.5,-114,"projection 221 vs line 201.5, worst-8 pass D",confirmed,win,234
 2026-12-04T00:09Z,2026,13,2026-12-03,week,401873098,Jared Goff,QB,DET,ATL,pass_yds,Over,257.5,-114,"projection 272 vs line 257.5, worst-8 pass D",confirmed,win,258
@@ -7,4 +7,4 @@ logged_at_utc,season,week,day,kind,event,player,pos,team,opp,stat,side,line,pric
 2026-12-06T16:51Z,2026,13,2026-12-06,game,401873098,Michael Penix Jr.,QB,ATL,DET,pass_yds,Over,224.5,-110,"projection 236 vs line 224.5, worst-8 pass D",confirmed,loss,0
 2026-12-06T16:51Z,2026,13,2026-12-06,game,401873098,Jared Goff,QB,DET,ATL,pass_yds,Over,260.5,-115,"projection 272 vs line 260.5, worst-8 pass D",confirmed,loss,258
 2026-12-06T20:03Z,2026,13,2026-12-06,game,401873105,Josh Allen,QB,BUF,NE,pass_yds,Over,227.5,-114,"projection 240 vs line 227.5, worst-8 pass D",confirmed,loss,217
-2026-12-06T20:14Z,2026,13,2026-12-06,game,401873106,Jordan Mason,RB,MIN,CAR,rush_yds,Over,55.5,-114,"projection 74 vs line 55.5, favored, worst-8 run D (tested 21-10)",confirmed,,
+2026-12-06T20:14Z,2026,13,2026-12-06,game,401873106,Jordan Mason,RB,MIN,CAR,rush_yds,Over,55.5,-114,"projection 74 vs line 55.5, favored, worst-8 run D (tested 21-10)",confirmed,loss,55
