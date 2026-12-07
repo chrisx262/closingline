@@ -6659,18 +6659,18 @@
    "game": "DAL @ SEA",
    "kick": "2026-12-08T01:15:00+00:00",
    "spread": {
-    "DAL": -7.0,
-    "SEA": 7.0
+    "DAL": -6.0,
+    "SEA": 6.0
    },
    "total": 51.5,
    "weather": {
     "indoor": false,
-    "bad": false,
-    "text": "46\u00b0F, wind 9 mph (gusts 23), rain/snow chance 27%",
-    "wind": 9,
-    "rain": 27,
+    "bad": true,
+    "text": "49\u00b0F, wind 18 mph (gusts 37), rain/snow chance 23%",
+    "wind": 18,
+    "rain": 23,
     "snow": 0.0,
-    "temp": 46
+    "temp": 49
    },
    "out": [],
    "rows": [
@@ -6680,8 +6680,8 @@
      "team": "DAL",
      "opp": "SEA",
      "stat": "pass_yds",
-     "line": 254.5,
-     "over_price": -114,
+     "line": 253.5,
+     "over_price": -118,
      "under_price": -113,
      "n": 12,
      "floor": 175,
@@ -6695,9 +6695,9 @@
      "over": 9,
      "over_rate": 0.75,
      "actual": null,
-     "call": "OVER",
-     "why": "typical 282, over in 9/12",
-     "fav_by": -7.0
+     "call": "",
+     "why": "bad weather - passing game",
+     "fav_by": -6.0
     },
     {
      "player": "Dak Prescott",
@@ -6705,9 +6705,9 @@
      "team": "DAL",
      "opp": "SEA",
      "stat": "pass_attempts",
-     "line": 37.5,
-     "over_price": -110,
-     "under_price": -117,
+     "line": 36.5,
+     "over_price": -112,
+     "under_price": -115,
      "n": 12,
      "floor": 27,
      "typical": 36.7,
@@ -6722,7 +6722,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -7.0
+     "fav_by": -6.0
     },
     {
      "player": "Sam Darnold",
@@ -6731,8 +6731,8 @@
      "opp": "DAL",
      "stat": "pass_yds",
      "line": 245.5,
-     "over_price": -114,
-     "under_price": -114,
+     "over_price": -111,
+     "under_price": -111,
      "n": 7,
      "floor": 168,
      "typical": 225.8,
@@ -6747,7 +6747,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 7.0
+     "fav_by": 6.0
     },
     {
      "player": "Sam Darnold",
@@ -6755,9 +6755,9 @@
      "team": "SEA",
      "opp": "DAL",
      "stat": "pass_attempts",
-     "line": 30.5,
-     "over_price": -108,
-     "under_price": -120,
+     "line": 29.5,
+     "over_price": -118,
+     "under_price": -111,
      "n": 7,
      "floor": 22,
      "typical": 32.6,
@@ -6772,7 +6772,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 7.0
+     "fav_by": 6.0
     },
     {
      "player": "Javonte Williams",
@@ -6781,8 +6781,8 @@
      "opp": "SEA",
      "stat": "rush_yds",
      "line": 57.5,
-     "over_price": -112,
-     "under_price": -118,
+     "over_price": -113,
+     "under_price": -113,
      "n": 12,
      "floor": 30,
      "typical": 67.5,
@@ -6797,7 +6797,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -7.0
+     "fav_by": -6.0
     },
     {
      "player": "Javonte Williams",
@@ -6805,9 +6805,9 @@
      "team": "DAL",
      "opp": "SEA",
      "stat": "rec_yds",
-     "line": 10.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 11.5,
+     "over_price": -111,
+     "under_price": -113,
      "n": 10,
      "floor": 1,
      "typical": 17.6,
@@ -6822,7 +6822,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -7.0
+     "fav_by": -6.0
     },
     {
      "player": "Zach Charbonnet",
@@ -6830,9 +6830,9 @@
      "team": "SEA",
      "opp": "DAL",
      "stat": "rush_yds",
-     "line": 80.5,
-     "over_price": -113,
-     "under_price": -114,
+     "line": 77.5,
+     "over_price": -115,
+     "under_price": -113,
      "n": 4,
      "floor": 23,
      "typical": 67.5,
@@ -6847,7 +6847,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 7.0
+     "fav_by": 6.0
     },
     {
      "player": "Emanuel Wilson",
@@ -6855,9 +6855,9 @@
      "team": "SEA",
      "opp": "DAL",
      "stat": "rush_yds",
-     "line": 19.5,
+     "line": 21.5,
      "over_price": -114,
-     "under_price": -114,
+     "under_price": -112,
      "n": 6,
      "floor": 14,
      "typical": 71.5,
@@ -6872,7 +6872,7 @@
      "actual": null,
      "call": "OVER",
      "why": "typical 72, over in 5/6",
-     "fav_by": 7.0
+     "fav_by": 6.0
     },
     {
      "player": "Zach Charbonnet",
@@ -6881,8 +6881,8 @@
      "opp": "DAL",
      "stat": "rec_yds",
      "line": 13.5,
-     "over_price": -110,
-     "under_price": -117,
+     "over_price": -111,
+     "under_price": -114,
      "n": 3,
      "floor": 6,
      "typical": 9.0,
@@ -6897,7 +6897,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 7.0
+     "fav_by": 6.0
     },
     {
      "player": "CeeDee Lamb",
@@ -6905,7 +6905,7 @@
      "team": "DAL",
      "opp": "SEA",
      "stat": "rec_yds",
-     "line": 84.5,
+     "line": 82.5,
      "over_price": -114,
      "under_price": -114,
      "n": 12,
@@ -6922,7 +6922,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -7.0
+     "fav_by": -6.0
     },
     {
      "player": "George Pickens",
@@ -6930,9 +6930,9 @@
      "team": "DAL",
      "opp": "SEA",
      "stat": "rec_yds",
-     "line": 63.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 64.5,
+     "over_price": -113,
+     "under_price": -115,
      "n": 11,
      "floor": 28,
      "typical": 74.9,
@@ -6947,7 +6947,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -7.0
+     "fav_by": -6.0
     },
     {
      "player": "Ryan Flournoy",
@@ -6956,8 +6956,8 @@
      "opp": "SEA",
      "stat": "rec_yds",
      "line": 25.5,
-     "over_price": -114,
-     "under_price": -114,
+     "over_price": -113,
+     "under_price": -112,
      "n": 10,
      "floor": 22,
      "typical": 44.2,
@@ -6970,9 +6970,9 @@
      "over": 7,
      "over_rate": 0.7,
      "actual": null,
-     "call": "OVER",
-     "why": "typical 44, over in 7/10",
-     "fav_by": -7.0
+     "call": "",
+     "why": "bad weather - passing game",
+     "fav_by": -6.0
     },
     {
      "player": "Jaxon Smith-Njigba",
@@ -6980,9 +6980,9 @@
      "team": "SEA",
      "opp": "DAL",
      "stat": "rec_yds",
-     "line": 113.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 114.5,
+     "over_price": -113,
+     "under_price": -111,
      "n": 11,
      "floor": 51,
      "typical": 124.8,
@@ -6995,9 +6995,9 @@
      "over": 8,
      "over_rate": 0.73,
      "actual": null,
-     "call": "OVER",
-     "why": "typical 125, over in 8/11",
-     "fav_by": 7.0
+     "call": "",
+     "why": "bad weather - passing game",
+     "fav_by": 6.0
     },
     {
      "player": "Cooper Kupp",
@@ -7005,9 +7005,9 @@
      "team": "SEA",
      "opp": "DAL",
      "stat": "rec_yds",
-     "line": 25.5,
-     "over_price": -115,
-     "under_price": -111,
+     "line": 26.5,
+     "over_price": -114,
+     "under_price": -115,
      "n": 10,
      "floor": 7,
      "typical": 27.4,
@@ -7022,7 +7022,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 7.0
+     "fav_by": 6.0
     },
     {
      "player": "Rashid Shaheed",
@@ -7030,9 +7030,9 @@
      "team": "SEA",
      "opp": "DAL",
      "stat": "rec_yds",
-     "line": 22.5,
+     "line": 18.5,
      "over_price": -114,
-     "under_price": -114,
+     "under_price": -113,
      "n": 8,
      "floor": 1,
      "typical": 17.3,
@@ -7042,12 +7042,12 @@
       1,
       8
      ],
-     "over": 3,
-     "over_rate": 0.38,
+     "over": 4,
+     "over_rate": 0.5,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 7.0
+     "fav_by": 6.0
     },
     {
      "player": "Tory Horton",
@@ -7055,8 +7055,8 @@
      "team": "SEA",
      "opp": "DAL",
      "stat": "rec_yds",
-     "line": 3.5,
-     "over_price": -110,
+     "line": 7.5,
+     "over_price": -115,
      "under_price": -114,
      "n": 4,
      "floor": 13,
@@ -7072,7 +7072,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 7.0
+     "fav_by": 6.0
     },
     {
      "player": "Brevyn Spann-Ford",
@@ -7080,9 +7080,9 @@
      "team": "DAL",
      "opp": "SEA",
      "stat": "rec_yds",
-     "line": 13.5,
-     "over_price": -110,
-     "under_price": -116,
+     "line": 15.5,
+     "over_price": -116,
+     "under_price": -111,
      "n": 8,
      "floor": 0,
      "typical": 17.8,
@@ -7092,12 +7092,12 @@
       26,
       5
      ],
-     "over": 5,
-     "over_rate": 0.62,
+     "over": 4,
+     "over_rate": 0.5,
      "actual": null,
      "call": "",
-     "why": "line too small",
-     "fav_by": -7.0
+     "why": "",
+     "fav_by": -6.0
     },
     {
      "player": "AJ Barner",
@@ -7106,8 +7106,8 @@
      "opp": "DAL",
      "stat": "rec_yds",
      "line": 25.5,
-     "over_price": -114,
-     "under_price": -113,
+     "over_price": -110,
+     "under_price": -115,
      "n": 10,
      "floor": 7,
      "typical": 20.1,
@@ -7122,12 +7122,11 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 7.0
+     "fav_by": 6.0
     }
    ],
    "graded": false,
-   "checked_at": "2026-12-06T12:53Z",
-   "preview": true
+   "checked_at": "2026-12-07T23:56Z"
   }
  ],
  "week_picked": "2026-12-04T00:09Z"
