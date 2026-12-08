@@ -1858,6 +1858,7 @@ td.rank{font-weight:900;width:4.6rem}
   <nav>
     <a href="/moneyline">Moneyline</a>
     <a href="/survivor">Survivor</a>
+    <a href="/props">Props</a>
     <a href="/explorer">Explorer</a>
     <a href="/picks-board">Make Picks</a>
     <a href="/docs">API</a>

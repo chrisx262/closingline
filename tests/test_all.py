@@ -303,6 +303,7 @@ check("best 4: at most two per game, underdog RBs left out", [g for g, _ in _b] 
 check("best 4: QB passing over skipped in bad weather",
       not _gd.pick_best([_card("g", [_r("Q1", "pass_yds", 240.5)], bad=True)], _fl))
 check("props page has the best-4 box", 'id="pbest4"' in c.get("/props").text)
+check("home menu links to the props page", 'href="/props"' in c.get("/").text)
 # early look: a preview card holds ranges only, and the 90-minute run replaces it
 import tempfile as _tf, json
 from datetime import datetime as _dt, timedelta as _td, timezone as _tz

@@ -134,6 +134,7 @@ tbody tr:last-child td{border-bottom:none}
   <nav>
     <a href="/moneyline" class="on">Moneyline</a>
     <a href="/survivor">Survivor</a>
+    <a href="/props">Props</a>
     <a href="/explorer">Explorer</a>
     <a href="/">Board</a>
     <button id="themeBtn" title="Toggle light/dark">&#127769;</button>
