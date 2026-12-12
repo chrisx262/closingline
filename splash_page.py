@@ -94,9 +94,14 @@ function renderSplash(d){
   var wk=d.first_week;
   document.getElementById('snow').innerHTML=d.entries.map(function(e){
     if(!e.alive)return '<div class="sbox"><h3>'+esc(e.name)+'</h3><b class="lost">Out</b></div>';
-    var now=e.best&&e.best.weeks.length?e.best.weeks[0]:null;
-    var both=now?now.picks[0].p*now.picks[1].p:null;
     var h='<div class="sbox"><h3>'+esc(e.name)+' &middot; week '+esc(wk)+'</h3>';
+    var made=e.history.filter(function(x){return x.week===wk;})[0];
+    if(made)return h+'<div class="now">'+made.teams.map(function(tm,j){
+        var r=made.won[j];
+        return '<div class="pk"><b>'+esc(tm)+'</b><span>'+(r===true?'won &#10003;':r===false?'lost &#10007;':'picked')+'</span></div>';
+      }).join('')+'</div><div class="wk">Picked. Next up: week '+(wk+1)+' in the plan below.</div></div>';
+    var now=e.best&&e.best.weeks.length&&e.best.weeks[0].week===wk?e.best.weeks[0]:null;
+    var both=now?now.picks[0].p*now.picks[1].p:null;
     if(now){
       h+='<div class="now">'+now.picks.map(function(p){
         return '<div class="pk"><b>'+esc(p.team)+'</b><span>vs '+esc(p.opp)+' &middot; '+pct(p.p)+' to win</span></div>';

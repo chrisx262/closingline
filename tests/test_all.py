@@ -327,6 +327,8 @@ check("splash: never both sides of one game",
 check("splash: Sunday game on the slate, Thursday off",
       _sp.on_slate({"kickoff": "2026-12-13T18:00:00"}) and not _sp.on_slate({"kickoff": "2026-12-11T01:15:00"}))
 check("splash: page has the plan", 'id="splan"' in c.get("/survivor/splash").text)
+check("splash: a week already picked shows the picks, not the next week's plan",
+      "made=e.history.filter" in c.get("/survivor/splash").text)
 _sd = c.get("/data/splash")
 check("splash: no pick against a team we never go against",
       all(p["opp"] not in _sd.json()["never_against"] for e in _sd.json()["entries"]
