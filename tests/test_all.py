@@ -328,6 +328,9 @@ check("splash: Sunday game on the slate, Thursday off",
       _sp.on_slate({"kickoff": "2026-12-13T18:00:00"}) and not _sp.on_slate({"kickoff": "2026-12-11T01:15:00"}))
 check("splash: page has the plan", 'id="splan"' in c.get("/survivor/splash").text)
 _sd = c.get("/data/splash")
+check("splash: no pick against a team we never go against",
+      all(p["opp"] not in _sd.json()["never_against"] for e in _sd.json()["entries"]
+          for p in ((e["best"] or {}).get("weeks") and [x for w in e["best"]["weeks"] for x in w["picks"]] or [])))
 check("splash: data endpoint answers with both entries",
       _sd.status_code == 200 and len(_sd.json()["entries"]) == 2)
 # early look: a preview card holds ranges only, and the 90-minute run replaces it

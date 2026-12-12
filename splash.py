@@ -168,6 +168,9 @@ def plan(survivor, k=60):
         # a week already picked (made on Splash, games not played) counts as used
         picked_ahead = {int(wk) for wk in e["picks"]}
         opts = week_options(weeks, used, first) if alive and first else {}
+        # teams we will not pick against (Mark won't go against his Giants)
+        avoid = set(cfg.get("never_against", []))
+        opts = {w: [r for r in rs if r[1] not in avoid] for w, rs in opts.items()}
         for wk in picked_ahead:
             opts.pop(wk, None)
         paths = best_paths(opts, k=k) if opts else []
@@ -199,6 +202,7 @@ def report(survivor):
            if not g["final"] and not on_slate(g)]
     out = {"contest": cfg["contest"], "prize": cfg["prize"], "rules": cfg["rules"],
            "deadline": cfg.get("deadline"), "field": cfg.get("field"),
+           "never_against": cfg.get("never_against", []),
            "first_week": first, "as_of": survivor.get("as_of"), "off_slate": off,
            "entries": []}
     for i, e in enumerate(entries):

@@ -3,6 +3,7 @@
  "prize": 150000,
  "rules": "Pick 2 winners straight up each week. Both must win to advance. A team can be used only once per entry. Last entry standing wins it all; if everyone left goes out in the same week, or several survive the final week, they split the prize.",
  "deadline": "Picks lock Sunday 1:00 PM ET each week",
+ "never_against": ["NYG"],
  "field": {"alive": 471, "entered": 1651, "as_of_week": 12},
  "entries": [
   {"name": "Entry 1", "picks": {
