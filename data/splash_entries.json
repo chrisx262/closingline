@@ -1,0 +1,15 @@
+{
+ "contest": "Tambo and Hoop's $150K Bloody Survivor (Splash)",
+ "prize": 150000,
+ "rules": "Pick 2 winners straight up each week. Both must win to advance. A team can be used only once per entry. Last entry standing wins it all; if everyone left goes out in the same week, or several survive the final week, they split the prize.",
+ "deadline": "Picks lock Sunday 1:00 PM ET each week",
+ "field": {"alive": 471, "entered": 1651, "as_of_week": 12},
+ "entries": [
+  {"name": "Entry 1", "picks": {
+    "9": ["SF", "KC"], "10": ["BUF", "JAX"], "11": ["CHI", "DEN"],
+    "12": ["MIN", "CIN"], "13": ["GB", "DET"]}},
+  {"name": "Entry 2", "picks": {
+    "9": ["DET", "SF"], "10": ["LA", "JAX"], "11": ["KC", "BUF"],
+    "12": ["CIN", "NYG"], "13": ["DEN", "GB"]}}
+ ]
+}

@@ -304,6 +304,32 @@ check("best 4: QB passing over skipped in bad weather",
       not _gd.pick_best([_card("g", [_r("Q1", "pass_yds", 240.5)], bad=True)], _fl))
 check("props page has the best-4 box", 'id="pbest4"' in c.get("/props").text)
 check("home menu links to the props page", 'href="/props"' in c.get("/").text)
+# Splash survivor: 2 picks a week, no team twice, exact best path
+import splash as _sp, itertools as _it
+_wks = {14: [("A", "a", .9), ("B", "b", .8), ("C", "c", .7), ("D", "d", .6)],
+        15: [("A", "x", .95), ("B", "y", .6), ("C", "z", .65), ("E", "e", .5)]}
+def _brute(o):
+    best = 0
+    for p14 in _it.combinations(o[14], 2):
+        for p15 in _it.combinations(o[15], 2):
+            ts = [x[0] for x in p14 + p15]
+            if len(set(ts)) == 4:
+                best = max(best, p14[0][2] * p14[1][2] * p15[0][2] * p15[1][2])
+    return best
+_bp = _sp.best_paths(_wks, k=3)
+check("splash: solver finds the exact best path", abs(_bp[0][0] - _brute(_wks)) < 1e-9)
+check("splash: best path saves A for the week it is needed more",
+      {t[0] for t in _bp[0][1][15]} >= {"A"})
+check("splash: no team used twice in a path",
+      all(len(_sp.picks_of(p)) == len({t for _, t in _sp.picks_of(p)}) for _, p in _bp))
+check("splash: never both sides of one game",
+      all(a[1] != b[0] for a, b in _sp.best_paths({14: [("A", "B", .6), ("B", "A", .4), ("C", "D", .5)]})[0][1].values()))
+check("splash: Sunday game on the slate, Thursday off",
+      _sp.on_slate({"kickoff": "2026-12-13T18:00:00"}) and not _sp.on_slate({"kickoff": "2026-12-11T01:15:00"}))
+check("splash: page has the plan", 'id="splan"' in c.get("/survivor/splash").text)
+_sd = c.get("/data/splash")
+check("splash: data endpoint answers with both entries",
+      _sd.status_code == 200 and len(_sd.json()["entries"]) == 2)
 # early look: a preview card holds ranges only, and the 90-minute run replaces it
 import tempfile as _tf, json
 from datetime import datetime as _dt, timedelta as _td, timezone as _tz

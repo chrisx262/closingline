@@ -787,3 +787,8 @@ pushing to GitHub does NOT deploy. Ship with `railway up --detach` from
 ## 2026-12-11 — Missed Thursday window: catch-up pick
 - The Mac slept through the week 14 TNF window (4:40-8:15 PM CT), so no best 4 were picked. `game_day.py` now picks the week's best 4 from the games still to come whenever a game has started and the week is not yet picked (or with `--pick-week`). Week 14 was picked Friday night: only 3 plays qualified.
 - A keep-awake launchd job (caffeinate) needs the owner's OK.
+
+## 2026-12-11 — Splash survivor helper (/survivor/splash)
+- Chris and Mark's two entries in Tambo and Hoop's $150K Bloody Survivor (Splash): 2 straight-up winners a week, no team twice per entry. Entries live in data/splash_entries.json (weeks 9-13 from Chris's screenshot; add each week's picks there).
+- splash.py solves each entry's most likely path through week 18 exactly (branch and bound over win probabilities from /data/survivor). Plan = each entry's own best path (maximises expected survivors); the page also shows how much splitting the two entries up would change the chance at least one survives.
+- Assumption: only Sunday/Monday games are on the slate (picks lock Sunday 1 PM ET). Owner to confirm.

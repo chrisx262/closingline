@@ -1514,6 +1514,17 @@ def circa_selections(week: Optional[int] = None, season: Optional[int] = None,
             "note": ("A tie eliminates in Circa, so a tie counts as out.")}
 
 
+@app.get("/data/splash")
+def splash_data(s: Session = Depends(db)):
+    """Chris and Mark's Splash survivor entries: used teams, each entry's most
+    likely path through the rest of the season, and this week's board."""
+    import splash
+    cfg = splash.load_entries()
+    first = min(int(w) for e in cfg["entries"] for w in e["picks"])
+    return splash.report(survivor_data(weeks=19 - first, season=cfg.get("season", 2026),
+                                       start_week=first, s=s))
+
+
 @app.get("/data/props")
 def props_board():
     """This week's tracked prop picks, the running record, and the defense lists.
@@ -1673,6 +1684,12 @@ def props_page():
 def circa_field():
     from circa_page import CIRCA_HTML
     return CIRCA_HTML
+
+
+@app.get("/survivor/splash", response_class=HTMLResponse)
+def survivor_splash():
+    from splash_page import SPLASH_HTML
+    return SPLASH_HTML
 
 
 @app.get("/survivor/sim", response_class=HTMLResponse)
