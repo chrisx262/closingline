@@ -783,3 +783,7 @@ pushing to GitHub does NOT deploy. Ship with `railway up --detach` from
 ## 2026-12-06 — Game day: early look
 - `scripts/game_day.py --preview` builds early-look cards (floor/typical/ceiling vs the posted lines, weather, total) for every game still to come, with no picks. The normal 90-minute run replaces each one with the real card once the inactives are posted. The page labels them "early look".
 - If ESPN's scoreboard hiccups (SSL errors on Dec 4-5), the job keeps the current week and tries again next run instead of crashing.
+
+## 2026-12-11 — Missed Thursday window: catch-up pick
+- The Mac slept through the week 14 TNF window (4:40-8:15 PM CT), so no best 4 were picked. `game_day.py` now picks the week's best 4 from the games still to come whenever a game has started and the week is not yet picked (or with `--pick-week`). Week 14 was picked Friday night: only 3 plays qualified.
+- A keep-awake launchd job (caffeinate) needs the owner's OK.

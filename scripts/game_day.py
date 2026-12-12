@@ -341,7 +341,7 @@ def current_week(season):
     return r.get("week", {}).get("number")
 
 
-def main(now, only=None, preview=False):
+def main(now, only=None, preview=False, pick_week=False):
     board = json.load(open(pw.BOARD))
     season, week = board["season"], board["week"]
     cur = current_week(season)
@@ -396,6 +396,39 @@ def main(now, only=None, preview=False):
         changed = True
         log(f"best 4 {b['player']}: {b['actual'] or '-'} -> {b['result']}")
 
+    stamp = now.strftime("%Y-%m-%dT%H:%MZ")
+    proj_rows = None
+
+    def log_pick(kind, g, r):
+        best.append({"logged_at_utc": stamp, "season": season, "week": week,
+                     "day": et_day(g["kick"]), "kind": kind, "event": g["id"],
+                     "player": r["player"], "pos": r["pos"], "team": r["team"],
+                     "opp": r["opp"], "stat": r["stat"],
+                     "side": "Under" if r["call"] == "UNDER" else "Over",
+                     # rows reaching here are UNDER calls or projection overs
+                     "line": r["line"], "price": r.get("under_price", "")
+                     if r["call"] == "UNDER" else r["over_price"],
+                     "why": r["why"], "status": "", "result": "", "actual": ""})
+        log(f"best ({kind}): {r['player']} {r['line']} {r['stat']} - {r['why']}")
+
+    def pick_the_week(cards):
+        # the week's best 4 from every game still to come. Later games use the
+        # injury report; each game's own 90-minute check marks a pick OUT if
+        # he is inactive
+        by_id = {x["id"]: x for x in sched}
+        for gid, r in pick_best(cards, proj_rows):
+            log_pick("week", by_id[gid], r)
+        data["week_picked"] = stamp
+
+    if not data.get("week_picked") and any(x["state"] != "pre" for x in sched):
+        pick_week = True        # a game started with no pick made (Mac asleep Thursday)
+    if pick_week and not data.get("week_picked"):
+        # catch-up: pick from the games still to come
+        proj_rows = first_look(season, week)
+        pick_the_week([build_card(x, season, week, *ready())
+                       for x in sched if x["state"] == "pre"])
+        changed = True
+
     for g in sched:
         card = have.get(g["id"])
         if card and not card["graded"] and g["final"]:
@@ -418,33 +451,14 @@ def main(now, only=None, preview=False):
                 and now < g["kick"] - LATE:
             log(f"{g['name']}: inactives not posted yet"); continue
         card = build_card(g, season, week, *ready())
-        stamp = now.strftime("%Y-%m-%dT%H:%MZ")
-        proj_rows = first_look(season, week)
-
-        def log_pick(kind, gid, r):
-            best.append({"logged_at_utc": stamp, "season": season, "week": week,
-                         "day": et_day(g["kick"]), "kind": kind, "event": gid,
-                         "player": r["player"], "pos": r["pos"], "team": r["team"],
-                         "opp": r["opp"], "stat": r["stat"],
-                         "side": "Under" if r["call"] == "UNDER" else "Over",
-                         # rows reaching here are UNDER calls or projection overs
-                         "line": r["line"], "price": r.get("under_price", "")
-                         if r["call"] == "UNDER" else r["over_price"],
-                         "why": r["why"], "status": "", "result": "", "actual": ""})
-            log(f"best ({kind}): {r['player']} {r['line']} {r['stat']} - {r['why']}")
-
+        proj_rows = first_look(season, week) if proj_rows is None else proj_rows
         if not data.get("week_picked"):
-            # first window of the week (usually Thursday): the week's best 4 from
-            # every game still to come. Later games use the injury report; each
-            # game's own 90-minute check marks a pick OUT if he is inactive
+            # first window of the week (usually Thursday)
             rest = [x for x in sched if x["state"] == "pre" and x["id"] != g["id"]]
-            pool = [card] + [build_card(x, season, week, *ready()) for x in rest]
-            for gid, r in pick_best(pool, proj_rows):
-                log_pick("week", gid, r)
-            data["week_picked"] = stamp
+            pick_the_week([card] + [build_card(x, season, week, *ready()) for x in rest])
         # this game's own best (up to 2), picked with the inactives in hand
         for gid, r in pick_best([card], proj_rows, n=2):
-            log_pick("game", gid, r)
+            log_pick("game", g, r)
         for b in best:
             if b["event"] == g["id"] and not b["status"]:
                 gone = any(gp.same(o, b["player"]) for o in card["out"])
@@ -484,5 +498,5 @@ if __name__ == "__main__":
     if "--now" in sys.argv:
         now = datetime.fromisoformat(sys.argv[sys.argv.index("--now") + 1])
     only = sys.argv[sys.argv.index("--game") + 1] if "--game" in sys.argv else None
-    if main(now, only, "--preview" in sys.argv) and "--no-publish" not in sys.argv:
+    if main(now, only, "--preview" in sys.argv, "--pick-week" in sys.argv) and "--no-publish" not in sys.argv:
         publish()

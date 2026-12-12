@@ -331,7 +331,19 @@ _gd.main(_kick - _td(hours=3))                  # still early: the preview stays
 _still = json.load(open(_gd.OUT))
 _gd.main(_kick - _td(minutes=80))               # window: rebuilt for real
 _fin = json.load(open(_gd.OUT))
+# catch-up: the week's best 4 picked right away when the first window was missed
+_save["pick_best"] = _gd.pick_best
+_picked = []
+_gd.read_best = lambda: _picked
+_gd.pick_best = lambda cards, proj, n=4: [("g1", {"player": "Q1", "pos": "QB", "team": "AAA", "opp": "BBB",
+                                                   "stat": "pass_yds", "call": "OVER", "line": 240.5,
+                                                   "over_price": -110, "why": "x"})][:n]
+_gd.OUT = os.path.join(_tmp, "gd2.json")
+_gd.main(_kick - _td(hours=30), pick_week=True)
+_wk = json.load(open(_gd.OUT))
 for _k, _v in _save.items(): setattr(_gd, _k, _v)
+check("game day: catch-up picks the week's best 4 now and marks the week picked",
+      [b["kind"] for b in _picked] == ["week"] and bool(_wk.get("week_picked")))
 _gd.fc.inactives = _save_inact
 check("game day: early look builds a preview card", [c.get("preview") for c in _pv["games"]] == [True])
 check("game day: preview kept until the 90-minute window", _still["games"][0].get("preview") is True)
