@@ -75,3 +75,12 @@ checked_at_utc,season,week,kind,team,player,status,starter,note
 2026-12-07T00:10Z,2026,13,range,PIT,M.Rudolph,confirmed,,"active, starting"
 2026-12-07T23:54Z,2026,13,range,SEA,S.Darnold,confirmed,,"active, starting"
 2026-12-07T23:54Z,2026,13,range,SEA,Z.Charbonnet,confirmed,,"active, starting"
+2026-12-13T16:44Z,2026,14,range,CLE,Q.Judkins,OUT,Dylan Sampson,Dylan Sampson has no starts this season - no range
+2026-12-13T16:44Z,2026,14,range,MIA,O.Gordon,OUT,Jaylen Wright,Jaylen Wright has no starts this season - no range
+2026-12-13T16:44Z,2026,14,range,CHI,C.Williams,confirmed,,"active, starting"
+2026-12-13T16:44Z,2026,14,range,DEN,J.Coleman,confirmed,,"active, starting"
+2026-12-13T16:44Z,2026,14,range,PHI,J.Milton,confirmed,,"active, starting"
+2026-12-13T16:44Z,2026,14,range,PHI,S.Barkley,confirmed,,"active, starting"
+2026-12-13T16:44Z,2026,14,range,IND,A.RichardsonSr.,backup?,Anthony Richardson Sr.,depth chart lists Anthony Richardson Sr. first - range kept
+2026-12-13T16:44Z,2026,14,range,WAS,J.Daniels,confirmed,,"active, starting"
+2026-12-13T16:44Z,2026,14,range,HOU,C.Stroud,confirmed,,"active, starting"
