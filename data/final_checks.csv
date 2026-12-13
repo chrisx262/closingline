@@ -84,3 +84,7 @@ checked_at_utc,season,week,kind,team,player,status,starter,note
 2026-12-13T16:44Z,2026,14,range,IND,A.RichardsonSr.,backup?,Anthony Richardson Sr.,depth chart lists Anthony Richardson Sr. first - range kept
 2026-12-13T16:44Z,2026,14,range,WAS,J.Daniels,confirmed,,"active, starting"
 2026-12-13T16:44Z,2026,14,range,HOU,C.Stroud,confirmed,,"active, starting"
+2026-12-13T16:54Z,2026,14,range,DET,J.Goff,confirmed,,"active, starting"
+2026-12-13T16:54Z,2026,14,range,TEN,C.Ward,confirmed,,"active, starting"
+2026-12-13T16:54Z,2026,14,range,CAR,B.Young,confirmed,,"active, starting"
+2026-12-13T16:54Z,2026,14,range,NO,T.Etienne,confirmed,,"active, starting"
