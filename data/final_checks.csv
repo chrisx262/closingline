@@ -88,3 +88,6 @@ checked_at_utc,season,week,kind,team,player,status,starter,note
 2026-12-13T16:54Z,2026,14,range,TEN,C.Ward,confirmed,,"active, starting"
 2026-12-13T16:54Z,2026,14,range,CAR,B.Young,confirmed,,"active, starting"
 2026-12-13T16:54Z,2026,14,range,NO,T.Etienne,confirmed,,"active, starting"
+2026-12-13T19:48Z,2026,14,range,LV,F.Mendoza,confirmed,,"active, starting"
+2026-12-13T19:48Z,2026,14,range,LAC,J.Herbert,confirmed,,"active, starting"
+2026-12-13T19:48Z,2026,14,range,LAC,O.Hampton,confirmed,,"active, starting"
