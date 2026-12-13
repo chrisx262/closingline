@@ -303,6 +303,7 @@ check("best 4: at most two per game, underdog RBs left out", [g for g, _ in _b] 
 check("best 4: QB passing over skipped in bad weather",
       not _gd.pick_best([_card("g", [_r("Q1", "pass_yds", 240.5)], bad=True)], _fl))
 check("props page has the best-4 box", 'id="pbest4"' in c.get("/props").text)
+check("props page has today's pool of green calls", 'id="ppool"' in c.get("/props").text)
 check("home menu links to the props page", 'href="/props"' in c.get("/").text)
 # Splash survivor: 2 picks a week, no team twice, exact best path
 import splash as _sp, itertools as _it

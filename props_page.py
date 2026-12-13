@@ -80,6 +80,12 @@ CONTENT = """
   (favored, worst-8 run D, projection 10+ over the line, 21-10), then QB passing overs vs a
   worst-8 pass D (good weather, normal total). At most two per game. Logged before kickoff and
   never edited; a player ruled inactive is void.</p>
+  <h3>Today's pool</h3>
+  <p class="pnote">Every green call on the game cards below in one list, strongest first. &#9733; = my 4:
+  the week's tested best bets first, then the strongest green calls to fill out the 4 (receivers and
+  other untested calls are small stakes). Pick your own 4 from the pool if you like. Each row says
+  whether its game has had the final 90-minute check with the inactives; until then it is an early look.</p>
+  <div id="ppool"></div>
   <div id="pbest4"></div>
   <div id="pgameday"></div>
   <h2>This week's <em>picks</em></h2>
@@ -198,8 +204,55 @@ function renderBest4(d){
     table(all.filter(function(b){return b.kind==='game';}),'game','Each game adds its picks 90 minutes before kickoff.');
 }
 
+function renderPool(d){
+  var el=document.getElementById('ppool'), games=d.game_day||[], rows=[];
+  games.forEach(function(c){c.rows.forEach(function(r){
+    if(r.call==='OVER'||r.call==='UNDER')rows.push({r:r,c:c});});});
+  if(!rows.length){el.innerHTML='<div class="empty">No green calls yet.</div>';return;}
+  var best=(d.best4||[]).filter(function(b){return String(b.week)===String(d.week)&&b.kind==='week';});
+  function isBest(r){return best.some(function(b){return b.stat===r.stat&&b.player===r.player;});}
+  // a tested best bet stays in the pool even when its card row is not green
+  best.forEach(function(b){
+    if(rows.some(function(x){return x.r.stat===b.stat&&x.r.player===b.player;}))return;
+    games.forEach(function(c){c.rows.forEach(function(r){
+      if(r.stat===b.stat&&r.player===b.player)
+        rows.push({r:Object.assign({},r,{call:b.side==='Under'?'UNDER':'OVER'}),c:c});});});
+  });
+  function score(r){
+    if(r.call==='UNDER')return 3;
+    return (r.over_rate||0)+0.25*Math.min((r.typical-r.line)/Math.max(r.line,1),1);
+  }
+  // fillers for my 4: 6+ games, and not a line far under his usual (role change)
+  function solid(r){return r.n>=6&&r.line>=0.5*r.typical;}
+  rows.forEach(function(x){x.best=isBest(x.r);
+    x.s=score(x.r)+(x.best?10:0)-(!x.best&&!solid(x.r)?5:0);});
+  rows.sort(function(a,b){return b.s-a.s;});
+  var mine=0;
+  rows.forEach(function(x){if(mine<4&&(x.best||solid(x.r))){x.mine=true;mine++;}});
+  rows.forEach(function(x){x.thin=!x.best&&!solid(x.r);});
+  var t='<table class="pp"><tr><th></th><th>Bet</th><th>Game</th><th class="n">Price</th><th>Floor / typ / ceil</th><th>Over in</th><th>Check</th><th>Result</th></tr>';
+  rows.forEach(function(x){
+    var r=x.r,c=x.c, side=r.call==='UNDER'?'Under':'Over';
+    var price=r.call==='UNDER'?r.under_price:r.over_price;
+    var res='';
+    if(r.actual!==null&&r.actual!==undefined){
+      var won=r.call==='UNDER'?r.actual<r.line:r.actual>r.line;
+      res='<span class="res '+(won?'win':'loss')+'">'+(won?'win':'loss')+' ('+esc(r.actual)+')</span>';
+    }
+    t+='<tr'+(x.mine?' class="callrow"':'')+'><td>'+(x.mine?'&#9733;':'')+'</td><td><b>'+esc(r.player)+'</b> '+esc(r.pos)+
+      '<br>'+side+' '+esc(r.line)+' '+esc(GSTAT[r.stat]||r.stat)+(x.best?' <span class="lean">tested</span>':'')+
+      (x.thin?' <span class="fin">'+(r.n<6?'few games':'line far under his usual')+'</span>':'')+
+      '</td><td>'+esc(c.game)+(c.weather&&c.weather.bad?' <span class="fin bad">bad weather</span>':'')+
+      '</td><td class="n">'+esc(price)+'</td><td>'+r.floor+' / '+r.typical+' / '+r.ceiling+'</td><td>'+r.over+'/'+r.n+
+      '</td><td>'+(c.preview?'<span class="fin">early look</span>':'<span class="fin ok">&#10003; final</span>')+
+      '</td><td>'+res+'</td></tr>';
+  });
+  el.innerHTML='<div class="pscroll">'+t+'</table></div>';
+}
+
 function renderProps(d){
   renderGameDay(d.game_day);
+  renderPool(d);
   renderBest4(d);
   document.getElementById('pweek').innerHTML=
     'Season <b>'+esc(d.season)+'</b> &middot; Week <b>'+esc(d.week)+'</b>'+
