@@ -5245,7 +5245,7 @@
      ],
      "over": 3,
      "over_rate": 0.43,
-     "actual": null,
+     "actual": 234.0,
      "call": "",
      "why": "",
      "fav_by": 9.5
@@ -5270,7 +5270,7 @@
      ],
      "over": 3,
      "over_rate": 0.43,
-     "actual": null,
+     "actual": 18.0,
      "call": "",
      "why": "",
      "fav_by": 9.5
@@ -5295,7 +5295,7 @@
      ],
      "over": 9,
      "over_rate": 1.0,
-     "actual": null,
+     "actual": 45.0,
      "call": "watch",
      "why": "underdog - teams that fall behind stop running",
      "fav_by": -9.5
@@ -5319,7 +5319,7 @@
      ],
      "over": 2,
      "over_rate": 1.0,
-     "actual": null,
+     "actual": 5.0,
      "call": "",
      "why": "fewer than 3 games",
      "fav_by": -9.5
@@ -5344,7 +5344,7 @@
      ],
      "over": 5,
      "over_rate": 1.0,
-     "actual": null,
+     "actual": 7.0,
      "call": "",
      "why": "line too small",
      "fav_by": -9.5
@@ -5369,7 +5369,7 @@
      ],
      "over": 3,
      "over_rate": 0.6,
-     "actual": null,
+     "actual": 65.0,
      "call": "",
      "why": "",
      "fav_by": 9.5
@@ -5394,7 +5394,7 @@
      ],
      "over": 6,
      "over_rate": 0.86,
-     "actual": null,
+     "actual": 72.0,
      "call": "OVER",
      "why": "typical 75, over in 6/7",
      "fav_by": 9.5
@@ -5419,7 +5419,7 @@
      ],
      "over": 1,
      "over_rate": 0.25,
-     "actual": null,
+     "actual": 24.0,
      "call": "",
      "why": "line too small",
      "fav_by": 9.5
@@ -5444,7 +5444,7 @@
      ],
      "over": 6,
      "over_rate": 0.5,
-     "actual": null,
+     "actual": 66.0,
      "call": "",
      "why": "",
      "fav_by": -9.5
@@ -5469,7 +5469,7 @@
      ],
      "over": 5,
      "over_rate": 0.42,
-     "actual": null,
+     "actual": 0.0,
      "call": "",
      "why": "",
      "fav_by": -9.5
@@ -5494,7 +5494,7 @@
      ],
      "over": 5,
      "over_rate": 0.45,
-     "actual": null,
+     "actual": 0.0,
      "call": "",
      "why": "",
      "fav_by": -9.5
@@ -5519,7 +5519,7 @@
      ],
      "over": 9,
      "over_rate": 0.75,
-     "actual": null,
+     "actual": 171.0,
      "call": "",
      "why": "low game total (39.5)",
      "fav_by": 9.5
@@ -5544,7 +5544,7 @@
      ],
      "over": 5,
      "over_rate": 0.5,
-     "actual": null,
+     "actual": 2.0,
      "call": "",
      "why": "",
      "fav_by": 9.5
@@ -5569,7 +5569,7 @@
      ],
      "over": 5,
      "over_rate": 0.56,
-     "actual": null,
+     "actual": 17.0,
      "call": "",
      "why": "",
      "fav_by": 9.5
@@ -5619,7 +5619,7 @@
      ],
      "over": 7,
      "over_rate": 0.58,
-     "actual": null,
+     "actual": 66.0,
      "call": "",
      "why": "",
      "fav_by": -9.5
@@ -5644,13 +5644,13 @@
      ],
      "over": 4,
      "over_rate": 0.36,
-     "actual": null,
+     "actual": 10.0,
      "call": "",
      "why": "",
      "fav_by": 9.5
     }
    ],
-   "graded": false,
+   "graded": true,
    "checked_at": "2026-12-13T20:13Z"
   },
   {
