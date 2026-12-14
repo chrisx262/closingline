@@ -14,4 +14,4 @@ logged_at_utc,season,week,day,kind,event,player,pos,team,opp,stat,side,line,pric
 2026-12-13T16:46Z,2026,14,2026-12-13,game,401873114,Saquon Barkley,RB,PHI,IND,rush_yds,Over,56.5,-111,"projection 77 vs line 56.5, favored, worst-8 run D (tested 21-10)",confirmed,loss,43
 2026-12-13T16:57Z,2026,14,2026-12-13,game,401873117,Jared Goff,QB,DET,TEN,pass_attempts,Under,33.5,-123,"favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)",confirmed,win,33
 2026-12-13T16:57Z,2026,14,2026-12-13,game,401873115,Bryce Young,QB,CAR,NO,pass_attempts,Under,32.5,-124,"favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)",confirmed,win,30
-2026-12-13T19:52Z,2026,14,2026-12-13,game,401873118,Justin Herbert,QB,LAC,LV,pass_yds,Over,201.5,-114,"projection 213 vs line 201.5, worst-8 pass D",confirmed,,
+2026-12-13T19:52Z,2026,14,2026-12-13,game,401873118,Justin Herbert,QB,LAC,LV,pass_yds,Over,201.5,-114,"projection 213 vs line 201.5, worst-8 pass D",confirmed,win,272
