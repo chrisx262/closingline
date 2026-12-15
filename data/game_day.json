@@ -6797,18 +6797,18 @@
    "game": "PIT @ JAX",
    "kick": "2026-12-15T01:15:00+00:00",
    "spread": {
-    "JAX": 6.5,
-    "PIT": -6.5
+    "JAX": 5.5,
+    "PIT": -5.5
    },
    "total": 37.5,
    "weather": {
     "indoor": false,
     "bad": true,
-    "text": "62\u00b0F, wind 9 mph (gusts 18), rain/snow chance 84%",
-    "wind": 9,
-    "rain": 84,
+    "text": "65\u00b0F, wind 8 mph (gusts 17), rain/snow chance 81%",
+    "wind": 8,
+    "rain": 81,
     "snow": 0.0,
-    "temp": 62
+    "temp": 65
    },
    "out": [],
    "rows": [
@@ -6818,9 +6818,9 @@
      "team": "JAX",
      "opp": "PIT",
      "stat": "pass_yds",
-     "line": 228.5,
+     "line": 221.5,
      "over_price": -113,
-     "under_price": -114,
+     "under_price": -113,
      "n": 11,
      "floor": 149,
      "typical": 253.4,
@@ -6830,12 +6830,12 @@
       258,
       149
      ],
-     "over": 7,
-     "over_rate": 0.64,
+     "over": 8,
+     "over_rate": 0.73,
      "actual": null,
      "call": "",
-     "why": "",
-     "fav_by": 6.5
+     "why": "low game total (37.5)",
+     "fav_by": 5.5
     },
     {
      "player": "Trevor Lawrence",
@@ -6843,9 +6843,9 @@
      "team": "JAX",
      "opp": "PIT",
      "stat": "pass_attempts",
-     "line": 33.5,
-     "over_price": -107,
-     "under_price": -120,
+     "line": 31.5,
+     "over_price": -121,
+     "under_price": -106,
      "n": 11,
      "floor": 23,
      "typical": 32.3,
@@ -6860,7 +6860,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 6.5
+     "fav_by": 5.5
     },
     {
      "player": "Mason Rudolph",
@@ -6868,9 +6868,9 @@
      "team": "PIT",
      "opp": "JAX",
      "stat": "pass_yds",
-     "line": 179.5,
-     "over_price": -115,
-     "under_price": -112,
+     "line": 182.5,
+     "over_price": -114,
+     "under_price": -113,
      "n": 2,
      "floor": 142,
      "typical": 214.0,
@@ -6884,7 +6884,7 @@
      "actual": null,
      "call": "",
      "why": "fewer than 3 games",
-     "fav_by": -6.5
+     "fav_by": -5.5
     },
     {
      "player": "Mason Rudolph",
@@ -6892,9 +6892,9 @@
      "team": "PIT",
      "opp": "JAX",
      "stat": "pass_attempts",
-     "line": 30.5,
-     "over_price": -110,
-     "under_price": -120,
+     "line": 29.5,
+     "over_price": -105,
+     "under_price": -124,
      "n": 2,
      "floor": 15,
      "typical": 22.0,
@@ -6908,7 +6908,57 @@
      "actual": null,
      "call": "",
      "why": "fewer than 3 games",
-     "fav_by": -6.5
+     "fav_by": -5.5
+    },
+    {
+     "player": "Bhayshul Tuten",
+     "pos": "RB",
+     "team": "JAX",
+     "opp": "PIT",
+     "stat": "rush_yds",
+     "line": 49.5,
+     "over_price": -115,
+     "under_price": -115,
+     "n": 10,
+     "floor": 29,
+     "typical": 63.6,
+     "ceiling": 104,
+     "last3": [
+      29,
+      88,
+      33
+     ],
+     "over": 7,
+     "over_rate": 0.7,
+     "actual": null,
+     "call": "OVER",
+     "why": "typical 64, over in 7/10",
+     "fav_by": 5.5
+    },
+    {
+     "player": "Bhayshul Tuten",
+     "pos": "RB",
+     "team": "JAX",
+     "opp": "PIT",
+     "stat": "rec_yds",
+     "line": 13.5,
+     "over_price": -113,
+     "under_price": -112,
+     "n": 8,
+     "floor": -3,
+     "typical": 25.3,
+     "ceiling": 55,
+     "last3": [
+      55,
+      25,
+      20
+     ],
+     "over": 7,
+     "over_rate": 0.88,
+     "actual": null,
+     "call": "",
+     "why": "line too small",
+     "fav_by": 5.5
     },
     {
      "player": "Jaylen Warren",
@@ -6916,9 +6966,9 @@
      "team": "PIT",
      "opp": "JAX",
      "stat": "rush_yds",
-     "line": 57.5,
-     "over_price": -112,
-     "under_price": -114,
+     "line": 55.5,
+     "over_price": -110,
+     "under_price": -115,
      "n": 12,
      "floor": 15,
      "typical": 69.8,
@@ -6933,7 +6983,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -6.5
+     "fav_by": -5.5
     },
     {
      "player": "Rico Dowdle",
@@ -6941,9 +6991,9 @@
      "team": "PIT",
      "opp": "JAX",
      "stat": "rush_yds",
-     "line": 30.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 27.5,
+     "over_price": -115,
+     "under_price": -111,
      "n": 8,
      "floor": 15,
      "typical": 33.3,
@@ -6958,7 +7008,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -6.5
+     "fav_by": -5.5
     },
     {
      "player": "Jaylen Warren",
@@ -6967,7 +7017,7 @@
      "opp": "JAX",
      "stat": "rec_yds",
      "line": 17.5,
-     "over_price": -118,
+     "over_price": -116,
      "under_price": -110,
      "n": 12,
      "floor": 0,
@@ -6983,7 +7033,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -6.5
+     "fav_by": -5.5
     },
     {
      "player": "Rico Dowdle",
@@ -6991,9 +7041,9 @@
      "team": "PIT",
      "opp": "JAX",
      "stat": "rec_yds",
-     "line": 7.5,
+     "line": 6.5,
      "over_price": -115,
-     "under_price": -112,
+     "under_price": -111,
      "n": 6,
      "floor": 6,
      "typical": 14.5,
@@ -7008,7 +7058,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -6.5
+     "fav_by": -5.5
     },
     {
      "player": "Jakobi Meyers",
@@ -7016,9 +7066,9 @@
      "team": "JAX",
      "opp": "PIT",
      "stat": "rec_yds",
-     "line": 53.5,
+     "line": 55.5,
      "over_price": -114,
-     "under_price": -114,
+     "under_price": -113,
      "n": 11,
      "floor": 24,
      "typical": 55.4,
@@ -7033,7 +7083,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 6.5
+     "fav_by": 5.5
     },
     {
      "player": "Josh Cameron",
@@ -7042,8 +7092,8 @@
      "opp": "PIT",
      "stat": "rec_yds",
      "line": 35.5,
-     "over_price": -114,
-     "under_price": -114,
+     "over_price": -115,
+     "under_price": -110,
      "n": 8,
      "floor": 12,
      "typical": 37.0,
@@ -7058,7 +7108,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 6.5
+     "fav_by": 5.5
     },
     {
      "player": "Brian Thomas Jr",
@@ -7067,8 +7117,8 @@
      "opp": "PIT",
      "stat": "rec_yds",
      "line": 15.5,
-     "over_price": -113,
-     "under_price": -113,
+     "over_price": -116,
+     "under_price": -110,
      "n": 10,
      "floor": 0,
      "typical": 15.4,
@@ -7083,7 +7133,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 6.5
+     "fav_by": 5.5
     },
     {
      "player": "Travis Hunter",
@@ -7092,8 +7142,8 @@
      "opp": "PIT",
      "stat": "rec_yds",
      "line": 14.5,
-     "over_price": -114,
-     "under_price": -114,
+     "over_price": -110,
+     "under_price": -117,
      "n": 4,
      "floor": 0,
      "typical": 22.5,
@@ -7108,7 +7158,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 6.5
+     "fav_by": 5.5
     },
     {
      "player": "DK Metcalf",
@@ -7116,9 +7166,9 @@
      "team": "PIT",
      "opp": "JAX",
      "stat": "rec_yds",
-     "line": 41.5,
-     "over_price": -120,
-     "under_price": -109,
+     "line": 40.5,
+     "over_price": -115,
+     "under_price": -114,
      "n": 12,
      "floor": 2,
      "typical": 41.2,
@@ -7133,7 +7183,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -6.5
+     "fav_by": -5.5
     },
     {
      "player": "Germie Bernard",
@@ -7142,8 +7192,8 @@
      "opp": "JAX",
      "stat": "rec_yds",
      "line": 19.5,
-     "over_price": -115,
-     "under_price": -114,
+     "over_price": -113,
+     "under_price": -113,
      "n": 10,
      "floor": 0,
      "typical": 36.0,
@@ -7158,7 +7208,7 @@
      "actual": null,
      "call": "",
      "why": "low game total (37.5)",
-     "fav_by": -6.5
+     "fav_by": -5.5
     },
     {
      "player": "Michael Pittman Jr.",
@@ -7167,7 +7217,7 @@
      "opp": "JAX",
      "stat": "rec_yds",
      "line": 12.5,
-     "over_price": -114,
+     "over_price": -115,
      "under_price": -114,
      "n": 5,
      "floor": 7,
@@ -7183,7 +7233,31 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -6.5
+     "fav_by": -5.5
+    },
+    {
+     "player": "Max Hurleman",
+     "pos": "WR",
+     "team": "PIT",
+     "opp": "JAX",
+     "stat": "rec_yds",
+     "line": 7.5,
+     "over_price": -117,
+     "under_price": -110,
+     "n": 2,
+     "floor": 56,
+     "typical": 58.5,
+     "ceiling": 61,
+     "last3": [
+      61,
+      56
+     ],
+     "over": 2,
+     "over_rate": 1.0,
+     "actual": null,
+     "call": "",
+     "why": "fewer than 3 games",
+     "fav_by": -5.5
     },
     {
      "player": "Brenton Strange",
@@ -7191,9 +7265,9 @@
      "team": "JAX",
      "opp": "PIT",
      "stat": "rec_yds",
-     "line": 33.5,
-     "over_price": -114,
-     "under_price": -115,
+     "line": 34.5,
+     "over_price": -113,
+     "under_price": -113,
      "n": 11,
      "floor": 9,
      "typical": 37.2,
@@ -7208,7 +7282,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 6.5
+     "fav_by": 5.5
     },
     {
      "player": "Nate Boerkircher",
@@ -7216,9 +7290,9 @@
      "team": "JAX",
      "opp": "PIT",
      "stat": "rec_yds",
-     "line": 9.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 8.5,
+     "over_price": -113,
+     "under_price": -115,
      "n": 6,
      "floor": 8,
      "typical": 14.2,
@@ -7233,7 +7307,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 6.5
+     "fav_by": 5.5
     },
     {
      "player": "Pat Freiermuth",
@@ -7241,9 +7315,9 @@
      "team": "PIT",
      "opp": "JAX",
      "stat": "rec_yds",
-     "line": 20.5,
+     "line": 21.5,
      "over_price": -110,
-     "under_price": -115,
+     "under_price": -118,
      "n": 11,
      "floor": 11,
      "typical": 31.1,
@@ -7258,7 +7332,7 @@
      "actual": null,
      "call": "",
      "why": "low game total (37.5)",
-     "fav_by": -6.5
+     "fav_by": -5.5
     },
     {
      "player": "Darnell Washington",
@@ -7267,8 +7341,8 @@
      "opp": "JAX",
      "stat": "rec_yds",
      "line": 12.5,
-     "over_price": -114,
-     "under_price": -114,
+     "over_price": -113,
+     "under_price": -113,
      "n": 10,
      "floor": 5,
      "typical": 29.0,
@@ -7283,12 +7357,11 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -6.5
+     "fav_by": -5.5
     }
    ],
    "graded": false,
-   "checked_at": "2026-12-13T13:36Z",
-   "preview": true
+   "checked_at": "2026-12-15T00:09Z"
   }
  ],
  "week_picked": "2026-12-12T01:47Z"
