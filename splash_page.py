@@ -148,7 +148,7 @@ function renderSplash(d){
     ' (Mark\u2019s team) in any week. That costs a little; the boards leave those games out.');
   notes=notes.concat(['Grey italic = planned, not picked yet. The plan updates itself as the lines move and as results come in.',
     'Week 18 is the shakiest: teams that have clinched rest their starters, so those numbers can swing a lot late in the week.',
-    'Only Sunday and Monday games are counted, since picks lock Sunday 1:00 PM ET. Left out: '+
+    'Only Saturday, Sunday and Monday games are counted. Left out: '+
       (d.off_slate||[]).map(function(o){return 'wk '+o.week+' '+o.game;}).join(', ')+'.']);
   if(d.both!=null)notes.push('Both entries get through: '+pct(d.both,1)+'. They share several picks, so a single upset can '+
     'knock out both. Splitting them up (best combination found) moves the chance that at least one gets through from '+

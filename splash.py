@@ -35,12 +35,13 @@ def load_entries():
 
 
 def on_slate(g):
-    """Picks lock Sunday 1:00 PM ET, so the slate is the Sunday and Monday
-    games; Thursday, Friday and Saturday games are left out."""
+    """The Saturday, Sunday and Monday games (Splash takes Saturday picks --
+    Entry 2 used SEA on a Saturday in week 15); Thursday and Friday games are
+    left out until confirmed."""
     k = datetime.fromisoformat(g["kickoff"].replace("Z", "+00:00"))
     if k.tzinfo is None:
         k = k.replace(tzinfo=ZoneInfo("UTC"))
-    return k.astimezone(ET).weekday() in (6, 0)
+    return k.astimezone(ET).weekday() in (5, 6, 0)
 
 
 def week_options(weeks, used, first_week):
