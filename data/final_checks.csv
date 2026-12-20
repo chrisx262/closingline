@@ -95,3 +95,12 @@ checked_at_utc,season,week,kind,team,player,status,starter,note
 2026-12-17T23:57Z,2026,15,range,SF,B.Purdy,confirmed,,"active, starting"
 2026-12-19T20:49Z,2026,15,range,SEA,Z.Charbonnet,confirmed,,"active, starting"
 2026-12-20T00:01Z,2026,15,range,BUF,J.Cook,confirmed,,"active, starting"
+2026-12-20T16:53Z,2026,15,range,GB,J.Love,confirmed,,"active, starting"
+2026-12-20T16:53Z,2026,15,range,MIA,O.Gordon,OUT,Jaylen Wright,Jaylen Wright has no starts this season - no range
+2026-12-20T16:53Z,2026,15,range,CLE,Q.Judkins,OUT,Raheim Sanders,replaced by R.Sanders (1 starts)
+2026-12-20T16:53Z,2026,15,range,TB,B.Mayfield,confirmed,,"active, starting"
+2026-12-20T16:53Z,2026,15,range,TB,B.Irving,OUT,Sean Tucker,Sean Tucker has no starts this season - no range
+2026-12-20T16:53Z,2026,15,range,WAS,J.Croskey-Merritt,confirmed,,"active, starting"
+2026-12-20T16:53Z,2026,15,range,ATL,A.Dalton,confirmed,,"active, starting"
+2026-12-20T16:53Z,2026,15,range,CIN,J.Burrow,confirmed,,"active, starting"
+2026-12-20T16:53Z,2026,15,range,CIN,C.Brown,confirmed,,"active, starting"

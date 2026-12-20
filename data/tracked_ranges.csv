@@ -99,13 +99,13 @@ logged_at_utc,season,week,list,pos,player,team,opp,games,floor,typical,ceiling,d
 2026-12-16T05:06Z,2026,15,eric,RB,Z.Charbonnet,SEA,PHI,5,58,79,111,31,155,60,inside,74,76.5,+11.5,,
 2026-12-16T05:06Z,2026,15,ours,RB,J.Cook,BUF,CHI,13,53,101,157,29,205,115,inside,75,90.5,+2.5,,
 2026-12-16T05:06Z,2026,15,ours,QB,J.Love,GB,MIA,13,145,285,387,108,304,,,256,285.5,+13.5,UNDER 33.5 att (proj 29.0),
-2026-12-16T05:06Z,2026,15,both,RB,O.Gordon,MIA,GB,8,41,70,103,29,194,,,74,,-13.5,,Doubtful
+2026-12-16T05:06Z,2026,15,both,RB,O.Gordon,MIA,GB,8,41,70,103,29,194,,void,74,,-13.5,,Doubtful
 2026-12-16T05:06Z,2026,15,ours,QB,C.Ward,TEN,IND,13,102,214,304,69,382,,,215,247.5,-0,,
 2026-12-16T05:06Z,2026,15,both,RB,T.Pollard,TEN,IND,11,48,82,129,33,144,,,78,,-0,,
 2026-12-16T05:06Z,2026,15,both,QB,A.RichardsonSr.,IND,TEN,0,,,,118,462,,,,,-0,,
-2026-12-16T05:06Z,2026,15,ours,RB,Q.Judkins,CLE,NYG,11,21,45,96,22,133,,,62,,-3,,Questionable
+2026-12-16T05:06Z,2026,15,ours,RB,Q.Judkins,CLE,NYG,11,21,45,96,22,133,,void,62,,-3,,Questionable
 2026-12-16T05:06Z,2026,15,both,QB,B.Mayfield,TB,NO,8,182,234,323,141,344,,,230,,+6.5,,
-2026-12-16T05:06Z,2026,15,eric,RB,B.Irving,TB,NO,12,46,91,170,43,174,,,80,,+6.5,,
+2026-12-16T05:06Z,2026,15,eric,RB,B.Irving,TB,NO,12,46,91,170,43,174,,void,80,,+6.5,,
 2026-12-16T05:06Z,2026,15,both,RB,J.Croskey-Merritt,WAS,ATL,8,14,54,130,34,170,,,75,63.5,+5.5,OVER 63.5 yds,
 2026-12-16T05:06Z,2026,15,eric,QB,A.Dalton,ATL,WAS,2,250,252,253,66,379,,,252,215.5,-5.5,OVER 215.5 yds,
 2026-12-16T05:06Z,2026,15,eric,QB,J.Burrow,CIN,CAR,13,141,287,462,86,412,,,276,300.5,+3.5,UNDER 36.5 att (proj 32.1),
@@ -118,3 +118,4 @@ logged_at_utc,season,week,list,pos,player,team,opp,games,floor,typical,ceiling,d
 2026-12-16T05:06Z,2026,15,both,RB,B.Corum,LA,DAL,5,93,100,184,24,165,,,98,96.5,+3.5,,
 2026-12-16T05:06Z,2026,15,eric,QB,K.Cousins,MIN,DET,14,160,256,382,81,410,,,257,242.5,+4.5,OVER 242.5 yds; UNDER 35.5 att (proj 32.1),
 2026-12-16T05:06Z,2026,15,eric,QB,P.Mahomes,KC,NE,13,165,263,382,180,372,,,250,231.5,+10.5,OVER 231.5 yds,Questionable
+2026-12-20T16:53Z,2026,15,ours,RB,R.Sanders,CLE,NYG,1,107,107,107,22,133,,,,,,,
