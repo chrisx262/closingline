@@ -5806,8 +5806,8 @@
    "game": "NYJ @ ARI",
    "kick": "2026-12-20T21:05:00+00:00",
    "spread": {
-    "ARI": -5.5,
-    "NYJ": 5.5
+    "ARI": -4.5,
+    "NYJ": 4.5
    },
    "total": 43.5,
    "weather": {
@@ -5825,7 +5825,7 @@
      "stat": "pass_yds",
      "line": 199.5,
      "over_price": -114,
-     "under_price": -114,
+     "under_price": -113,
      "n": 1,
      "floor": 309,
      "typical": 309.0,
@@ -5838,7 +5838,7 @@
      "actual": null,
      "call": "",
      "why": "fewer than 3 games",
-     "fav_by": -5.5
+     "fav_by": -4.5
     },
     {
      "player": "Kedon Slovis",
@@ -5846,9 +5846,9 @@
      "team": "ARI",
      "opp": "NYJ",
      "stat": "pass_attempts",
-     "line": 31.5,
-     "over_price": -105,
-     "under_price": -125,
+     "line": 30.5,
+     "over_price": -122,
+     "under_price": -106,
      "n": 1,
      "floor": 23,
      "typical": 23.0,
@@ -5861,7 +5861,7 @@
      "actual": null,
      "call": "",
      "why": "fewer than 3 games",
-     "fav_by": -5.5
+     "fav_by": -4.5
     },
     {
      "player": "Geno Smith",
@@ -5871,7 +5871,7 @@
      "stat": "pass_yds",
      "line": 227.5,
      "over_price": -114,
-     "under_price": -114,
+     "under_price": -113,
      "n": 13,
      "floor": 119,
      "typical": 216.0,
@@ -5886,7 +5886,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 5.5
+     "fav_by": 4.5
     },
     {
      "player": "Geno Smith",
@@ -5895,8 +5895,8 @@
      "opp": "ARI",
      "stat": "pass_attempts",
      "line": 29.5,
-     "over_price": -111,
-     "under_price": -116,
+     "over_price": -110,
+     "under_price": -118,
      "n": 13,
      "floor": 15,
      "typical": 28.9,
@@ -5911,7 +5911,82 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 5.5
+     "fav_by": 4.5
+    },
+    {
+     "player": "Tyler Allgeier",
+     "pos": "RB",
+     "team": "ARI",
+     "opp": "NYJ",
+     "stat": "rush_yds",
+     "line": 54.5,
+     "over_price": -115,
+     "under_price": -112,
+     "n": 11,
+     "floor": 10,
+     "typical": 51.9,
+     "ceiling": 147,
+     "last3": [
+      23,
+      83,
+      141
+     ],
+     "over": 4,
+     "over_rate": 0.36,
+     "actual": null,
+     "call": "",
+     "why": "",
+     "fav_by": -4.5
+    },
+    {
+     "player": "Zonovan Knight",
+     "pos": "RB",
+     "team": "ARI",
+     "opp": "NYJ",
+     "stat": "rush_yds",
+     "line": 27.5,
+     "over_price": -116,
+     "under_price": -113,
+     "n": 5,
+     "floor": 19,
+     "typical": 45.7,
+     "ceiling": 80,
+     "last3": [
+      19,
+      35,
+      54
+     ],
+     "over": 4,
+     "over_rate": 0.8,
+     "actual": null,
+     "call": "watch",
+     "why": "underdog - teams that fall behind stop running",
+     "fav_by": -4.5
+    },
+    {
+     "player": "Tyler Allgeier",
+     "pos": "RB",
+     "team": "ARI",
+     "opp": "NYJ",
+     "stat": "rec_yds",
+     "line": 8.5,
+     "over_price": -109,
+     "under_price": -118,
+     "n": 10,
+     "floor": 0,
+     "typical": 11.4,
+     "ceiling": 44,
+     "last3": [
+      44,
+      0,
+      7
+     ],
+     "over": 7,
+     "over_rate": 0.7,
+     "actual": null,
+     "call": "",
+     "why": "line too small",
+     "fav_by": -4.5
     },
     {
      "player": "Braelon Allen",
@@ -5919,9 +5994,9 @@
      "team": "NYJ",
      "opp": "ARI",
      "stat": "rush_yds",
-     "line": 59.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 57.5,
+     "over_price": -115,
+     "under_price": -113,
      "n": 12,
      "floor": 7,
      "typical": 66.1,
@@ -5931,12 +6006,12 @@
       54,
       62
      ],
-     "over": 6,
-     "over_rate": 0.5,
+     "over": 7,
+     "over_rate": 0.58,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 5.5
+     "fav_by": 4.5
     },
     {
      "player": "Breece Hall",
@@ -5944,9 +6019,9 @@
      "team": "NYJ",
      "opp": "ARI",
      "stat": "rush_yds",
-     "line": 45.5,
-     "over_price": -125,
-     "under_price": -105,
+     "line": 47.5,
+     "over_price": -112,
+     "under_price": -112,
      "n": 8,
      "floor": 23,
      "typical": 48.3,
@@ -5961,7 +6036,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 5.5
+     "fav_by": 4.5
     },
     {
      "player": "Breece Hall",
@@ -5969,7 +6044,7 @@
      "team": "NYJ",
      "opp": "ARI",
      "stat": "rec_yds",
-     "line": 21.5,
+     "line": 20.5,
      "over_price": -118,
      "under_price": -110,
      "n": 8,
@@ -5986,7 +6061,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 5.5
+     "fav_by": 4.5
     },
     {
      "player": "Braelon Allen",
@@ -5994,9 +6069,9 @@
      "team": "NYJ",
      "opp": "ARI",
      "stat": "rec_yds",
-     "line": 7.5,
-     "over_price": -115,
-     "under_price": -111,
+     "line": 8.5,
+     "over_price": -113,
+     "under_price": -114,
      "n": 9,
      "floor": 0,
      "typical": 13.6,
@@ -6006,12 +6081,12 @@
       20,
       11
      ],
-     "over": 6,
-     "over_rate": 0.67,
+     "over": 5,
+     "over_rate": 0.56,
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 5.5
+     "fav_by": 4.5
     },
     {
      "player": "Harrison Wallace III",
@@ -6019,9 +6094,9 @@
      "team": "ARI",
      "opp": "NYJ",
      "stat": "rec_yds",
-     "line": 43.5,
-     "over_price": -114,
-     "under_price": -112,
+     "line": 44.5,
+     "over_price": -115,
+     "under_price": -113,
      "n": 3,
      "floor": 29,
      "typical": 66.7,
@@ -6036,7 +6111,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -5.5
+     "fav_by": -4.5
     },
     {
      "player": "Reggie Virgil",
@@ -6044,9 +6119,9 @@
      "team": "ARI",
      "opp": "NYJ",
      "stat": "rec_yds",
-     "line": 20.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 21.5,
+     "over_price": -111,
+     "under_price": -113,
      "n": 4,
      "floor": 0,
      "typical": 27.0,
@@ -6061,7 +6136,7 @@
      "actual": null,
      "call": "OVER",
      "why": "typical 27, over in 3/4",
-     "fav_by": -5.5
+     "fav_by": -4.5
     },
     {
      "player": "Simi Fehoko",
@@ -6069,9 +6144,9 @@
      "team": "ARI",
      "opp": "NYJ",
      "stat": "rec_yds",
-     "line": 18.5,
-     "over_price": -115,
-     "under_price": -110,
+     "line": 19.5,
+     "over_price": -113,
+     "under_price": -115,
      "n": 3,
      "floor": 2,
      "typical": 24.0,
@@ -6086,7 +6161,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -5.5
+     "fav_by": -4.5
     },
     {
      "player": "Garrett Wilson",
@@ -6094,7 +6169,7 @@
      "team": "NYJ",
      "opp": "ARI",
      "stat": "rec_yds",
-     "line": 57.5,
+     "line": 58.5,
      "over_price": -114,
      "under_price": -114,
      "n": 12,
@@ -6111,7 +6186,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 5.5
+     "fav_by": 4.5
     },
     {
      "player": "Adonai Mitchell",
@@ -6119,9 +6194,9 @@
      "team": "NYJ",
      "opp": "ARI",
      "stat": "rec_yds",
-     "line": 39.5,
-     "over_price": -113,
-     "under_price": -113,
+     "line": 38.5,
+     "over_price": -114,
+     "under_price": -112,
      "n": 9,
      "floor": 0,
      "typical": 39.7,
@@ -6136,7 +6211,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 5.5
+     "fav_by": 4.5
     },
     {
      "player": "Omar Cooper Jr.",
@@ -6145,8 +6220,8 @@
      "opp": "ARI",
      "stat": "rec_yds",
      "line": 34.5,
-     "over_price": -114,
-     "under_price": -114,
+     "over_price": -115,
+     "under_price": -110,
      "n": 4,
      "floor": 19,
      "typical": 80.5,
@@ -6161,7 +6236,7 @@
      "actual": null,
      "call": "OVER",
      "why": "typical 80, over in 3/4",
-     "fav_by": 5.5
+     "fav_by": 4.5
     },
     {
      "player": "Trey McBride",
@@ -6169,9 +6244,9 @@
      "team": "ARI",
      "opp": "NYJ",
      "stat": "rec_yds",
-     "line": 64.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 60.5,
+     "over_price": -113,
+     "under_price": -113,
      "n": 13,
      "floor": 31,
      "typical": 61.6,
@@ -6181,12 +6256,37 @@
       67,
       64
      ],
-     "over": 6,
-     "over_rate": 0.46,
+     "over": 7,
+     "over_rate": 0.54,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -5.5
+     "fav_by": -4.5
+    },
+    {
+     "player": "Elijah Higgins",
+     "pos": "TE",
+     "team": "ARI",
+     "opp": "NYJ",
+     "stat": "rec_yds",
+     "line": 7.5,
+     "over_price": -115,
+     "under_price": -113,
+     "n": 8,
+     "floor": 0,
+     "typical": 17.5,
+     "ceiling": 57,
+     "last3": [
+      10,
+      11,
+      0
+     ],
+     "over": 7,
+     "over_rate": 0.88,
+     "actual": null,
+     "call": "",
+     "why": "line too small",
+     "fav_by": -4.5
     },
     {
      "player": "Mason Taylor",
@@ -6195,8 +6295,8 @@
      "opp": "ARI",
      "stat": "rec_yds",
      "line": 21.5,
-     "over_price": -114,
-     "under_price": -113,
+     "over_price": -118,
+     "under_price": -110,
      "n": 10,
      "floor": -2,
      "typical": 29.5,
@@ -6211,7 +6311,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 5.5
+     "fav_by": 4.5
     },
     {
      "player": "Kenyon Sadiq",
@@ -6221,7 +6321,7 @@
      "stat": "rec_yds",
      "line": 15.5,
      "over_price": -115,
-     "under_price": -114,
+     "under_price": -112,
      "n": 12,
      "floor": 0,
      "typical": 19.0,
@@ -6236,12 +6336,11 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 5.5
+     "fav_by": 4.5
     }
    ],
    "graded": false,
-   "checked_at": "2026-12-19T13:24Z",
-   "preview": true
+   "checked_at": "2026-12-20T19:51Z"
   },
   {
    "id": "401873137",
