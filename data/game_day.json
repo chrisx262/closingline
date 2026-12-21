@@ -7383,10 +7383,10 @@
    "game": "DET @ MIN",
    "kick": "2026-12-21T01:20:00+00:00",
    "spread": {
-    "DET": -4.5,
-    "MIN": 4.5
+    "DET": -3.75,
+    "MIN": 3.75
    },
-   "total": 44.5,
+   "total": 46.5,
    "weather": {
     "indoor": true,
     "bad": false,
@@ -7400,7 +7400,7 @@
      "team": "DET",
      "opp": "MIN",
      "stat": "pass_yds",
-     "line": 235.5,
+     "line": 240.5,
      "over_price": -112,
      "under_price": -117,
      "n": 13,
@@ -7417,7 +7417,7 @@
      "actual": null,
      "call": "OVER",
      "why": "typical 272, over in 10/13",
-     "fav_by": -4.5
+     "fav_by": -3.75
     },
     {
      "player": "Jared Goff",
@@ -7425,9 +7425,9 @@
      "team": "DET",
      "opp": "MIN",
      "stat": "pass_attempts",
-     "line": 33.5,
-     "over_price": -108,
-     "under_price": -120,
+     "line": 32.5,
+     "over_price": -123,
+     "under_price": -105,
      "n": 13,
      "floor": 25,
      "typical": 32.1,
@@ -7437,12 +7437,12 @@
       29,
       33
      ],
-     "over": 4,
-     "over_rate": 0.31,
+     "over": 5,
+     "over_rate": 0.38,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -4.5
+     "fav_by": -3.75
     },
     {
      "player": "Kirk Cousins",
@@ -7450,9 +7450,9 @@
      "team": "MIN",
      "opp": "DET",
      "stat": "pass_yds",
-     "line": 245.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 250.5,
+     "over_price": -113,
+     "under_price": -113,
      "n": 14,
      "floor": 160,
      "typical": 256.2,
@@ -7462,12 +7462,12 @@
       382,
       266
      ],
-     "over": 8,
-     "over_rate": 0.57,
+     "over": 6,
+     "over_rate": 0.43,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 4.5
+     "fav_by": 3.75
     },
     {
      "player": "Kirk Cousins",
@@ -7476,8 +7476,8 @@
      "opp": "DET",
      "stat": "pass_attempts",
      "line": 35.5,
-     "over_price": -115,
-     "under_price": -112,
+     "over_price": -105,
+     "under_price": -123,
      "n": 14,
      "floor": 26,
      "typical": 34.6,
@@ -7492,7 +7492,7 @@
      "actual": null,
      "call": "UNDER",
      "why": "favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)",
-     "fav_by": 4.5
+     "fav_by": 3.75
     },
     {
      "player": "Jahmyr Gibbs",
@@ -7500,9 +7500,9 @@
      "team": "DET",
      "opp": "MIN",
      "stat": "rush_yds",
-     "line": 89.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 84.5,
+     "over_price": -116,
+     "under_price": -113,
      "n": 12,
      "floor": 34,
      "typical": 109.8,
@@ -7517,7 +7517,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -4.5
+     "fav_by": -3.75
     },
     {
      "player": "Jahmyr Gibbs",
@@ -7525,9 +7525,9 @@
      "team": "DET",
      "opp": "MIN",
      "stat": "rec_yds",
-     "line": 25.5,
-     "over_price": -111,
-     "under_price": -116,
+     "line": 26.5,
+     "over_price": -115,
+     "under_price": -112,
      "n": 11,
      "floor": 15,
      "typical": 46.0,
@@ -7542,7 +7542,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -4.5
+     "fav_by": -3.75
     },
     {
      "player": "Jordan Mason",
@@ -7550,8 +7550,8 @@
      "team": "MIN",
      "opp": "DET",
      "stat": "rush_yds",
-     "line": 42.5,
-     "over_price": -118,
+     "line": 43.5,
+     "over_price": -117,
      "under_price": -112,
      "n": 9,
      "floor": 20,
@@ -7567,7 +7567,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 4.5
+     "fav_by": 3.75
     },
     {
      "player": "Aaron Jones",
@@ -7576,8 +7576,8 @@
      "opp": "DET",
      "stat": "rush_yds",
      "line": 33.5,
-     "over_price": -116,
-     "under_price": -115,
+     "over_price": -110,
+     "under_price": -118,
      "n": 13,
      "floor": 16,
      "typical": 50.2,
@@ -7592,7 +7592,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 4.5
+     "fav_by": 3.75
     },
     {
      "player": "Aaron Jones",
@@ -7601,8 +7601,8 @@
      "opp": "DET",
      "stat": "rec_yds",
      "line": 13.5,
-     "over_price": -118,
-     "under_price": -110,
+     "over_price": -113,
+     "under_price": -113,
      "n": 7,
      "floor": 4,
      "typical": 25.4,
@@ -7617,7 +7617,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 4.5
+     "fav_by": 3.75
     },
     {
      "player": "Jordan Mason",
@@ -7625,9 +7625,9 @@
      "team": "MIN",
      "opp": "DET",
      "stat": "rec_yds",
-     "line": 3.5,
-     "over_price": -116,
-     "under_price": -111,
+     "line": 1.5,
+     "over_price": -119,
+     "under_price": -108,
      "n": 3,
      "floor": 0,
      "typical": 2.3,
@@ -7642,7 +7642,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 4.5
+     "fav_by": 3.75
     },
     {
      "player": "Amon-Ra St. Brown",
@@ -7650,8 +7650,8 @@
      "team": "DET",
      "opp": "MIN",
      "stat": "rec_yds",
-     "line": 74.5,
-     "over_price": -113,
+     "line": 76.5,
+     "over_price": -115,
      "under_price": -115,
      "n": 13,
      "floor": 19,
@@ -7662,12 +7662,12 @@
       61,
       92
      ],
-     "over": 7,
-     "over_rate": 0.54,
+     "over": 6,
+     "over_rate": 0.46,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -4.5
+     "fav_by": -3.75
     },
     {
      "player": "Jameson Williams",
@@ -7675,7 +7675,7 @@
      "team": "DET",
      "opp": "MIN",
      "stat": "rec_yds",
-     "line": 49.5,
+     "line": 48.5,
      "over_price": -115,
      "under_price": -113,
      "n": 13,
@@ -7687,12 +7687,12 @@
       28,
       132
      ],
-     "over": 7,
-     "over_rate": 0.54,
+     "over": 8,
+     "over_rate": 0.62,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -4.5
+     "fav_by": -3.75
     },
     {
      "player": "Isaac TeSlaa",
@@ -7700,9 +7700,9 @@
      "team": "DET",
      "opp": "MIN",
      "stat": "rec_yds",
-     "line": 13.5,
-     "over_price": -114,
-     "under_price": -115,
+     "line": 11.5,
+     "over_price": -116,
+     "under_price": -110,
      "n": 8,
      "floor": 0,
      "typical": 21.7,
@@ -7717,7 +7717,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -4.5
+     "fav_by": -3.75
     },
     {
      "player": "Jordan Addison",
@@ -7725,9 +7725,9 @@
      "team": "MIN",
      "opp": "DET",
      "stat": "rec_yds",
-     "line": 42.5,
-     "over_price": -115,
-     "under_price": -115,
+     "line": 44.5,
+     "over_price": -114,
+     "under_price": -113,
      "n": 9,
      "floor": 0,
      "typical": 38.3,
@@ -7742,7 +7742,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 4.5
+     "fav_by": 3.75
     },
     {
      "player": "Sam LaPorta",
@@ -7751,8 +7751,8 @@
      "opp": "MIN",
      "stat": "rec_yds",
      "line": 37.5,
-     "over_price": -113,
-     "under_price": -114,
+     "over_price": -115,
+     "under_price": -111,
      "n": 13,
      "floor": 16,
      "typical": 42.5,
@@ -7767,7 +7767,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -4.5
+     "fav_by": -3.75
     },
     {
      "player": "Ben Yurosek",
@@ -7776,8 +7776,8 @@
      "opp": "DET",
      "stat": "rec_yds",
      "line": 6.5,
-     "over_price": -113,
-     "under_price": -115,
+     "over_price": -114,
+     "under_price": -113,
      "n": 2,
      "floor": 24,
      "typical": 26.0,
@@ -7791,7 +7791,7 @@
      "actual": null,
      "call": "",
      "why": "fewer than 3 games",
-     "fav_by": 4.5
+     "fav_by": 3.75
     },
     {
      "player": "Justin Jefferson",
@@ -7799,9 +7799,9 @@
      "team": "MIN",
      "opp": "DET",
      "stat": "rec_yds",
-     "line": 88.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 89.5,
+     "over_price": -113,
+     "under_price": -115,
      "n": 12,
      "floor": 32,
      "typical": 67.8,
@@ -7816,12 +7816,11 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 4.5
+     "fav_by": 3.75
     }
    ],
    "graded": false,
-   "checked_at": "2026-12-19T13:24Z",
-   "preview": true
+   "checked_at": "2026-12-21T00:09Z"
   },
   {
    "id": "401873139",
