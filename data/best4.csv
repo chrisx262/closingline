@@ -17,11 +17,11 @@ logged_at_utc,season,week,day,kind,event,player,pos,team,opp,stat,side,line,pric
 2026-12-13T19:52Z,2026,14,2026-12-13,game,401873118,Justin Herbert,QB,LAC,LV,pass_yds,Over,201.5,-114,"projection 213 vs line 201.5, worst-8 pass D",confirmed,win,272
 2026-12-18T00:01Z,2026,15,2026-12-20,week,401873137,Bo Nix,QB,DEN,LV,pass_attempts,Under,33.5,-119,"favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)",confirmed,loss,42
 2026-12-18T00:01Z,2026,15,2026-12-20,week,401873129,Joe Burrow,QB,CIN,CAR,pass_attempts,Under,37.5,-118,"favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)",confirmed,win,37
-2026-12-18T00:01Z,2026,15,2026-12-20,week,401873138,Kirk Cousins,QB,MIN,DET,pass_attempts,Under,35.5,-115,"favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)",confirmed,,
+2026-12-18T00:01Z,2026,15,2026-12-20,week,401873138,Kirk Cousins,QB,MIN,DET,pass_attempts,Under,35.5,-115,"favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)",confirmed,loss,44
 2026-12-18T00:01Z,2026,15,2026-12-20,week,401873133,Jordan Love,QB,GB,MIA,pass_attempts,Under,32.5,-109,"favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)",confirmed,win,31
 2026-12-20T16:55Z,2026,15,2026-12-20,game,401873127,Jacory Croskey-Merritt,RB,WAS,ATL,rush_yds,Over,62.5,-115,"projection 75 vs line 62.5, favored, worst-8 run D (tested 21-10)",confirmed,loss,34
 2026-12-20T16:55Z,2026,15,2026-12-20,game,401873127,Andy Dalton,QB,ATL,WAS,pass_yds,Over,211.5,-112,"projection 252 vs line 211.5, worst-8 pass D",confirmed,win,309
 2026-12-20T16:55Z,2026,15,2026-12-20,game,401873129,Joe Burrow,QB,CIN,CAR,pass_attempts,Under,37.5,-115,"favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)",confirmed,win,37
 2026-12-20T16:55Z,2026,15,2026-12-20,game,401873129,Chase Brown,RB,CIN,CAR,rush_yds,Over,53.5,-127,"projection 68 vs line 53.5, favored, worst-8 run D (tested 21-10)",confirmed,win,88
 2026-12-20T20:01Z,2026,15,2026-12-20,game,401873137,Bo Nix,QB,DEN,LV,pass_attempts,Under,33.5,-113,"favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)",confirmed,loss,42
-2026-12-21T00:09Z,2026,15,2026-12-20,game,401873138,Kirk Cousins,QB,MIN,DET,pass_attempts,Under,35.5,-123,"favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)",confirmed,,
+2026-12-21T00:09Z,2026,15,2026-12-20,game,401873138,Kirk Cousins,QB,MIN,DET,pass_attempts,Under,35.5,-123,"favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)",confirmed,loss,44
