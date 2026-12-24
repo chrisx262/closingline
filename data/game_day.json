@@ -7,18 +7,18 @@
    "game": "HOU @ PHI",
    "kick": "2026-12-25T01:15:00+00:00",
    "spread": {
-    "HOU": 7.0,
-    "PHI": -7.0
+    "HOU": 6.5,
+    "PHI": -6.5
    },
    "total": 35.5,
    "weather": {
     "indoor": false,
     "bad": true,
-    "text": "49\u00b0F, wind 14 mph (gusts 25), rain/snow chance 96%",
-    "wind": 14,
-    "rain": 96,
+    "text": "54\u00b0F, wind 11 mph (gusts 30), rain/snow chance 100%",
+    "wind": 11,
+    "rain": 100,
     "snow": 0.0,
-    "temp": 49
+    "temp": 54
    },
    "out": [],
    "rows": [
@@ -28,9 +28,9 @@
      "team": "PHI",
      "opp": "HOU",
      "stat": "pass_yds",
-     "line": 173.5,
-     "over_price": -115,
-     "under_price": -112,
+     "line": 170.5,
+     "over_price": -114,
+     "under_price": -113,
      "n": 3,
      "floor": 211,
      "typical": 212.7,
@@ -45,7 +45,7 @@
      "actual": null,
      "call": "",
      "why": "low game total (35.5)",
-     "fav_by": -7.0
+     "fav_by": -6.5
     },
     {
      "player": "Tanner McKee",
@@ -53,9 +53,9 @@
      "team": "PHI",
      "opp": "HOU",
      "stat": "pass_attempts",
-     "line": 31.5,
-     "over_price": -117,
-     "under_price": -112,
+     "line": 30.5,
+     "over_price": -113,
+     "under_price": -114,
      "n": 3,
      "floor": 34,
      "typical": 38.0,
@@ -70,7 +70,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -7.0
+     "fav_by": -6.5
     },
     {
      "player": "Woody Marks",
@@ -78,8 +78,8 @@
      "team": "HOU",
      "opp": "PHI",
      "stat": "rush_yds",
-     "line": 38.5,
-     "over_price": -114,
+     "line": 52.5,
+     "over_price": -113,
      "under_price": -113,
      "n": 12,
      "floor": 8,
@@ -90,37 +90,12 @@
       45,
       40
      ],
-     "over": 8,
-     "over_rate": 0.67,
-     "actual": null,
-     "call": "",
-     "why": "",
-     "fav_by": 7.0
-    },
-    {
-     "player": "Jawhar Jordan",
-     "pos": "RB",
-     "team": "HOU",
-     "opp": "PHI",
-     "stat": "rush_yds",
-     "line": 34.5,
-     "over_price": -116,
-     "under_price": -112,
-     "n": 3,
-     "floor": 7,
-     "typical": 26.3,
-     "ceiling": 43,
-     "last3": [
-      43,
-      29,
-      7
-     ],
-     "over": 1,
+     "over": 4,
      "over_rate": 0.33,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 7.0
+     "fav_by": 6.5
     },
     {
      "player": "Woody Marks",
@@ -129,8 +104,8 @@
      "opp": "PHI",
      "stat": "rec_yds",
      "line": 11.5,
-     "over_price": -110,
-     "under_price": -114,
+     "over_price": -116,
+     "under_price": -111,
      "n": 8,
      "floor": 4,
      "typical": 18.8,
@@ -145,30 +120,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 7.0
-    },
-    {
-     "player": "Jawhar Jordan",
-     "pos": "RB",
-     "team": "HOU",
-     "opp": "PHI",
-     "stat": "rec_yds",
-     "line": 3.5,
-     "over_price": -116,
-     "under_price": -111,
-     "n": 1,
-     "floor": 7,
-     "typical": 7.0,
-     "ceiling": 7,
-     "last3": [
-      7
-     ],
-     "over": 1,
-     "over_rate": 1.0,
-     "actual": null,
-     "call": "",
-     "why": "fewer than 3 games",
-     "fav_by": 7.0
+     "fav_by": 6.5
     },
     {
      "player": "Tank Bigsby",
@@ -176,8 +128,8 @@
      "team": "PHI",
      "opp": "HOU",
      "stat": "rush_yds",
-     "line": 55.5,
-     "over_price": -113,
+     "line": 56.5,
+     "over_price": -114,
      "under_price": -114,
      "n": 2,
      "floor": 33,
@@ -192,7 +144,7 @@
      "actual": null,
      "call": "",
      "why": "fewer than 3 games",
-     "fav_by": -7.0
+     "fav_by": -6.5
     },
     {
      "player": "Tank Bigsby",
@@ -200,9 +152,9 @@
      "team": "PHI",
      "opp": "HOU",
      "stat": "rec_yds",
-     "line": 8.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 9.5,
+     "over_price": -111,
+     "under_price": -115,
      "n": 1,
      "floor": 5,
      "typical": 5.0,
@@ -215,7 +167,7 @@
      "actual": null,
      "call": "",
      "why": "fewer than 3 games",
-     "fav_by": -7.0
+     "fav_by": -6.5
     },
     {
      "player": "Nico Collins",
@@ -223,9 +175,9 @@
      "team": "HOU",
      "opp": "PHI",
      "stat": "rec_yds",
-     "line": 49.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 51.5,
+     "over_price": -113,
+     "under_price": -115,
      "n": 12,
      "floor": 6,
      "typical": 64.9,
@@ -240,32 +192,7 @@
      "actual": null,
      "call": "",
      "why": "low game total (35.5)",
-     "fav_by": 7.0
-    },
-    {
-     "player": "Tank Dell",
-     "pos": "WR",
-     "team": "HOU",
-     "opp": "PHI",
-     "stat": "rec_yds",
-     "line": 31.5,
-     "over_price": -113,
-     "under_price": -115,
-     "n": 7,
-     "floor": 21,
-     "typical": 42.8,
-     "ceiling": 105,
-     "last3": [
-      25,
-      30,
-      68
-     ],
-     "over": 3,
-     "over_rate": 0.43,
-     "actual": null,
-     "call": "",
-     "why": "",
-     "fav_by": 7.0
+     "fav_by": 6.5
     },
     {
      "player": "Xavier Hutchinson",
@@ -273,9 +200,9 @@
      "team": "HOU",
      "opp": "PHI",
      "stat": "rec_yds",
-     "line": 30.5,
-     "over_price": -111,
-     "under_price": -115,
+     "line": 35.5,
+     "over_price": -113,
+     "under_price": -113,
      "n": 14,
      "floor": 10,
      "typical": 35.8,
@@ -285,12 +212,12 @@
       47,
       24
      ],
-     "over": 8,
-     "over_rate": 0.57,
+     "over": 7,
+     "over_rate": 0.5,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 7.0
+     "fav_by": 6.5
     },
     {
      "player": "Marvin Harrison Jr.",
@@ -298,9 +225,9 @@
      "team": "HOU",
      "opp": "PHI",
      "stat": "rec_yds",
-     "line": 27.5,
-     "over_price": -115,
-     "under_price": -114,
+     "line": 34.5,
+     "over_price": -114,
+     "under_price": -111,
      "n": 7,
      "floor": 6,
      "typical": 39.6,
@@ -310,12 +237,12 @@
       38,
       58
      ],
-     "over": 5,
-     "over_rate": 0.71,
+     "over": 4,
+     "over_rate": 0.57,
      "actual": null,
      "call": "",
-     "why": "low game total (35.5)",
-     "fav_by": 7.0
+     "why": "",
+     "fav_by": 6.5
     },
     {
      "player": "DeVonta Smith",
@@ -324,8 +251,8 @@
      "opp": "HOU",
      "stat": "rec_yds",
      "line": 55.5,
-     "over_price": -113,
-     "under_price": -115,
+     "over_price": -115,
+     "under_price": -114,
      "n": 9,
      "floor": 0,
      "typical": 72.9,
@@ -340,7 +267,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -7.0
+     "fav_by": -6.5
     },
     {
      "player": "Makai Lemon",
@@ -348,8 +275,8 @@
      "team": "PHI",
      "opp": "HOU",
      "stat": "rec_yds",
-     "line": 26.5,
-     "over_price": -114,
+     "line": 28.5,
+     "over_price": -113,
      "under_price": -113,
      "n": 13,
      "floor": -5,
@@ -360,12 +287,12 @@
       47,
       64
      ],
-     "over": 9,
-     "over_rate": 0.69,
+     "over": 8,
+     "over_rate": 0.62,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -7.0
+     "fav_by": -6.5
     },
     {
      "player": "Elijah Moore",
@@ -373,9 +300,9 @@
      "team": "PHI",
      "opp": "HOU",
      "stat": "rec_yds",
-     "line": 7.5,
-     "over_price": -113,
-     "under_price": -114,
+     "line": 8.5,
+     "over_price": -111,
+     "under_price": -118,
      "n": 5,
      "floor": -3,
      "typical": 14.0,
@@ -390,7 +317,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -7.0
+     "fav_by": -6.5
     },
     {
      "player": "Dalton Schultz",
@@ -398,8 +325,8 @@
      "team": "HOU",
      "opp": "PHI",
      "stat": "rec_yds",
-     "line": 22.5,
-     "over_price": -115,
+     "line": 23.5,
+     "over_price": -113,
      "under_price": -115,
      "n": 13,
      "floor": 5,
@@ -415,7 +342,32 @@
      "actual": null,
      "call": "",
      "why": "low game total (35.5)",
-     "fav_by": 7.0
+     "fav_by": 6.5
+    },
+    {
+     "player": "Foster Moreau",
+     "pos": "TE",
+     "team": "HOU",
+     "opp": "PHI",
+     "stat": "rec_yds",
+     "line": 1.5,
+     "over_price": -117,
+     "under_price": -113,
+     "n": 5,
+     "floor": 7,
+     "typical": 10.0,
+     "ceiling": 34,
+     "last3": [
+      7,
+      8,
+      7
+     ],
+     "over": 5,
+     "over_rate": 1.0,
+     "actual": null,
+     "call": "",
+     "why": "line too small",
+     "fav_by": 6.5
     },
     {
      "player": "Dallas Goedert",
@@ -423,9 +375,9 @@
      "team": "PHI",
      "opp": "HOU",
      "stat": "rec_yds",
-     "line": 25.5,
-     "over_price": -115,
-     "under_price": -110,
+     "line": 26.5,
+     "over_price": -114,
+     "under_price": -112,
      "n": 8,
      "floor": 4,
      "typical": 39.3,
@@ -440,7 +392,7 @@
      "actual": null,
      "call": "",
      "why": "low game total (35.5)",
-     "fav_by": -7.0
+     "fav_by": -6.5
     },
     {
      "player": "Eli Stowers",
@@ -449,8 +401,8 @@
      "opp": "HOU",
      "stat": "rec_yds",
      "line": 10.5,
-     "over_price": -118,
-     "under_price": -110,
+     "over_price": -115,
+     "under_price": -113,
      "n": 4,
      "floor": 0,
      "typical": 27.5,
@@ -465,12 +417,11 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -7.0
+     "fav_by": -6.5
     }
    ],
    "graded": false,
-   "checked_at": "2026-12-24T13:29Z",
-   "preview": true
+   "checked_at": "2026-12-24T23:57Z"
   },
   {
    "id": "401873141",
@@ -7133,5 +7084,6 @@
    "checked_at": "2026-12-24T13:29Z",
    "preview": true
   }
- ]
+ ],
+ "week_picked": "2026-12-24T23:56Z"
 }
