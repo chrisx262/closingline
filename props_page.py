@@ -100,6 +100,12 @@ CONTENT = """
   <div class="dgrid" id="pranges"></div>
   <h2>The worst <em>defenses</em></h2>
   <div class="dgrid" id="pdef"></div>
+  <h2>EPA per <em>play</em></h2>
+  <p class="pnote">Worst 8 defenses by EPA allowed per play, and this week's offenses that face them,
+  with each offense's league rank (1 = best) on that kind of play. Shown for context: in 2025-26 testing,
+  EPA picked next week's worst yardage defenses no better than yards per play did, so the picks above
+  still use yards per play.</p>
+  <div class="dgrid" id="pepa"></div>
   <h2>Defense <em>form</em></h2>
   <p class="pnote">Season vs the last 3 games, and how each pass rush works (FTN charting):
   blitz rate, yards per attempt when they rush only 4, sacks and hits per dropback, and 20+
@@ -331,6 +337,18 @@ function renderProps(d){
   document.getElementById('pdef').innerHTML=h+
     '<p class="pnote" style="grid-column:1/-1">Worst first. Green = on both lists. Per-game '+
     'numbers punish defenses whose teams are winning (opponents throw late); per-play numbers do not.</p>';
+
+  var E=d.epa, eh='';
+  if(E){['pass','run'].forEach(function(k){
+    function sg(v){return (v>=0?'+':'')+v.toFixed(2);}
+    eh+='<div class="dbox"><h3>'+k+' defense &mdash; EPA</h3><div class="basis">EPA allowed per '+k+' play, worst first</div>'+
+      '<div class="chips">'+E.worst_defense[k].map(function(t){return '<span>'+esc(t.team)+' '+sg(t.epa)+'</span>';}).join('')+'</div></div>'+
+      '<div class="dbox"><h3>'+k+' offenses vs them</h3><div class="basis">week '+esc(d.week)+', best offense first</div>'+
+      (E.matchups[k].length?'<table class="pp"><tr><th>O</th><th class="n">O rank</th><th class="n">O EPA</th><th>vs D</th><th class="n">D EPA</th></tr>'+
+      E.matchups[k].map(function(m){return '<tr><td>'+esc(m.offense)+'</td><td class="n">#'+m.off_rank+'</td><td class="n">'+sg(m.off_epa)+
+        '</td><td>'+esc(m.defense)+'</td><td class="n">'+sg(m.def_epa)+'</td></tr>';}).join('')+'</table>':'<div class="empty">None this week.</div>')+'</div>';
+  });}
+  document.getElementById('pepa').innerHTML=eh||'<div class="empty">Not computed yet.</div>';
 
   var DS=d.defense_stats||{}, ft=Object.keys(DS).sort();
   var f='<table class="pp"><tr><th>D</th><th class="n">Yds/att</th><th class="n">Last 3</th>'+

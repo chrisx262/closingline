@@ -349,6 +349,12 @@ if __name__ == "__main__":
         board["defenses"]["run"]["eric_basis"] = "rushing yards allowed per game (Eric's method)"
         board["week"], board["through_week"] = week, week - 1
         board["defense_stats"] = dstats
+        try:   # EPA/play worst Ds + offense ranks (Chris, 2026-12-24) -- context only
+            import props_epa
+            since = {t: c["since"] for t, c in board.get("roster_changes", {}).items()}
+            board["epa"] = props_epa.build(season, week, since)
+        except Exception as e:
+            print("EPA refresh failed:", e)
         json.dump(board, open(BOARD, "w"), indent=2)
         now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
         old = list(csv.DictReader(open(pr.OUT)))

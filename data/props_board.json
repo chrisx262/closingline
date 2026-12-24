@@ -1,28 +1,28 @@
 {
   "season": 2026,
-  "week": 15,
-  "through_week": 14,
+  "week": 16,
+  "through_week": 15,
   "defenses": {
     "pass": {
       "ours": [
         "TEN",
         "LV",
-        "NO",
         "MIA",
-        "DAL",
-        "IND",
         "ARI",
-        "LAC"
+        "DAL",
+        "NO",
+        "LAC",
+        "IND"
       ],
       "eric": [
         "TEN",
         "DET",
         "WAS",
-        "CAR",
         "LV",
-        "DAL",
-        "NE",
-        "NO"
+        "CAR",
+        "BUF",
+        "CIN",
+        "CHI"
       ],
       "ours_basis": "passing yards allowed per attempt",
       "eric_basis": "passing yards allowed per game (Eric's method)"
@@ -30,23 +30,23 @@
     "run": {
       "ours": [
         "DAL",
-        "LV",
         "IND",
         "CHI",
+        "LV",
         "CAR",
+        "CLE",
         "ATL",
-        "GB",
-        "NYG"
+        "NO"
       ],
       "eric": [
         "DAL",
         "LV",
-        "GB",
-        "NO",
         "IND",
+        "NO",
         "PHI",
-        "ATL",
-        "NYJ"
+        "GB",
+        "CHI",
+        "ARI"
       ],
       "ours_basis": "rushing yards allowed per carry",
       "eric_basis": "rushing yards allowed per game (Eric's method)"
@@ -87,224 +87,694 @@
   },
   "defense_stats": {
     "ARI": {
-      "ypa": 7.8,
-      "ypa_last3": 6.6,
-      "ypc": 4.0,
-      "ypc_last3": 4.1,
-      "blitz": 32.0,
-      "four_ypa": 7.7,
-      "sack": 5.7,
-      "hit": 13.7,
-      "big": 9.4,
+      "ypa": 8.0,
+      "ypa_last3": 7.4,
+      "ypc": 3.9,
+      "ypc_last3": 3.7,
+      "blitz": 33.0,
+      "four_ypa": 8.1,
+      "sack": 5.8,
+      "hit": 13.8,
+      "big": 10.1,
       "trend": ""
     },
     "ATL": {
-      "ypa": 7.2,
-      "ypa_last3": 7.5,
+      "ypa": 7.3,
+      "ypa_last3": 8.3,
       "ypc": 4.4,
-      "ypc_last3": 3.9,
-      "blitz": 28.0,
-      "four_ypa": 7.5,
-      "sack": 5.2,
-      "hit": 17.9,
-      "big": 8.8,
+      "ypc_last3": 3.6,
+      "blitz": 27.0,
+      "four_ypa": 7.6,
+      "sack": 5.3,
+      "hit": 17.6,
+      "big": 9.4,
       "trend": ""
+    },
+    "BUF": {
+      "ypa": 7.1,
+      "ypa_last3": 9.8,
+      "ypc": 4.0,
+      "ypc_last3": 4.7,
+      "blitz": 35.0,
+      "four_ypa": 6.9,
+      "sack": 6.3,
+      "hit": 19.1,
+      "big": 10.2,
+      "trend": "pass worse"
     },
     "CAR": {
       "ypa": 6.9,
-      "ypa_last3": 8.5,
-      "ypc": 4.6,
-      "ypc_last3": 5.4,
+      "ypa_last3": 8.4,
+      "ypc": 4.7,
+      "ypc_last3": 4.4,
       "blitz": 28.0,
       "four_ypa": 7.2,
-      "sack": 5.3,
-      "hit": 12.0,
+      "sack": 5.1,
+      "hit": 11.6,
       "big": 7.4,
       "trend": "pass worse"
     },
     "CHI": {
-      "ypa": 6.4,
-      "ypa_last3": 6.7,
+      "ypa": 6.8,
+      "ypa_last3": 7.0,
       "ypc": 4.7,
-      "ypc_last3": 5.0,
-      "blitz": 28.0,
-      "four_ypa": 6.1,
-      "sack": 7.1,
-      "hit": 15.9,
-      "big": 7.1,
-      "trend": "",
+      "ypc_last3": 3.8,
+      "blitz": 26.0,
+      "four_ypa": 6.3,
+      "sack": 7.3,
+      "hit": 15.3,
+      "big": 8.3,
+      "trend": "run better",
       "since": 8,
       "why": "Jeffery Simmons traded in: fewer blitzes, better coverage (6.5 yds/att vs 8.8 before)"
     },
+    "CIN": {
+      "ypa": 7.5,
+      "ypa_last3": 9.3,
+      "ypc": 4.3,
+      "ypc_last3": 4.2,
+      "blitz": 19.0,
+      "four_ypa": 7.1,
+      "sack": 6.7,
+      "hit": 14.2,
+      "big": 11.1,
+      "trend": "pass worse"
+    },
+    "CLE": {
+      "ypa": 6.8,
+      "ypa_last3": 6.7,
+      "ypc": 4.4,
+      "ypc_last3": 4.7,
+      "blitz": 29.0,
+      "four_ypa": 6.7,
+      "sack": 7.7,
+      "hit": 17.8,
+      "big": 9.5,
+      "trend": ""
+    },
     "DAL": {
-      "ypa": 8.2,
-      "ypa_last3": 9.7,
+      "ypa": 8.1,
+      "ypa_last3": 8.9,
       "ypc": 5.1,
-      "ypc_last3": 4.6,
-      "blitz": 23.0,
-      "four_ypa": 8.0,
-      "sack": 7.3,
-      "hit": 14.5,
-      "big": 12.2,
+      "ypc_last3": 4.9,
+      "blitz": 24.0,
+      "four_ypa": 7.9,
+      "sack": 6.8,
+      "hit": 14.3,
+      "big": 11.9,
       "trend": ""
     },
     "DET": {
       "ypa": 6.9,
-      "ypa_last3": 6.8,
-      "ypc": 3.7,
-      "ypc_last3": 3.7,
+      "ypa_last3": 6.2,
+      "ypc": 3.8,
+      "ypc_last3": 2.9,
       "blitz": 28.0,
-      "four_ypa": 7.0,
-      "sack": 7.9,
-      "hit": 16.0,
-      "big": 8.9,
-      "trend": ""
+      "four_ypa": 6.9,
+      "sack": 8.4,
+      "hit": 16.6,
+      "big": 8.7,
+      "trend": "run better"
     },
     "GB": {
-      "ypa": 6.4,
-      "ypa_last3": 6.3,
-      "ypc": 4.4,
-      "ypc_last3": 5.2,
-      "blitz": 37.0,
-      "four_ypa": 6.7,
-      "sack": 6.8,
-      "hit": 14.1,
-      "big": 6.7,
+      "ypa": 6.5,
+      "ypa_last3": 6.6,
+      "ypc": 4.3,
+      "ypc_last3": 4.7,
+      "blitz": 38.0,
+      "four_ypa": 6.8,
+      "sack": 7.3,
+      "hit": 14.6,
+      "big": 6.9,
       "trend": ""
     },
     "IND": {
-      "ypa": 8.0,
-      "ypa_last3": 7.7,
-      "ypc": 4.7,
-      "ypc_last3": 4.8,
+      "ypa": 7.9,
+      "ypa_last3": 7.4,
+      "ypc": 4.8,
+      "ypc_last3": 5.4,
       "blitz": 21.0,
-      "four_ypa": 8.1,
-      "sack": 7.3,
-      "hit": 15.1,
-      "big": 11.6,
+      "four_ypa": 8.0,
+      "sack": 7.5,
+      "hit": 14.6,
+      "big": 10.8,
       "trend": ""
     },
     "LAC": {
-      "ypa": 7.8,
-      "ypa_last3": 7.6,
-      "ypc": 4.1,
-      "ypc_last3": 3.9,
+      "ypa": 7.9,
+      "ypa_last3": 8.1,
+      "ypc": 4.0,
+      "ypc_last3": 3.4,
       "blitz": 25.0,
-      "four_ypa": 8.2,
+      "four_ypa": 8.4,
       "sack": 5.7,
-      "hit": 15.1,
+      "hit": 15.4,
       "big": 9.0,
       "trend": ""
     },
     "LV": {
       "ypa": 8.2,
-      "ypa_last3": 7.8,
-      "ypc": 4.8,
-      "ypc_last3": 3.6,
-      "blitz": 30.0,
+      "ypa_last3": 8.3,
+      "ypc": 4.7,
+      "ypc_last3": 3.3,
+      "blitz": 31.0,
       "four_ypa": 7.9,
-      "sack": 6.4,
-      "hit": 15.1,
-      "big": 10.7,
+      "sack": 5.9,
+      "hit": 14.2,
+      "big": 10.6,
       "trend": "run better"
     },
     "MIA": {
-      "ypa": 8.2,
-      "ypa_last3": 9.7,
+      "ypa": 8.1,
+      "ypa_last3": 8.4,
       "ypc": 4.0,
-      "ypc_last3": 3.4,
+      "ypc_last3": 3.9,
       "blitz": 22.0,
-      "four_ypa": 8.1,
+      "four_ypa": 8.0,
       "sack": 5.0,
-      "hit": 14.9,
-      "big": 11.8,
-      "trend": "pass worse"
-    },
-    "NE": {
-      "ypa": 7.7,
-      "ypa_last3": 6.5,
-      "ypc": 4.0,
-      "ypc_last3": 3.6,
-      "blitz": 34.0,
-      "four_ypa": 7.4,
-      "sack": 6.6,
-      "hit": 15.8,
-      "big": 10.5,
+      "hit": 14.6,
+      "big": 11.3,
       "trend": ""
     },
     "NO": {
-      "ypa": 8.3,
-      "ypa_last3": 10.0,
+      "ypa": 8.1,
+      "ypa_last3": 8.8,
       "ypc": 4.4,
-      "ypc_last3": 4.3,
-      "blitz": 36.0,
-      "four_ypa": 8.4,
-      "sack": 7.5,
-      "hit": 15.5,
-      "big": 11.6,
-      "trend": "pass worse"
-    },
-    "NYG": {
-      "ypa": 6.9,
-      "ypa_last3": 9.5,
-      "ypc": 4.4,
-      "ypc_last3": 4.9,
-      "blitz": 38.0,
-      "four_ypa": 6.7,
-      "sack": 5.4,
-      "hit": 13.6,
-      "big": 7.6,
-      "trend": "pass worse"
-    },
-    "NYJ": {
-      "ypa": 7.1,
-      "ypa_last3": 6.8,
-      "ypc": 4.3,
-      "ypc_last3": 4.1,
-      "blitz": 36.0,
-      "four_ypa": 6.6,
-      "sack": 8.2,
-      "hit": 16.1,
-      "big": 8.7,
+      "ypc_last3": 4.6,
+      "blitz": 35.0,
+      "four_ypa": 8.0,
+      "sack": 7.6,
+      "hit": 15.1,
+      "big": 10.7,
       "trend": ""
     },
     "PHI": {
       "ypa": 7.5,
-      "ypa_last3": 9.8,
+      "ypa_last3": 9.0,
       "ypc": 4.0,
-      "ypc_last3": 4.1,
+      "ypc_last3": 4.4,
       "blitz": 25.0,
       "four_ypa": 6.9,
       "sack": 6.2,
       "hit": 13.2,
-      "big": 10.3,
-      "trend": "pass worse"
+      "big": 9.9,
+      "trend": ""
     },
     "TEN": {
-      "ypa": 9.3,
-      "ypa_last3": 8.5,
-      "ypc": 3.9,
-      "ypc_last3": 3.7,
-      "blitz": 26.0,
-      "four_ypa": 9.4,
-      "sack": 3.9,
-      "hit": 9.5,
-      "big": 14.9,
+      "ypa": 8.7,
+      "ypa_last3": 7.2,
+      "ypc": 4.1,
+      "ypc_last3": 4.1,
+      "blitz": 27.0,
+      "four_ypa": 8.9,
+      "sack": 4.1,
+      "hit": 9.8,
+      "big": 13.8,
       "trend": "",
       "since": 8,
       "why": "Jeffery Simmons traded away: 9.8 yds/att and 407 pass yds/g allowed since"
     },
     "WAS": {
-      "ypa": 7.1,
-      "ypa_last3": 6.9,
+      "ypa": 7.2,
+      "ypa_last3": 7.6,
       "ypc": 3.5,
-      "ypc_last3": 3.3,
+      "ypc_last3": 2.9,
       "blitz": 44.0,
-      "four_ypa": 7.6,
+      "four_ypa": 7.7,
       "sack": 4.6,
-      "hit": 14.8,
+      "hit": 14.9,
       "big": 8.4,
       "trend": ""
     }
+  },
+  "epa": {
+    "through_week": 15,
+    "worst_defense": {
+      "pass": [
+        {
+          "team": "TEN",
+          "epa": 0.286
+        },
+        {
+          "team": "ARI",
+          "epa": 0.255
+        },
+        {
+          "team": "DAL",
+          "epa": 0.211
+        },
+        {
+          "team": "LV",
+          "epa": 0.181
+        },
+        {
+          "team": "MIA",
+          "epa": 0.176
+        },
+        {
+          "team": "PHI",
+          "epa": 0.135
+        },
+        {
+          "team": "LAC",
+          "epa": 0.107
+        },
+        {
+          "team": "NYJ",
+          "epa": 0.106
+        }
+      ],
+      "run": [
+        {
+          "team": "DAL",
+          "epa": 0.05
+        },
+        {
+          "team": "NO",
+          "epa": 0.011
+        },
+        {
+          "team": "PHI",
+          "epa": 0.003
+        },
+        {
+          "team": "CHI",
+          "epa": 0.002
+        },
+        {
+          "team": "CAR",
+          "epa": 0.002
+        },
+        {
+          "team": "BUF",
+          "epa": -0.01
+        },
+        {
+          "team": "IND",
+          "epa": -0.014
+        },
+        {
+          "team": "TEN",
+          "epa": -0.014
+        }
+      ]
+    },
+    "offense_rank": {
+      "pass": [
+        {
+          "team": "SF",
+          "epa": 0.296
+        },
+        {
+          "team": "BUF",
+          "epa": 0.199
+        },
+        {
+          "team": "DET",
+          "epa": 0.196
+        },
+        {
+          "team": "DAL",
+          "epa": 0.195
+        },
+        {
+          "team": "CIN",
+          "epa": 0.189
+        },
+        {
+          "team": "GB",
+          "epa": 0.146
+        },
+        {
+          "team": "SEA",
+          "epa": 0.13
+        },
+        {
+          "team": "CAR",
+          "epa": 0.129
+        },
+        {
+          "team": "KC",
+          "epa": 0.127
+        },
+        {
+          "team": "HOU",
+          "epa": 0.112
+        },
+        {
+          "team": "CHI",
+          "epa": 0.109
+        },
+        {
+          "team": "JAX",
+          "epa": 0.106
+        },
+        {
+          "team": "NE",
+          "epa": 0.099
+        },
+        {
+          "team": "LA",
+          "epa": 0.094
+        },
+        {
+          "team": "NYG",
+          "epa": 0.093
+        },
+        {
+          "team": "LV",
+          "epa": 0.086
+        },
+        {
+          "team": "NYJ",
+          "epa": 0.07
+        },
+        {
+          "team": "DEN",
+          "epa": 0.067
+        },
+        {
+          "team": "CLE",
+          "epa": 0.045
+        },
+        {
+          "team": "NO",
+          "epa": 0.037
+        },
+        {
+          "team": "WAS",
+          "epa": 0.026
+        },
+        {
+          "team": "BAL",
+          "epa": 0.02
+        },
+        {
+          "team": "TEN",
+          "epa": 0.017
+        },
+        {
+          "team": "PHI",
+          "epa": -0.036
+        },
+        {
+          "team": "ARI",
+          "epa": -0.039
+        },
+        {
+          "team": "PIT",
+          "epa": -0.041
+        },
+        {
+          "team": "MIN",
+          "epa": -0.046
+        },
+        {
+          "team": "MIA",
+          "epa": -0.055
+        },
+        {
+          "team": "TB",
+          "epa": -0.063
+        },
+        {
+          "team": "LAC",
+          "epa": -0.075
+        },
+        {
+          "team": "ATL",
+          "epa": -0.106
+        },
+        {
+          "team": "IND",
+          "epa": -0.136
+        }
+      ],
+      "run": [
+        {
+          "team": "CAR",
+          "epa": 0.046
+        },
+        {
+          "team": "BUF",
+          "epa": 0.035
+        },
+        {
+          "team": "LA",
+          "epa": 0.035
+        },
+        {
+          "team": "KC",
+          "epa": 0.032
+        },
+        {
+          "team": "DET",
+          "epa": 0.026
+        },
+        {
+          "team": "SF",
+          "epa": 0.025
+        },
+        {
+          "team": "DAL",
+          "epa": 0.013
+        },
+        {
+          "team": "IND",
+          "epa": 0.004
+        },
+        {
+          "team": "TB",
+          "epa": 0.002
+        },
+        {
+          "team": "ATL",
+          "epa": -0.003
+        },
+        {
+          "team": "CHI",
+          "epa": -0.018
+        },
+        {
+          "team": "JAX",
+          "epa": -0.025
+        },
+        {
+          "team": "BAL",
+          "epa": -0.039
+        },
+        {
+          "team": "WAS",
+          "epa": -0.042
+        },
+        {
+          "team": "PIT",
+          "epa": -0.047
+        },
+        {
+          "team": "TEN",
+          "epa": -0.049
+        },
+        {
+          "team": "DEN",
+          "epa": -0.053
+        },
+        {
+          "team": "NYG",
+          "epa": -0.059
+        },
+        {
+          "team": "CIN",
+          "epa": -0.062
+        },
+        {
+          "team": "ARI",
+          "epa": -0.066
+        },
+        {
+          "team": "MIN",
+          "epa": -0.077
+        },
+        {
+          "team": "NYJ",
+          "epa": -0.078
+        },
+        {
+          "team": "SEA",
+          "epa": -0.086
+        },
+        {
+          "team": "NE",
+          "epa": -0.094
+        },
+        {
+          "team": "MIA",
+          "epa": -0.103
+        },
+        {
+          "team": "CLE",
+          "epa": -0.108
+        },
+        {
+          "team": "NO",
+          "epa": -0.115
+        },
+        {
+          "team": "GB",
+          "epa": -0.124
+        },
+        {
+          "team": "PHI",
+          "epa": -0.125
+        },
+        {
+          "team": "LV",
+          "epa": -0.132
+        },
+        {
+          "team": "LAC",
+          "epa": -0.133
+        },
+        {
+          "team": "HOU",
+          "epa": -0.141
+        }
+      ]
+    },
+    "matchups": {
+      "pass": [
+        {
+          "offense": "LV",
+          "off_rank": 16,
+          "off_epa": 0.086,
+          "defense": "TEN",
+          "def_rank": 1,
+          "def_epa": 0.286
+        },
+        {
+          "offense": "JAX",
+          "off_rank": 12,
+          "off_epa": 0.106,
+          "defense": "DAL",
+          "def_rank": 3,
+          "def_epa": 0.211
+        },
+        {
+          "offense": "NO",
+          "off_rank": 20,
+          "off_epa": 0.037,
+          "defense": "ARI",
+          "def_rank": 2,
+          "def_epa": 0.255
+        },
+        {
+          "offense": "HOU",
+          "off_rank": 10,
+          "off_epa": 0.112,
+          "defense": "PHI",
+          "def_rank": 6,
+          "def_epa": 0.135
+        },
+        {
+          "offense": "NE",
+          "off_rank": 13,
+          "off_epa": 0.099,
+          "defense": "NYJ",
+          "def_rank": 8,
+          "def_epa": 0.106
+        },
+        {
+          "offense": "TEN",
+          "off_rank": 23,
+          "off_epa": 0.017,
+          "defense": "LV",
+          "def_rank": 4,
+          "def_epa": 0.181
+        },
+        {
+          "offense": "LAC",
+          "off_rank": 30,
+          "off_epa": -0.075,
+          "defense": "MIA",
+          "def_rank": 5,
+          "def_epa": 0.176
+        },
+        {
+          "offense": "MIA",
+          "off_rank": 28,
+          "off_epa": -0.055,
+          "defense": "LAC",
+          "def_rank": 7,
+          "def_epa": 0.107
+        }
+      ],
+      "run": [
+        {
+          "offense": "JAX",
+          "off_rank": 12,
+          "off_epa": -0.025,
+          "defense": "DAL",
+          "def_rank": 1,
+          "def_epa": 0.05
+        },
+        {
+          "offense": "PIT",
+          "off_rank": 15,
+          "off_epa": -0.047,
+          "defense": "CAR",
+          "def_rank": 5,
+          "def_epa": 0.002
+        },
+        {
+          "offense": "ARI",
+          "off_rank": 20,
+          "off_epa": -0.066,
+          "defense": "NO",
+          "def_rank": 2,
+          "def_epa": 0.011
+        },
+        {
+          "offense": "DEN",
+          "off_rank": 17,
+          "off_epa": -0.053,
+          "defense": "BUF",
+          "def_rank": 6,
+          "def_epa": -0.01
+        },
+        {
+          "offense": "CIN",
+          "off_rank": 19,
+          "off_epa": -0.062,
+          "defense": "IND",
+          "def_rank": 7,
+          "def_epa": -0.014
+        },
+        {
+          "offense": "GB",
+          "off_rank": 28,
+          "off_epa": -0.124,
+          "defense": "CHI",
+          "def_rank": 4,
+          "def_epa": 0.002
+        },
+        {
+          "offense": "HOU",
+          "off_rank": 32,
+          "off_epa": -0.141,
+          "defense": "PHI",
+          "def_rank": 3,
+          "def_epa": 0.003
+        },
+        {
+          "offense": "LV",
+          "off_rank": 30,
+          "off_epa": -0.132,
+          "defense": "TEN",
+          "def_rank": 8,
+          "def_epa": -0.014
+        }
+      ]
+    },
+    "basis": "EPA per play (pass = dropbacks incl. sacks/scrambles; run = designed runs)"
   }
 }
