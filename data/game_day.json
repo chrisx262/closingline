@@ -428,18 +428,18 @@
    "game": "GB @ CHI",
    "kick": "2026-12-25T18:00:00+00:00",
    "spread": {
-    "CHI": 3.5,
-    "GB": -3.5
+    "CHI": 3.25,
+    "GB": -3.25
    },
-   "total": 48.5,
+   "total": 47.5,
    "weather": {
     "indoor": false,
     "bad": true,
-    "text": "27\u00b0F, wind 17 mph (gusts 33), rain/snow chance 1%",
+    "text": "31\u00b0F, wind 17 mph (gusts 35), rain/snow chance 1%",
     "wind": 17,
     "rain": 1,
     "snow": 0.0,
-    "temp": 27
+    "temp": 31
    },
    "out": [],
    "rows": [
@@ -449,8 +449,8 @@
      "team": "CHI",
      "opp": "GB",
      "stat": "pass_yds",
-     "line": 236.5,
-     "over_price": -114,
+     "line": 232.5,
+     "over_price": -112,
      "under_price": -115,
      "n": 11,
      "floor": 138,
@@ -461,12 +461,12 @@
       222,
       391
      ],
-     "over": 7,
-     "over_rate": 0.64,
+     "over": 8,
+     "over_rate": 0.73,
      "actual": null,
      "call": "",
-     "why": "",
-     "fav_by": 3.5
+     "why": "bad weather - passing game",
+     "fav_by": 3.25
     },
     {
      "player": "Caleb Williams",
@@ -475,8 +475,8 @@
      "opp": "GB",
      "stat": "pass_attempts",
      "line": 33.5,
-     "over_price": -120,
-     "under_price": -110,
+     "over_price": -110,
+     "under_price": -120,
      "n": 11,
      "floor": 23,
      "typical": 32.2,
@@ -491,7 +491,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.5
+     "fav_by": 3.25
     },
     {
      "player": "Jordan Love",
@@ -499,9 +499,9 @@
      "team": "GB",
      "opp": "CHI",
      "stat": "pass_yds",
-     "line": 267.5,
+     "line": 264.5,
      "over_price": -115,
-     "under_price": -114,
+     "under_price": -111,
      "n": 14,
      "floor": 145,
      "typical": 278.8,
@@ -516,7 +516,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.5
+     "fav_by": -3.25
     },
     {
      "player": "Jordan Love",
@@ -525,8 +525,8 @@
      "opp": "CHI",
      "stat": "pass_attempts",
      "line": 36.5,
-     "over_price": -114,
-     "under_price": -115,
+     "over_price": -117,
+     "under_price": -112,
      "n": 14,
      "floor": 27,
      "typical": 34.5,
@@ -541,7 +541,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.5
+     "fav_by": -3.25
     },
     {
      "player": "D'Andre Swift",
@@ -550,8 +550,8 @@
      "opp": "GB",
      "stat": "rush_yds",
      "line": 47.5,
-     "over_price": -114,
-     "under_price": -114,
+     "over_price": -115,
+     "under_price": -111,
      "n": 13,
      "floor": 25,
      "typical": 54.8,
@@ -566,7 +566,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.5
+     "fav_by": 3.25
     },
     {
      "player": "Kyle Monangai",
@@ -574,9 +574,9 @@
      "team": "CHI",
      "opp": "GB",
      "stat": "rush_yds",
-     "line": 46.5,
-     "over_price": -110,
-     "under_price": -116,
+     "line": 47.5,
+     "over_price": -117,
+     "under_price": -109,
      "n": 9,
      "floor": 15,
      "typical": 53.6,
@@ -586,12 +586,12 @@
       82,
       42
      ],
-     "over": 5,
-     "over_rate": 0.56,
+     "over": 4,
+     "over_rate": 0.44,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.5
+     "fav_by": 3.25
     },
     {
      "player": "D'Andre Swift",
@@ -599,9 +599,9 @@
      "team": "CHI",
      "opp": "GB",
      "stat": "rec_yds",
-     "line": 15.5,
-     "over_price": -114,
-     "under_price": -113,
+     "line": 16.5,
+     "over_price": -112,
+     "under_price": -115,
      "n": 10,
      "floor": 4,
      "typical": 24.5,
@@ -611,12 +611,12 @@
       97,
       40
      ],
-     "over": 6,
-     "over_rate": 0.6,
+     "over": 5,
+     "over_rate": 0.5,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.5
+     "fav_by": 3.25
     },
     {
      "player": "Kyle Monangai",
@@ -624,9 +624,9 @@
      "team": "CHI",
      "opp": "GB",
      "stat": "rec_yds",
-     "line": 7.5,
-     "over_price": -105,
-     "under_price": -123,
+     "line": 5.5,
+     "over_price": -122,
+     "under_price": -106,
      "n": 4,
      "floor": 10,
      "typical": 12.5,
@@ -641,7 +641,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 3.5
+     "fav_by": 3.25
     },
     {
      "player": "Josh Jacobs",
@@ -651,7 +651,7 @@
      "stat": "rush_yds",
      "line": 56.5,
      "over_price": -114,
-     "under_price": -114,
+     "under_price": -115,
      "n": 5,
      "floor": 36,
      "typical": 61.3,
@@ -666,7 +666,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.5
+     "fav_by": -3.25
     },
     {
      "player": "Josh Jacobs",
@@ -674,9 +674,9 @@
      "team": "GB",
      "opp": "CHI",
      "stat": "rec_yds",
-     "line": 19.5,
-     "over_price": -119,
-     "under_price": -109,
+     "line": 18.5,
+     "over_price": -111,
+     "under_price": -115,
      "n": 5,
      "floor": 8,
      "typical": 17.0,
@@ -691,7 +691,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.5
+     "fav_by": -3.25
     },
     {
      "player": "Chris Brooks",
@@ -699,9 +699,9 @@
      "team": "GB",
      "opp": "CHI",
      "stat": "rec_yds",
-     "line": 9.5,
-     "over_price": -113,
-     "under_price": -115,
+     "line": 12.5,
+     "over_price": -115,
+     "under_price": -112,
      "n": 5,
      "floor": 9,
      "typical": 22.0,
@@ -716,7 +716,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -3.5
+     "fav_by": -3.25
     },
     {
      "player": "Chris Brooks",
@@ -724,9 +724,9 @@
      "team": "GB",
      "opp": "CHI",
      "stat": "rush_yds",
-     "line": 6.5,
-     "over_price": -115,
-     "under_price": -114,
+     "line": 7.5,
+     "over_price": -105,
+     "under_price": -122,
      "n": 2,
      "floor": 25,
      "typical": 27.0,
@@ -740,7 +740,7 @@
      "actual": null,
      "call": "",
      "why": "fewer than 3 games",
-     "fav_by": -3.5
+     "fav_by": -3.25
     },
     {
      "player": "Rome Odunze",
@@ -748,9 +748,9 @@
      "team": "CHI",
      "opp": "GB",
      "stat": "rec_yds",
-     "line": 58.5,
-     "over_price": -116,
-     "under_price": -114,
+     "line": 57.5,
+     "over_price": -114,
+     "under_price": -113,
      "n": 14,
      "floor": 39,
      "typical": 65.5,
@@ -765,7 +765,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.5
+     "fav_by": 3.25
     },
     {
      "player": "Luther Burden III",
@@ -774,8 +774,8 @@
      "opp": "GB",
      "stat": "rec_yds",
      "line": 53.5,
-     "over_price": -114,
-     "under_price": -116,
+     "over_price": -113,
+     "under_price": -110,
      "n": 14,
      "floor": 10,
      "typical": 62.2,
@@ -790,7 +790,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.5
+     "fav_by": 3.25
     },
     {
      "player": "Kalif Raymond",
@@ -815,7 +815,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.5
+     "fav_by": 3.25
     },
     {
      "player": "Zavion Thomas",
@@ -824,8 +824,8 @@
      "opp": "GB",
      "stat": "rec_yds",
      "line": 6.5,
-     "over_price": -114,
-     "under_price": -114,
+     "over_price": -113,
+     "under_price": -115,
      "n": 5,
      "floor": 4,
      "typical": 25.7,
@@ -840,32 +840,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 3.5
-    },
-    {
-     "player": "Matthew Golden",
-     "pos": "WR",
-     "team": "GB",
-     "opp": "CHI",
-     "stat": "rec_yds",
-     "line": 75.5,
-     "over_price": -114,
-     "under_price": -114,
-     "n": 14,
-     "floor": 21,
-     "typical": 81.2,
-     "ceiling": 164,
-     "last3": [
-      136,
-      94,
-      38
-     ],
-     "over": 8,
-     "over_rate": 0.57,
-     "actual": null,
-     "call": "",
-     "why": "",
-     "fav_by": -3.5
+     "fav_by": 3.25
     },
     {
      "player": "Christian Watson",
@@ -873,9 +848,9 @@
      "team": "GB",
      "opp": "CHI",
      "stat": "rec_yds",
-     "line": 72.5,
+     "line": 74.5,
      "over_price": -113,
-     "under_price": -115,
+     "under_price": -117,
      "n": 14,
      "floor": 37,
      "typical": 81.7,
@@ -890,7 +865,32 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.5
+     "fav_by": -3.25
+    },
+    {
+     "player": "Matthew Golden",
+     "pos": "WR",
+     "team": "GB",
+     "opp": "CHI",
+     "stat": "rec_yds",
+     "line": 74.5,
+     "over_price": -115,
+     "under_price": -115,
+     "n": 14,
+     "floor": 21,
+     "typical": 81.2,
+     "ceiling": 164,
+     "last3": [
+      136,
+      94,
+      38
+     ],
+     "over": 8,
+     "over_rate": 0.57,
+     "actual": null,
+     "call": "",
+     "why": "",
+     "fav_by": -3.25
     },
     {
      "player": "Savion Williams",
@@ -898,9 +898,9 @@
      "team": "GB",
      "opp": "CHI",
      "stat": "rec_yds",
-     "line": 35.5,
-     "over_price": -117,
-     "under_price": -112,
+     "line": 34.5,
+     "over_price": -114,
+     "under_price": -116,
      "n": 8,
      "floor": 3,
      "typical": 28.3,
@@ -915,7 +915,32 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.5
+     "fav_by": -3.25
+    },
+    {
+     "player": "Bo Melton",
+     "pos": "WR",
+     "team": "GB",
+     "opp": "CHI",
+     "stat": "rec_yds",
+     "line": 2.5,
+     "over_price": -112,
+     "under_price": -116,
+     "n": 4,
+     "floor": 4,
+     "typical": 17.5,
+     "ceiling": 20,
+     "last3": [
+      4,
+      20,
+      15
+     ],
+     "over": 4,
+     "over_rate": 1.0,
+     "actual": null,
+     "call": "",
+     "why": "line too small",
+     "fav_by": -3.25
     },
     {
      "player": "Colston Loveland",
@@ -923,9 +948,9 @@
      "team": "CHI",
      "opp": "GB",
      "stat": "rec_yds",
-     "line": 29.5,
-     "over_price": -118,
-     "under_price": -112,
+     "line": 27.5,
+     "over_price": -112,
+     "under_price": -115,
      "n": 10,
      "floor": 0,
      "typical": 40.4,
@@ -935,12 +960,12 @@
       54,
       29
      ],
-     "over": 6,
-     "over_rate": 0.6,
+     "over": 7,
+     "over_rate": 0.7,
      "actual": null,
-     "call": "",
-     "why": "",
-     "fav_by": 3.5
+     "call": "OVER",
+     "why": "typical 40, over in 7/10",
+     "fav_by": 3.25
     },
     {
      "player": "Sam Roush",
@@ -949,8 +974,8 @@
      "opp": "GB",
      "stat": "rec_yds",
      "line": 7.5,
-     "over_price": -109,
-     "under_price": -119,
+     "over_price": -113,
+     "under_price": -115,
      "n": 5,
      "floor": 0,
      "typical": 18.0,
@@ -965,7 +990,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 3.5
+     "fav_by": 3.25
     },
     {
      "player": "Jonnu Smith",
@@ -973,9 +998,9 @@
      "team": "GB",
      "opp": "CHI",
      "stat": "rec_yds",
-     "line": 16.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 14.5,
+     "over_price": -121,
+     "under_price": -110,
      "n": 3,
      "floor": 13,
      "typical": 26.3,
@@ -985,17 +1010,39 @@
       16,
       13
      ],
-     "over": 1,
-     "over_rate": 0.33,
+     "over": 2,
+     "over_rate": 0.67,
      "actual": null,
      "call": "",
-     "why": "",
-     "fav_by": -3.5
+     "why": "line too small",
+     "fav_by": -3.25
+    },
+    {
+     "player": "Mark Redman",
+     "pos": "TE",
+     "team": "GB",
+     "opp": "CHI",
+     "stat": "rec_yds",
+     "line": 0.5,
+     "over_price": -110,
+     "under_price": -118,
+     "n": 1,
+     "floor": 29,
+     "typical": 29.0,
+     "ceiling": 29,
+     "last3": [
+      29
+     ],
+     "over": 1,
+     "over_rate": 1.0,
+     "actual": null,
+     "call": "",
+     "why": "fewer than 3 games",
+     "fav_by": -3.25
     }
    ],
    "graded": false,
-   "checked_at": "2026-12-24T13:29Z",
-   "preview": true
+   "checked_at": "2026-12-25T16:44Z"
   },
   {
    "id": "401873142",
