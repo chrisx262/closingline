@@ -115,3 +115,6 @@ checked_at_utc,season,week,kind,team,player,status,starter,note
 2026-12-20T20:08Z,2026,15,range,LA,B.Corum,confirmed,,"active, starting"
 2026-12-21T00:09Z,2026,15,range,MIN,K.Cousins,confirmed,,"active, starting"
 2026-12-24T23:55Z,2026,16,range,HOU,W.Marks,confirmed,,"active, starting"
+2026-12-25T16:43Z,2026,16,range,CHI,D.Swift,confirmed,,"active, starting"
+2026-12-25T16:43Z,2026,16,range,GB,J.Love,confirmed,,"active, starting"
+2026-12-25T16:43Z,2026,16,range,GB,J.Jacobs,confirmed,,"active, starting"
