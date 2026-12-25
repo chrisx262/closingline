@@ -119,7 +119,7 @@ logged_at_utc,season,week,list,pos,player,team,opp,games,floor,typical,ceiling,d
 2026-12-16T05:06Z,2026,15,eric,QB,K.Cousins,MIN,DET,14,160,256,382,81,410,262,inside,257,242.5,+4.5,OVER 242.5 yds; UNDER 35.5 att (proj 32.1),
 2026-12-16T05:06Z,2026,15,eric,QB,P.Mahomes,KC,NE,13,165,263,382,180,372,109,below,250,231.5,+10.5,OVER 231.5 yds,Questionable
 2026-12-20T16:53Z,2026,15,ours,RB,R.Sanders,CLE,NYG,1,107,107,107,22,133,28,below,,,,,
-2026-12-24T05:44Z,2026,16,eric,RB,W.Marks,HOU,PHI,7,40,56,70,31,155,,,68,37.5,+7,OVER 37.5 yds; book line says backup,
+2026-12-24T05:44Z,2026,16,eric,RB,W.Marks,HOU,PHI,7,40,56,70,31,155,68,inside,68,37.5,+7,OVER 37.5 yds; book line says backup,
 2026-12-24T05:44Z,2026,16,eric,RB,D.Swift,CHI,GB,9,31,58,124,29,194,,,69,47.5,+3.5,OVER 47.5 yds,
 2026-12-24T05:44Z,2026,16,eric,QB,J.Love,GB,CHI,14,145,279,387,119,367,,,266,266.5,-3.5,,
 2026-12-24T05:44Z,2026,16,both,RB,J.Jacobs,GB,CHI,5,36,61,82,29,205,,,68,56.5,-3.5,no bet - underdog,Questionable
