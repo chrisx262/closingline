@@ -1646,16 +1646,16 @@
    "game": "LAR @ SEA",
    "kick": "2026-12-26T01:15:00+00:00",
    "spread": {
-    "LA": -3.5,
-    "SEA": 3.5
+    "LA": -4.0,
+    "SEA": 4.0
    },
-   "total": 40.5,
+   "total": 38.5,
    "weather": {
     "indoor": false,
     "bad": false,
-    "text": "40\u00b0F, wind 9 mph (gusts 23), rain/snow chance 3%",
-    "wind": 9,
-    "rain": 3,
+    "text": "40\u00b0F, wind 8 mph (gusts 20), rain/snow chance 0%",
+    "wind": 8,
+    "rain": 0,
     "snow": 0.0,
     "temp": 40
    },
@@ -1667,8 +1667,8 @@
      "team": "LA",
      "opp": "SEA",
      "stat": "pass_yds",
-     "line": 201.5,
-     "over_price": -114,
+     "line": 196.5,
+     "over_price": -113,
      "under_price": -114,
      "n": 14,
      "floor": 126,
@@ -1684,7 +1684,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.5
+     "fav_by": -4.0
     },
     {
      "player": "Matthew Stafford",
@@ -1694,7 +1694,7 @@
      "stat": "pass_attempts",
      "line": 30.5,
      "over_price": -123,
-     "under_price": -104,
+     "under_price": -105,
      "n": 14,
      "floor": 22,
      "typical": 33.5,
@@ -1709,7 +1709,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.5
+     "fav_by": -4.0
     },
     {
      "player": "Sam Darnold",
@@ -1717,7 +1717,7 @@
      "team": "SEA",
      "opp": "LA",
      "stat": "pass_yds",
-     "line": 222.5,
+     "line": 223.5,
      "over_price": -114,
      "under_price": -114,
      "n": 9,
@@ -1734,7 +1734,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.5
+     "fav_by": 4.0
     },
     {
      "player": "Sam Darnold",
@@ -1742,9 +1742,9 @@
      "team": "SEA",
      "opp": "LA",
      "stat": "pass_attempts",
-     "line": 28.5,
-     "over_price": -125,
-     "under_price": -105,
+     "line": 29.5,
+     "over_price": -126,
+     "under_price": -103,
      "n": 9,
      "floor": 18,
      "typical": 30.4,
@@ -1754,12 +1754,12 @@
       18,
       28
      ],
-     "over": 4,
-     "over_rate": 0.44,
+     "over": 3,
+     "over_rate": 0.33,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.5
+     "fav_by": 4.0
     },
     {
      "player": "Blake Corum",
@@ -1767,9 +1767,9 @@
      "team": "LA",
      "opp": "SEA",
      "stat": "rush_yds",
-     "line": 74.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 72.5,
+     "over_price": -118,
+     "under_price": -110,
      "n": 14,
      "floor": 14,
      "typical": 73.5,
@@ -1779,12 +1779,12 @@
       93,
       149
      ],
-     "over": 7,
-     "over_rate": 0.5,
+     "over": 8,
+     "over_rate": 0.57,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.5
+     "fav_by": -4.0
     },
     {
      "player": "Kyren Williams",
@@ -1793,8 +1793,8 @@
      "opp": "SEA",
      "stat": "rush_yds",
      "line": 20.5,
-     "over_price": -114,
-     "under_price": -114,
+     "over_price": -111,
+     "under_price": -115,
      "n": 13,
      "floor": 23,
      "typical": 55.4,
@@ -1809,7 +1809,7 @@
      "actual": null,
      "call": "watch",
      "why": "underdog - teams that fall behind stop running",
-     "fav_by": -3.5
+     "fav_by": -4.0
     },
     {
      "player": "Kyren Williams",
@@ -1818,8 +1818,8 @@
      "opp": "SEA",
      "stat": "rec_yds",
      "line": 15.5,
-     "over_price": -117,
-     "under_price": -110,
+     "over_price": -111,
+     "under_price": -115,
      "n": 12,
      "floor": 1,
      "typical": 22.8,
@@ -1834,7 +1834,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.5
+     "fav_by": -4.0
     },
     {
      "player": "Blake Corum",
@@ -1859,7 +1859,57 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -3.5
+     "fav_by": -4.0
+    },
+    {
+     "player": "Emanuel Wilson",
+     "pos": "RB",
+     "team": "SEA",
+     "opp": "LA",
+     "stat": "rush_yds",
+     "line": 49.5,
+     "over_price": -112,
+     "under_price": -115,
+     "n": 9,
+     "floor": 14,
+     "typical": 70.6,
+     "ceiling": 100,
+     "last3": [
+      87,
+      72,
+      49
+     ],
+     "over": 7,
+     "over_rate": 0.78,
+     "actual": null,
+     "call": "OVER",
+     "why": "typical 71, over in 7/9",
+     "fav_by": 4.0
+    },
+    {
+     "player": "Emanuel Wilson",
+     "pos": "RB",
+     "team": "SEA",
+     "opp": "LA",
+     "stat": "rec_yds",
+     "line": 13.5,
+     "over_price": -110,
+     "under_price": -121,
+     "n": 3,
+     "floor": 11,
+     "typical": 29.0,
+     "ceiling": 39,
+     "last3": [
+      39,
+      11,
+      37
+     ],
+     "over": 2,
+     "over_rate": 0.67,
+     "actual": null,
+     "call": "",
+     "why": "line too small",
+     "fav_by": 4.0
     },
     {
      "player": "Konata Mumpfield",
@@ -1867,7 +1917,7 @@
      "team": "LA",
      "opp": "SEA",
      "stat": "rec_yds",
-     "line": 43.5,
+     "line": 41.5,
      "over_price": -114,
      "under_price": -114,
      "n": 12,
@@ -1884,7 +1934,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.5
+     "fav_by": -4.0
     },
     {
      "player": "Tutu Atwell",
@@ -1892,8 +1942,8 @@
      "team": "LA",
      "opp": "SEA",
      "stat": "rec_yds",
-     "line": 10.5,
-     "over_price": -114,
+     "line": 9.5,
+     "over_price": -113,
      "under_price": -114,
      "n": 5,
      "floor": 16,
@@ -1909,7 +1959,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -3.5
+     "fav_by": -4.0
     },
     {
      "player": "CJ Daniels",
@@ -1917,9 +1967,9 @@
      "team": "LA",
      "opp": "SEA",
      "stat": "rec_yds",
-     "line": 6.5,
-     "over_price": -118,
-     "under_price": -110,
+     "line": 5.5,
+     "over_price": -116,
+     "under_price": -111,
      "n": 3,
      "floor": 0,
      "typical": 14.0,
@@ -1934,7 +1984,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -3.5
+     "fav_by": -4.0
     },
     {
      "player": "Xavier Smith",
@@ -1943,7 +1993,7 @@
      "opp": "SEA",
      "stat": "rec_yds",
      "line": 3.5,
-     "over_price": -113,
+     "over_price": -111,
      "under_price": -115,
      "n": 2,
      "floor": 12,
@@ -1958,7 +2008,7 @@
      "actual": null,
      "call": "",
      "why": "fewer than 3 games",
-     "fav_by": -3.5
+     "fav_by": -4.0
     },
     {
      "player": "Jaxon Smith-Njigba",
@@ -1966,8 +2016,8 @@
      "team": "SEA",
      "opp": "LA",
      "stat": "rec_yds",
-     "line": 96.5,
-     "over_price": -115,
+     "line": 97.5,
+     "over_price": -114,
      "under_price": -114,
      "n": 14,
      "floor": 32,
@@ -1982,8 +2032,8 @@
      "over_rate": 0.71,
      "actual": null,
      "call": "",
-     "why": "low game total (40.5)",
-     "fav_by": 3.5
+     "why": "low game total (38.5)",
+     "fav_by": 4.0
     },
     {
      "player": "Cooper Kupp",
@@ -1992,8 +2042,8 @@
      "opp": "LA",
      "stat": "rec_yds",
      "line": 21.5,
-     "over_price": -115,
-     "under_price": -114,
+     "over_price": -112,
+     "under_price": -112,
      "n": 11,
      "floor": 7,
      "typical": 29.4,
@@ -2008,7 +2058,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.5
+     "fav_by": 4.0
     },
     {
      "player": "Rashid Shaheed",
@@ -2016,9 +2066,9 @@
      "team": "SEA",
      "opp": "LA",
      "stat": "rec_yds",
-     "line": 18.5,
-     "over_price": -109,
-     "under_price": -119,
+     "line": 17.5,
+     "over_price": -110,
+     "under_price": -117,
      "n": 10,
      "floor": 1,
      "typical": 17.9,
@@ -2033,7 +2083,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.5
+     "fav_by": 4.0
     },
     {
      "player": "Tory Horton",
@@ -2042,8 +2092,8 @@
      "opp": "LA",
      "stat": "rec_yds",
      "line": 3.5,
-     "over_price": -114,
-     "under_price": -113,
+     "over_price": -115,
+     "under_price": -115,
      "n": 4,
      "floor": 13,
      "typical": 24.0,
@@ -2058,7 +2108,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 3.5
+     "fav_by": 4.0
     },
     {
      "player": "Colby Parkinson",
@@ -2066,9 +2116,9 @@
      "team": "LA",
      "opp": "SEA",
      "stat": "rec_yds",
-     "line": 31.5,
-     "over_price": -110,
-     "under_price": -115,
+     "line": 30.5,
+     "over_price": -114,
+     "under_price": -113,
      "n": 11,
      "floor": -1,
      "typical": 22.1,
@@ -2078,12 +2128,12 @@
       43,
       71
      ],
-     "over": 3,
-     "over_rate": 0.27,
+     "over": 4,
+     "over_rate": 0.36,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.5
+     "fav_by": -4.0
     },
     {
      "player": "Tyler Higbee",
@@ -2092,7 +2142,7 @@
      "opp": "SEA",
      "stat": "rec_yds",
      "line": 27.5,
-     "over_price": -115,
+     "over_price": -114,
      "under_price": -114,
      "n": 12,
      "floor": 12,
@@ -2108,7 +2158,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.5
+     "fav_by": -4.0
     },
     {
      "player": "Max Klare",
@@ -2117,7 +2167,7 @@
      "opp": "SEA",
      "stat": "rec_yds",
      "line": 10.5,
-     "over_price": -115,
+     "over_price": -114,
      "under_price": -115,
      "n": 2,
      "floor": 16,
@@ -2132,7 +2182,7 @@
      "actual": null,
      "call": "",
      "why": "fewer than 3 games",
-     "fav_by": -3.5
+     "fav_by": -4.0
     },
     {
      "player": "AJ Barner",
@@ -2140,9 +2190,9 @@
      "team": "SEA",
      "opp": "LA",
      "stat": "rec_yds",
-     "line": 20.5,
-     "over_price": -114,
-     "under_price": -113,
+     "line": 17.5,
+     "over_price": -112,
+     "under_price": -115,
      "n": 13,
      "floor": 7,
      "typical": 23.0,
@@ -2152,17 +2202,16 @@
       10,
       48
      ],
-     "over": 5,
-     "over_rate": 0.38,
+     "over": 7,
+     "over_rate": 0.54,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.5
+     "fav_by": 4.0
     }
    ],
    "graded": false,
-   "checked_at": "2026-12-24T13:29Z",
-   "preview": true
+   "checked_at": "2026-12-26T00:03Z"
   },
   {
    "id": "401873145",
