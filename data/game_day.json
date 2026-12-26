@@ -2218,8 +2218,8 @@
    "game": "CIN @ IND",
    "kick": "2026-12-26T21:30:00+00:00",
    "spread": {
-    "CIN": 7.5,
-    "IND": -7.5
+    "CIN": 9.5,
+    "IND": -9.5
    },
    "total": 53.5,
    "weather": {
@@ -2235,9 +2235,9 @@
      "team": "CIN",
      "opp": "IND",
      "stat": "pass_yds",
-     "line": 297.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 300.5,
+     "over_price": -113,
+     "under_price": -115,
      "n": 14,
      "floor": 141,
      "typical": 284.4,
@@ -2247,12 +2247,12 @@
       217,
       257
      ],
-     "over": 5,
-     "over_rate": 0.36,
+     "over": 4,
+     "over_rate": 0.29,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 7.5
+     "fav_by": 9.5
     },
     {
      "player": "Joe Burrow",
@@ -2261,8 +2261,8 @@
      "opp": "IND",
      "stat": "pass_attempts",
      "line": 36.5,
-     "over_price": -122,
-     "under_price": -104,
+     "over_price": -101,
+     "under_price": -127,
      "n": 14,
      "floor": 19,
      "typical": 36.7,
@@ -2277,7 +2277,7 @@
      "actual": null,
      "call": "UNDER",
      "why": "favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)",
-     "fav_by": 7.5
+     "fav_by": 9.5
     },
     {
      "player": "Anthony Richardson",
@@ -2285,9 +2285,9 @@
      "team": "IND",
      "opp": "CIN",
      "stat": "pass_yds",
-     "line": 197.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 193.5,
+     "over_price": -115,
+     "under_price": -115,
      "n": 3,
      "floor": 145,
      "typical": 184.3,
@@ -2302,7 +2302,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -7.5
+     "fav_by": -9.5
     },
     {
      "player": "Anthony Richardson",
@@ -2311,8 +2311,8 @@
      "opp": "CIN",
      "stat": "pass_attempts",
      "line": 29.5,
-     "over_price": -116,
-     "under_price": -111,
+     "over_price": -124,
+     "under_price": -104,
      "n": 3,
      "floor": 25,
      "typical": 29.3,
@@ -2327,7 +2327,57 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -7.5
+     "fav_by": -9.5
+    },
+    {
+     "player": "Samaje Perine",
+     "pos": "RB",
+     "team": "CIN",
+     "opp": "IND",
+     "stat": "rush_yds",
+     "line": 55.5,
+     "over_price": -114,
+     "under_price": -114,
+     "n": 8,
+     "floor": 14,
+     "typical": 30.7,
+     "ceiling": 68,
+     "last3": [
+      64,
+      17,
+      14
+     ],
+     "over": 2,
+     "over_rate": 0.25,
+     "actual": null,
+     "call": "",
+     "why": "",
+     "fav_by": 9.5
+    },
+    {
+     "player": "Samaje Perine",
+     "pos": "RB",
+     "team": "CIN",
+     "opp": "IND",
+     "stat": "rec_yds",
+     "line": 15.5,
+     "over_price": -113,
+     "under_price": -114,
+     "n": 6,
+     "floor": 5,
+     "typical": 19.0,
+     "ceiling": 71,
+     "last3": [
+      25,
+      71,
+      11
+     ],
+     "over": 3,
+     "over_rate": 0.5,
+     "actual": null,
+     "call": "",
+     "why": "",
+     "fav_by": 9.5
     },
     {
      "player": "Jonathan Taylor",
@@ -2335,9 +2385,9 @@
      "team": "IND",
      "opp": "CIN",
      "stat": "rush_yds",
-     "line": 59.5,
-     "over_price": -112,
-     "under_price": -115,
+     "line": 56.5,
+     "over_price": -113,
+     "under_price": -114,
      "n": 14,
      "floor": 16,
      "typical": 72.2,
@@ -2352,7 +2402,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -7.5
+     "fav_by": -9.5
     },
     {
      "player": "Jonathan Taylor",
@@ -2361,7 +2411,7 @@
      "opp": "CIN",
      "stat": "rec_yds",
      "line": 24.5,
-     "over_price": -113,
+     "over_price": -112,
      "under_price": -114,
      "n": 14,
      "floor": 2,
@@ -2377,7 +2427,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -7.5
+     "fav_by": -9.5
     },
     {
      "player": "Seth McGowan",
@@ -2385,9 +2435,9 @@
      "team": "IND",
      "opp": "CIN",
      "stat": "rush_yds",
-     "line": 23.5,
-     "over_price": -115,
-     "under_price": -112,
+     "line": 21.5,
+     "over_price": -114,
+     "under_price": -114,
      "n": 6,
      "floor": 16,
      "typical": 37.8,
@@ -2402,7 +2452,7 @@
      "actual": null,
      "call": "watch",
      "why": "underdog - teams that fall behind stop running",
-     "fav_by": -7.5
+     "fav_by": -9.5
     },
     {
      "player": "Ja'Marr Chase",
@@ -2410,9 +2460,9 @@
      "team": "CIN",
      "opp": "IND",
      "stat": "rec_yds",
-     "line": 95.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 96.5,
+     "over_price": -115,
+     "under_price": -113,
      "n": 14,
      "floor": 12,
      "typical": 87.8,
@@ -2427,7 +2477,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 7.5
+     "fav_by": 9.5
     },
     {
      "player": "Tee Higgins",
@@ -2435,9 +2485,9 @@
      "team": "CIN",
      "opp": "IND",
      "stat": "rec_yds",
-     "line": 75.5,
-     "over_price": -115,
-     "under_price": -114,
+     "line": 73.5,
+     "over_price": -114,
+     "under_price": -115,
      "n": 12,
      "floor": 22,
      "typical": 83.0,
@@ -2452,7 +2502,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 7.5
+     "fav_by": 9.5
     },
     {
      "player": "Andrei Iosivas",
@@ -2461,8 +2511,8 @@
      "opp": "IND",
      "stat": "rec_yds",
      "line": 11.5,
-     "over_price": -112,
-     "under_price": -117,
+     "over_price": -114,
+     "under_price": -114,
      "n": 4,
      "floor": 12,
      "typical": 28.5,
@@ -2477,31 +2527,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 7.5
-    },
-    {
-     "player": "Colbie Young",
-     "pos": "WR",
-     "team": "CIN",
-     "opp": "IND",
-     "stat": "rec_yds",
-     "line": 8.5,
-     "over_price": -115,
-     "under_price": -112,
-     "n": 2,
-     "floor": 4,
-     "typical": 13.5,
-     "ceiling": 23,
-     "last3": [
-      4,
-      23
-     ],
-     "over": 1,
-     "over_rate": 0.5,
-     "actual": null,
-     "call": "",
-     "why": "fewer than 3 games",
-     "fav_by": 7.5
+     "fav_by": 9.5
     },
     {
      "player": "Dohnte Meyers",
@@ -2510,8 +2536,8 @@
      "opp": "IND",
      "stat": "rec_yds",
      "line": 7.5,
-     "over_price": -114,
-     "under_price": -114,
+     "over_price": -116,
+     "under_price": -110,
      "n": 10,
      "floor": 0,
      "typical": 21.1,
@@ -2526,32 +2552,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 7.5
-    },
-    {
-     "player": "Laquon Treadwell",
-     "pos": "WR",
-     "team": "IND",
-     "opp": "CIN",
-     "stat": "rec_yds",
-     "line": 33.5,
-     "over_price": -112,
-     "under_price": -115,
-     "n": 10,
-     "floor": 12,
-     "typical": 28.2,
-     "ceiling": 61,
-     "last3": [
-      12,
-      56,
-      12
-     ],
-     "over": 4,
-     "over_rate": 0.4,
-     "actual": null,
-     "call": "",
-     "why": "",
-     "fav_by": -7.5
+     "fav_by": 9.5
     },
     {
      "player": "Anthony Gould",
@@ -2560,8 +2561,8 @@
      "opp": "CIN",
      "stat": "rec_yds",
      "line": 31.5,
-     "over_price": -112,
-     "under_price": -118,
+     "over_price": -111,
+     "under_price": -115,
      "n": 5,
      "floor": 24,
      "typical": 34.0,
@@ -2576,7 +2577,32 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -7.5
+     "fav_by": -9.5
+    },
+    {
+     "player": "Laquon Treadwell",
+     "pos": "WR",
+     "team": "IND",
+     "opp": "CIN",
+     "stat": "rec_yds",
+     "line": 29.5,
+     "over_price": -113,
+     "under_price": -114,
+     "n": 10,
+     "floor": 12,
+     "typical": 28.2,
+     "ceiling": 61,
+     "last3": [
+      12,
+      56,
+      12
+     ],
+     "over": 4,
+     "over_rate": 0.4,
+     "actual": null,
+     "call": "",
+     "why": "",
+     "fav_by": -9.5
     },
     {
      "player": "Ashton Dulin",
@@ -2585,8 +2611,8 @@
      "opp": "CIN",
      "stat": "rec_yds",
      "line": 15.5,
-     "over_price": -116,
-     "under_price": -114,
+     "over_price": -118,
+     "under_price": -110,
      "n": 6,
      "floor": 7,
      "typical": 24.5,
@@ -2601,7 +2627,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -7.5
+     "fav_by": -9.5
     },
     {
      "player": "Deion Burks",
@@ -2611,7 +2637,7 @@
      "stat": "rec_yds",
      "line": 4.5,
      "over_price": -114,
-     "under_price": -114,
+     "under_price": -113,
      "n": 5,
      "floor": 0,
      "typical": 2.0,
@@ -2626,7 +2652,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -7.5
+     "fav_by": -9.5
     },
     {
      "player": "Mike Gesicki",
@@ -2634,9 +2660,9 @@
      "team": "CIN",
      "opp": "IND",
      "stat": "rec_yds",
-     "line": 21.5,
-     "over_price": -110,
-     "under_price": -117,
+     "line": 22.5,
+     "over_price": -113,
+     "under_price": -113,
      "n": 11,
      "floor": 0,
      "typical": 33.8,
@@ -2651,7 +2677,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 7.5
+     "fav_by": 9.5
     },
     {
      "player": "Jack Endries",
@@ -2659,9 +2685,9 @@
      "team": "CIN",
      "opp": "IND",
      "stat": "rec_yds",
-     "line": 10.5,
-     "over_price": -110,
-     "under_price": -118,
+     "line": 9.5,
+     "over_price": -109,
+     "under_price": -119,
      "n": 4,
      "floor": 4,
      "typical": 23.5,
@@ -2676,7 +2702,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 7.5
+     "fav_by": 9.5
     },
     {
      "player": "Tyler Warren",
@@ -2684,9 +2710,9 @@
      "team": "IND",
      "opp": "CIN",
      "stat": "rec_yds",
-     "line": 44.5,
-     "over_price": -115,
-     "under_price": -114,
+     "line": 46.5,
+     "over_price": -120,
+     "under_price": -112,
      "n": 12,
      "floor": 1,
      "typical": 37.6,
@@ -2701,12 +2727,11 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -7.5
+     "fav_by": -9.5
     }
    ],
    "graded": false,
-   "checked_at": "2026-12-24T13:29Z",
-   "preview": true
+   "checked_at": "2026-12-26T20:20Z"
   },
   {
    "id": "401873147",
