@@ -2249,7 +2249,7 @@
      ],
      "over": 4,
      "over_rate": 0.29,
-     "actual": null,
+     "actual": 117.0,
      "call": "",
      "why": "",
      "fav_by": 9.5
@@ -2274,7 +2274,7 @@
      ],
      "over": 7,
      "over_rate": 0.5,
-     "actual": null,
+     "actual": 23.0,
      "call": "UNDER",
      "why": "favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)",
      "fav_by": 9.5
@@ -2349,7 +2349,7 @@
      ],
      "over": 2,
      "over_rate": 0.25,
-     "actual": null,
+     "actual": 137.0,
      "call": "",
      "why": "",
      "fav_by": 9.5
@@ -2374,7 +2374,7 @@
      ],
      "over": 3,
      "over_rate": 0.5,
-     "actual": null,
+     "actual": 29.0,
      "call": "",
      "why": "",
      "fav_by": 9.5
@@ -2399,7 +2399,7 @@
      ],
      "over": 9,
      "over_rate": 0.64,
-     "actual": null,
+     "actual": 62.0,
      "call": "",
      "why": "",
      "fav_by": -9.5
@@ -2424,7 +2424,7 @@
      ],
      "over": 6,
      "over_rate": 0.43,
-     "actual": null,
+     "actual": 3.0,
      "call": "",
      "why": "",
      "fav_by": -9.5
@@ -2449,7 +2449,7 @@
      ],
      "over": 5,
      "over_rate": 0.83,
-     "actual": null,
+     "actual": 21.0,
      "call": "watch",
      "why": "underdog - teams that fall behind stop running",
      "fav_by": -9.5
@@ -2474,7 +2474,7 @@
      ],
      "over": 6,
      "over_rate": 0.43,
-     "actual": null,
+     "actual": 30.0,
      "call": "",
      "why": "",
      "fav_by": 9.5
@@ -2499,7 +2499,7 @@
      ],
      "over": 6,
      "over_rate": 0.5,
-     "actual": null,
+     "actual": 3.0,
      "call": "",
      "why": "",
      "fav_by": 9.5
@@ -2549,7 +2549,7 @@
      ],
      "over": 8,
      "over_rate": 0.8,
-     "actual": null,
+     "actual": 2.0,
      "call": "",
      "why": "line too small",
      "fav_by": 9.5
@@ -2574,7 +2574,7 @@
      ],
      "over": 2,
      "over_rate": 0.4,
-     "actual": null,
+     "actual": 53.0,
      "call": "",
      "why": "",
      "fav_by": -9.5
@@ -2599,7 +2599,7 @@
      ],
      "over": 4,
      "over_rate": 0.4,
-     "actual": null,
+     "actual": 33.0,
      "call": "",
      "why": "",
      "fav_by": -9.5
@@ -2624,7 +2624,7 @@
      ],
      "over": 4,
      "over_rate": 0.67,
-     "actual": null,
+     "actual": 23.0,
      "call": "",
      "why": "",
      "fav_by": -9.5
@@ -2649,7 +2649,7 @@
      ],
      "over": 2,
      "over_rate": 0.4,
-     "actual": null,
+     "actual": 10.0,
      "call": "",
      "why": "line too small",
      "fav_by": -9.5
@@ -2674,7 +2674,7 @@
      ],
      "over": 6,
      "over_rate": 0.55,
-     "actual": null,
+     "actual": 11.0,
      "call": "",
      "why": "",
      "fav_by": 9.5
@@ -2699,7 +2699,7 @@
      ],
      "over": 3,
      "over_rate": 0.75,
-     "actual": null,
+     "actual": 12.0,
      "call": "",
      "why": "line too small",
      "fav_by": 9.5
@@ -2724,13 +2724,13 @@
      ],
      "over": 4,
      "over_rate": 0.33,
-     "actual": null,
+     "actual": 83.0,
      "call": "",
      "why": "",
      "fav_by": -9.5
     }
    ],
-   "graded": false,
+   "graded": true,
    "checked_at": "2026-12-26T20:20Z"
   },
   {
