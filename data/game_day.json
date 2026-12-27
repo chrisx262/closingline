@@ -6876,18 +6876,18 @@
    "game": "SF @ KC",
    "kick": "2026-12-27T21:25:00+00:00",
    "spread": {
-    "KC": -3.0,
-    "SF": 3.0
+    "KC": -2.5,
+    "SF": 2.5
    },
    "total": 47.5,
    "weather": {
     "indoor": false,
     "bad": false,
-    "text": "40\u00b0F, wind 11 mph (gusts 28), rain/snow chance 0%",
-    "wind": 11,
+    "text": "41\u00b0F, wind 4 mph (gusts 5), rain/snow chance 0%",
+    "wind": 4,
     "rain": 0,
     "snow": 0.0,
-    "temp": 40
+    "temp": 41
    },
    "out": [],
    "rows": [
@@ -6897,9 +6897,9 @@
      "team": "KC",
      "opp": "SF",
      "stat": "pass_yds",
-     "line": 241.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 242.5,
+     "over_price": -113,
+     "under_price": -113,
      "n": 14,
      "floor": 109,
      "typical": 254.9,
@@ -6909,12 +6909,12 @@
       243,
       109
      ],
-     "over": 9,
-     "over_rate": 0.64,
+     "over": 8,
+     "over_rate": 0.57,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.0
+     "fav_by": -2.5
     },
     {
      "player": "Patrick Mahomes",
@@ -6923,8 +6923,8 @@
      "opp": "SF",
      "stat": "pass_attempts",
      "line": 34.5,
-     "over_price": -116,
-     "under_price": -111,
+     "over_price": -111,
+     "under_price": -120,
      "n": 14,
      "floor": 24,
      "typical": 33.2,
@@ -6939,7 +6939,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.0
+     "fav_by": -2.5
     },
     {
      "player": "Brock Purdy",
@@ -6947,9 +6947,9 @@
      "team": "SF",
      "opp": "KC",
      "stat": "pass_yds",
-     "line": 259.5,
+     "line": 253.5,
      "over_price": -114,
-     "under_price": -114,
+     "under_price": -113,
      "n": 13,
      "floor": 189,
      "typical": 263.5,
@@ -6959,12 +6959,12 @@
       217,
       327
      ],
-     "over": 7,
-     "over_rate": 0.54,
+     "over": 8,
+     "over_rate": 0.62,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.0
+     "fav_by": 2.5
     },
     {
      "player": "Brock Purdy",
@@ -6973,8 +6973,8 @@
      "opp": "KC",
      "stat": "pass_attempts",
      "line": 31.5,
-     "over_price": -109,
-     "under_price": -119,
+     "over_price": -116,
+     "under_price": -111,
      "n": 13,
      "floor": 22,
      "typical": 29.4,
@@ -6989,7 +6989,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.0
+     "fav_by": 2.5
     },
     {
      "player": "Kenneth Walker III",
@@ -6997,9 +6997,9 @@
      "team": "KC",
      "opp": "SF",
      "stat": "rush_yds",
-     "line": 80.5,
-     "over_price": -115,
-     "under_price": -113,
+     "line": 77.5,
+     "over_price": -112,
+     "under_price": -114,
      "n": 11,
      "floor": 36,
      "typical": 99.0,
@@ -7014,7 +7014,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.0
+     "fav_by": -2.5
     },
     {
      "player": "Kenneth Walker III",
@@ -7023,8 +7023,8 @@
      "opp": "SF",
      "stat": "rec_yds",
      "line": 16.5,
-     "over_price": -115,
-     "under_price": -111,
+     "over_price": -114,
+     "under_price": -113,
      "n": 10,
      "floor": 3,
      "typical": 20.9,
@@ -7039,7 +7039,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.0
+     "fav_by": -2.5
     },
     {
      "player": "Emmett Johnson",
@@ -7047,9 +7047,9 @@
      "team": "KC",
      "opp": "SF",
      "stat": "rush_yds",
-     "line": 10.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 8.5,
+     "over_price": -115,
+     "under_price": -111,
      "n": 6,
      "floor": 17,
      "typical": 57.8,
@@ -7064,7 +7064,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -3.0
+     "fav_by": -2.5
     },
     {
      "player": "Emmett Johnson",
@@ -7072,9 +7072,9 @@
      "team": "KC",
      "opp": "SF",
      "stat": "rec_yds",
-     "line": 10.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 8.5,
+     "over_price": -119,
+     "under_price": -108,
      "n": 9,
      "floor": 17,
      "typical": 35.1,
@@ -7089,7 +7089,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -3.0
+     "fav_by": -2.5
     },
     {
      "player": "Christian McCaffrey",
@@ -7097,7 +7097,7 @@
      "team": "SF",
      "opp": "KC",
      "stat": "rush_yds",
-     "line": 53.5,
+     "line": 57.5,
      "over_price": -114,
      "under_price": -114,
      "n": 14,
@@ -7109,12 +7109,12 @@
       69,
       39
      ],
-     "over": 9,
-     "over_rate": 0.64,
+     "over": 8,
+     "over_rate": 0.57,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.0
+     "fav_by": 2.5
     },
     {
      "player": "Christian McCaffrey",
@@ -7122,9 +7122,9 @@
      "team": "SF",
      "opp": "KC",
      "stat": "rec_yds",
-     "line": 37.5,
-     "over_price": -110,
-     "under_price": -118,
+     "line": 42.5,
+     "over_price": -113,
+     "under_price": -115,
      "n": 14,
      "floor": 13,
      "typical": 40.8,
@@ -7134,12 +7134,12 @@
       37,
       113
      ],
-     "over": 7,
-     "over_rate": 0.5,
+     "over": 6,
+     "over_rate": 0.43,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.0
+     "fav_by": 2.5
     },
     {
      "player": "Kaelon Black",
@@ -7147,9 +7147,9 @@
      "team": "SF",
      "opp": "KC",
      "stat": "rush_yds",
-     "line": 26.5,
+     "line": 27.5,
      "over_price": -114,
-     "under_price": -114,
+     "under_price": -113,
      "n": 12,
      "floor": 8,
      "typical": 37.9,
@@ -7164,7 +7164,32 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.0
+     "fav_by": 2.5
+    },
+    {
+     "player": "Kyle Juszczyk",
+     "pos": "RB",
+     "team": "SF",
+     "opp": "KC",
+     "stat": "rec_yds",
+     "line": 7.5,
+     "over_price": -115,
+     "under_price": -112,
+     "n": 8,
+     "floor": 0,
+     "typical": 13.0,
+     "ceiling": 28,
+     "last3": [
+      13,
+      11,
+      6
+     ],
+     "over": 6,
+     "over_rate": 0.75,
+     "actual": null,
+     "call": "",
+     "why": "line too small",
+     "fav_by": 2.5
     },
     {
      "player": "Rashee Rice",
@@ -7172,9 +7197,9 @@
      "team": "KC",
      "opp": "SF",
      "stat": "rec_yds",
-     "line": 36.5,
+     "line": 37.5,
      "over_price": -114,
-     "under_price": -114,
+     "under_price": -112,
      "n": 11,
      "floor": 7,
      "typical": 48.3,
@@ -7189,7 +7214,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.0
+     "fav_by": -2.5
     },
     {
      "player": "Josh Downs",
@@ -7197,9 +7222,9 @@
      "team": "KC",
      "opp": "SF",
      "stat": "rec_yds",
-     "line": 35.5,
-     "over_price": -115,
-     "under_price": -115,
+     "line": 36.5,
+     "over_price": -114,
+     "under_price": -113,
      "n": 6,
      "floor": 6,
      "typical": 35.5,
@@ -7214,7 +7239,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.0
+     "fav_by": -2.5
     },
     {
      "player": "Cyrus Allen",
@@ -7223,8 +7248,8 @@
      "opp": "SF",
      "stat": "rec_yds",
      "line": 17.5,
-     "over_price": -110,
-     "under_price": -116,
+     "over_price": -114,
+     "under_price": -113,
      "n": 8,
      "floor": 9,
      "typical": 26.5,
@@ -7239,7 +7264,7 @@
      "actual": null,
      "call": "OVER",
      "why": "typical 26, over in 6/8",
-     "fav_by": -3.0
+     "fav_by": -2.5
     },
     {
      "player": "Xavier Worthy",
@@ -7248,8 +7273,8 @@
      "opp": "SF",
      "stat": "rec_yds",
      "line": 12.5,
-     "over_price": -112,
-     "under_price": -115,
+     "over_price": -110,
+     "under_price": -118,
      "n": 14,
      "floor": 0,
      "typical": 25.7,
@@ -7264,32 +7289,107 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -3.0
+     "fav_by": -2.5
     },
     {
-     "player": "Mike Evans",
+     "player": "Keenan Allen",
      "pos": "WR",
      "team": "SF",
      "opp": "KC",
      "stat": "rec_yds",
-     "line": 62.5,
-     "over_price": -114,
-     "under_price": -114,
-     "n": 11,
-     "floor": 18,
-     "typical": 68.3,
-     "ceiling": 113,
+     "line": 44.5,
+     "over_price": -112,
+     "under_price": -115,
+     "n": 6,
+     "floor": 13,
+     "typical": 35.2,
+     "ceiling": 99,
      "last3": [
-      54,
-      18,
-      106
+      99,
+      29,
+      13
      ],
-     "over": 5,
-     "over_rate": 0.45,
+     "over": 2,
+     "over_rate": 0.33,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.0
+     "fav_by": 2.5
+    },
+    {
+     "player": "Jordan Watkins",
+     "pos": "WR",
+     "team": "SF",
+     "opp": "KC",
+     "stat": "rec_yds",
+     "line": 31.5,
+     "over_price": -114,
+     "under_price": -114,
+     "n": 5,
+     "floor": 30,
+     "typical": 55.0,
+     "ceiling": 86,
+     "last3": [
+      86,
+      49,
+      30
+     ],
+     "over": 4,
+     "over_rate": 0.8,
+     "actual": null,
+     "call": "OVER",
+     "why": "typical 55, over in 4/5",
+     "fav_by": 2.5
+    },
+    {
+     "player": "Demarcus Robinson",
+     "pos": "WR",
+     "team": "SF",
+     "opp": "KC",
+     "stat": "rec_yds",
+     "line": 17.5,
+     "over_price": -115,
+     "under_price": -111,
+     "n": 3,
+     "floor": 22,
+     "typical": 35.3,
+     "ceiling": 50,
+     "last3": [
+      50,
+      34,
+      22
+     ],
+     "over": 3,
+     "over_rate": 1.0,
+     "actual": null,
+     "call": "OVER",
+     "why": "typical 35, over in 3/3",
+     "fav_by": 2.5
+    },
+    {
+     "player": "Brandin Cooks",
+     "pos": "WR",
+     "team": "SF",
+     "opp": "KC",
+     "stat": "rec_yds",
+     "line": 2.5,
+     "over_price": -115,
+     "under_price": -112,
+     "n": 4,
+     "floor": 7,
+     "typical": 13.0,
+     "ceiling": 25,
+     "last3": [
+      13,
+      13,
+      25
+     ],
+     "over": 4,
+     "over_rate": 1.0,
+     "actual": null,
+     "call": "",
+     "why": "line too small",
+     "fav_by": 2.5
     },
     {
      "player": "Travis Kelce",
@@ -7297,9 +7397,9 @@
      "team": "KC",
      "opp": "SF",
      "stat": "rec_yds",
-     "line": 56.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 58.5,
+     "over_price": -113,
+     "under_price": -113,
      "n": 14,
      "floor": 14,
      "typical": 59.8,
@@ -7314,7 +7414,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.0
+     "fav_by": -2.5
     },
     {
      "player": "Noah Gray",
@@ -7322,9 +7422,9 @@
      "team": "KC",
      "opp": "SF",
      "stat": "rec_yds",
-     "line": 16.5,
-     "over_price": -116,
-     "under_price": -112,
+     "line": 15.5,
+     "over_price": -114,
+     "under_price": -115,
      "n": 11,
      "floor": 6,
      "typical": 24.9,
@@ -7339,7 +7439,7 @@
      "actual": null,
      "call": "OVER",
      "why": "typical 25, over in 8/11",
-     "fav_by": -3.0
+     "fav_by": -2.5
     },
     {
      "player": "George Kittle",
@@ -7347,9 +7447,9 @@
      "team": "SF",
      "opp": "KC",
      "stat": "rec_yds",
-     "line": 60.5,
-     "over_price": -115,
-     "under_price": -115,
+     "line": 67.5,
+     "over_price": -114,
+     "under_price": -114,
      "n": 14,
      "floor": 12,
      "typical": 55.2,
@@ -7364,12 +7464,11 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.0
+     "fav_by": 2.5
     }
    ],
    "graded": false,
-   "checked_at": "2026-12-24T13:29Z",
-   "preview": true
+   "checked_at": "2026-12-27T20:18Z"
   },
   {
    "id": "401873154",
