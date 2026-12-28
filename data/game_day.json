@@ -6413,7 +6413,7 @@
      ],
      "over": 1,
      "over_rate": 0.2,
-     "actual": null,
+     "actual": 241.0,
      "call": "",
      "why": "",
      "fav_by": 3.0
@@ -6438,7 +6438,7 @@
      ],
      "over": 2,
      "over_rate": 0.4,
-     "actual": null,
+     "actual": 35.0,
      "call": "",
      "why": "",
      "fav_by": 3.0
@@ -6463,7 +6463,7 @@
      ],
      "over": 6,
      "over_rate": 0.43,
-     "actual": null,
+     "actual": 225.0,
      "call": "",
      "why": "",
      "fav_by": -3.0
@@ -6488,7 +6488,7 @@
      ],
      "over": 7,
      "over_rate": 0.5,
-     "actual": null,
+     "actual": 35.0,
      "call": "watch",
      "why": "underdog - trailing teams keep throwing",
      "fav_by": -3.0
@@ -6513,7 +6513,7 @@
      ],
      "over": 5,
      "over_rate": 0.38,
-     "actual": null,
+     "actual": 101.0,
      "call": "",
      "why": "",
      "fav_by": 3.0
@@ -6538,7 +6538,7 @@
      ],
      "over": 7,
      "over_rate": 0.58,
-     "actual": null,
+     "actual": 28.0,
      "call": "",
      "why": "",
      "fav_by": 3.0
@@ -6563,7 +6563,7 @@
      ],
      "over": 11,
      "over_rate": 0.79,
-     "actual": null,
+     "actual": 56.0,
      "call": "",
      "why": "",
      "fav_by": 3.0
@@ -6588,7 +6588,7 @@
      ],
      "over": 5,
      "over_rate": 0.36,
-     "actual": null,
+     "actual": 51.0,
      "call": "",
      "why": "",
      "fav_by": -3.0
@@ -6613,7 +6613,7 @@
      ],
      "over": 5,
      "over_rate": 0.5,
-     "actual": null,
+     "actual": 44.0,
      "call": "",
      "why": "",
      "fav_by": -3.0
@@ -6638,7 +6638,7 @@
      ],
      "over": 9,
      "over_rate": 0.69,
-     "actual": null,
+     "actual": 8.0,
      "call": "",
      "why": "",
      "fav_by": 3.0
@@ -6688,7 +6688,7 @@
      ],
      "over": 4,
      "over_rate": 0.4,
-     "actual": null,
+     "actual": 5.0,
      "call": "",
      "why": "line too small",
      "fav_by": 3.0
@@ -6713,7 +6713,7 @@
      ],
      "over": 3,
      "over_rate": 0.23,
-     "actual": null,
+     "actual": 42.0,
      "call": "",
      "why": "",
      "fav_by": -3.0
@@ -6738,7 +6738,7 @@
      ],
      "over": 2,
      "over_rate": 0.4,
-     "actual": null,
+     "actual": 30.0,
      "call": "",
      "why": "",
      "fav_by": -3.0
@@ -6763,7 +6763,7 @@
      ],
      "over": 3,
      "over_rate": 0.43,
-     "actual": null,
+     "actual": 101.0,
      "call": "",
      "why": "",
      "fav_by": -3.0
@@ -6788,7 +6788,7 @@
      ],
      "over": 6,
      "over_rate": 0.6,
-     "actual": null,
+     "actual": 99.0,
      "call": "",
      "why": "",
      "fav_by": 3.0
@@ -6812,7 +6812,7 @@
      ],
      "over": 2,
      "over_rate": 1.0,
-     "actual": null,
+     "actual": 65.0,
      "call": "",
      "why": "fewer than 3 games",
      "fav_by": 3.0
@@ -6837,7 +6837,7 @@
      ],
      "over": 3,
      "over_rate": 0.3,
-     "actual": null,
+     "actual": 7.0,
      "call": "",
      "why": "",
      "fav_by": -3.0
@@ -6862,13 +6862,13 @@
      ],
      "over": 3,
      "over_rate": 0.3,
-     "actual": null,
+     "actual": 1.0,
      "call": "",
      "why": "line too small",
      "fav_by": -3.0
     }
    ],
-   "graded": false,
+   "graded": true,
    "checked_at": "2026-12-27T19:47Z"
   },
   {
@@ -7475,10 +7475,10 @@
    "game": "JAX @ DAL",
    "kick": "2026-12-28T01:20:00+00:00",
    "spread": {
-    "DAL": -3.75,
-    "JAX": 3.75
+    "DAL": -3.0,
+    "JAX": 3.0
    },
-   "total": 54.5,
+   "total": 56.5,
    "weather": {
     "indoor": true,
     "bad": false,
@@ -7492,9 +7492,9 @@
      "team": "DAL",
      "opp": "JAX",
      "stat": "pass_yds",
-     "line": 259.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 267.5,
+     "over_price": -112,
+     "under_price": -112,
      "n": 14,
      "floor": 175,
      "typical": 266.3,
@@ -7509,7 +7509,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.75
+     "fav_by": -3.0
     },
     {
      "player": "Dak Prescott",
@@ -7518,8 +7518,8 @@
      "opp": "JAX",
      "stat": "pass_attempts",
      "line": 34.5,
-     "over_price": -125,
-     "under_price": -108,
+     "over_price": -118,
+     "under_price": -110,
      "n": 14,
      "floor": 24,
      "typical": 34.9,
@@ -7534,7 +7534,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.75
+     "fav_by": -3.0
     },
     {
      "player": "Trevor Lawrence",
@@ -7542,9 +7542,9 @@
      "team": "JAX",
      "opp": "DAL",
      "stat": "pass_yds",
-     "line": 253.5,
-     "over_price": -115,
-     "under_price": -112,
+     "line": 258.5,
+     "over_price": -113,
+     "under_price": -113,
      "n": 12,
      "floor": 149,
      "typical": 245.6,
@@ -7554,12 +7554,12 @@
       149,
       175
      ],
-     "over": 5,
-     "over_rate": 0.42,
+     "over": 4,
+     "over_rate": 0.33,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.75
+     "fav_by": 3.0
     },
     {
      "player": "Trevor Lawrence",
@@ -7567,9 +7567,9 @@
      "team": "JAX",
      "opp": "DAL",
      "stat": "pass_attempts",
-     "line": 29.5,
-     "over_price": -116,
-     "under_price": -111,
+     "line": 30.5,
+     "over_price": -105,
+     "under_price": -124,
      "n": 12,
      "floor": 23,
      "typical": 31.9,
@@ -7584,7 +7584,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.75
+     "fav_by": 3.0
     },
     {
      "player": "Javonte Williams",
@@ -7592,9 +7592,9 @@
      "team": "DAL",
      "opp": "JAX",
      "stat": "rush_yds",
-     "line": 59.5,
-     "over_price": -114,
-     "under_price": -115,
+     "line": 53.5,
+     "over_price": -110,
+     "under_price": -119,
      "n": 14,
      "floor": 30,
      "typical": 64.3,
@@ -7604,12 +7604,12 @@
       32,
       65
      ],
-     "over": 8,
-     "over_rate": 0.57,
+     "over": 9,
+     "over_rate": 0.64,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.75
+     "fav_by": -3.0
     },
     {
      "player": "Javonte Williams",
@@ -7617,7 +7617,7 @@
      "team": "DAL",
      "opp": "JAX",
      "stat": "rec_yds",
-     "line": 12.5,
+     "line": 13.5,
      "over_price": -114,
      "under_price": -113,
      "n": 12,
@@ -7629,12 +7629,12 @@
       14,
       13
      ],
-     "over": 9,
-     "over_rate": 0.75,
+     "over": 8,
+     "over_rate": 0.67,
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -3.75
+     "fav_by": -3.0
     },
     {
      "player": "Bhayshul Tuten",
@@ -7642,9 +7642,9 @@
      "team": "JAX",
      "opp": "DAL",
      "stat": "rush_yds",
-     "line": 66.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 70.5,
+     "over_price": -125,
+     "under_price": -108,
      "n": 12,
      "floor": 29,
      "typical": 65.8,
@@ -7654,12 +7654,12 @@
       79,
       70
      ],
-     "over": 7,
-     "over_rate": 0.58,
+     "over": 6,
+     "over_rate": 0.5,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.75
+     "fav_by": 3.0
     },
     {
      "player": "Bhayshul Tuten",
@@ -7668,8 +7668,8 @@
      "opp": "DAL",
      "stat": "rec_yds",
      "line": 13.5,
-     "over_price": -117,
-     "under_price": -110,
+     "over_price": -113,
+     "under_price": -113,
      "n": 9,
      "floor": -3,
      "typical": 21.6,
@@ -7684,7 +7684,32 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 3.75
+     "fav_by": 3.0
+    },
+    {
+     "player": "Chris Rodriguez Jr.",
+     "pos": "RB",
+     "team": "JAX",
+     "opp": "DAL",
+     "stat": "rush_yds",
+     "line": 9.5,
+     "over_price": -110,
+     "under_price": -115,
+     "n": 9,
+     "floor": 13,
+     "typical": 30.0,
+     "ceiling": 55,
+     "last3": [
+      19,
+      38,
+      17
+     ],
+     "over": 9,
+     "over_rate": 1.0,
+     "actual": null,
+     "call": "",
+     "why": "line too small",
+     "fav_by": 3.0
     },
     {
      "player": "CeeDee Lamb",
@@ -7692,8 +7717,8 @@
      "team": "DAL",
      "opp": "JAX",
      "stat": "rec_yds",
-     "line": 87.5,
-     "over_price": -113,
+     "line": 88.5,
+     "over_price": -112,
      "under_price": -115,
      "n": 14,
      "floor": 9,
@@ -7709,7 +7734,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.75
+     "fav_by": -3.0
     },
     {
      "player": "George Pickens",
@@ -7717,9 +7742,9 @@
      "team": "DAL",
      "opp": "JAX",
      "stat": "rec_yds",
-     "line": 74.5,
-     "over_price": -114,
-     "under_price": -113,
+     "line": 73.5,
+     "over_price": -113,
+     "under_price": -115,
      "n": 13,
      "floor": 23,
      "typical": 72.0,
@@ -7734,7 +7759,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.75
+     "fav_by": -3.0
     },
     {
      "player": "Ryan Flournoy",
@@ -7742,9 +7767,9 @@
      "team": "DAL",
      "opp": "JAX",
      "stat": "rec_yds",
-     "line": 28.5,
+     "line": 29.5,
      "over_price": -115,
-     "under_price": -114,
+     "under_price": -112,
      "n": 12,
      "floor": 22,
      "typical": 41.9,
@@ -7759,7 +7784,7 @@
      "actual": null,
      "call": "OVER",
      "why": "typical 42, over in 9/12",
-     "fav_by": -3.75
+     "fav_by": -3.0
     },
     {
      "player": "KaVontae Turpin",
@@ -7767,9 +7792,9 @@
      "team": "DAL",
      "opp": "JAX",
      "stat": "rec_yds",
-     "line": 5.5,
-     "over_price": -114,
-     "under_price": -113,
+     "line": 4.5,
+     "over_price": -115,
+     "under_price": -114,
      "n": 4,
      "floor": 9,
      "typical": 16.0,
@@ -7784,7 +7809,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -3.75
+     "fav_by": -3.0
     },
     {
      "player": "Parker Washington",
@@ -7792,8 +7817,8 @@
      "team": "JAX",
      "opp": "DAL",
      "stat": "rec_yds",
-     "line": 73.5,
-     "over_price": -114,
+     "line": 80.5,
+     "over_price": -115,
      "under_price": -114,
      "n": 11,
      "floor": 7,
@@ -7809,7 +7834,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.75
+     "fav_by": 3.0
     },
     {
      "player": "Jakobi Meyers",
@@ -7817,9 +7842,9 @@
      "team": "JAX",
      "opp": "DAL",
      "stat": "rec_yds",
-     "line": 46.5,
+     "line": 47.5,
      "over_price": -114,
-     "under_price": -115,
+     "under_price": -113,
      "n": 13,
      "floor": 0,
      "typical": 55.3,
@@ -7834,7 +7859,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.75
+     "fav_by": 3.0
     },
     {
      "player": "Josh Cameron",
@@ -7842,9 +7867,9 @@
      "team": "JAX",
      "opp": "DAL",
      "stat": "rec_yds",
-     "line": 19.5,
-     "over_price": -110,
-     "under_price": -116,
+     "line": 16.5,
+     "over_price": -111,
+     "under_price": -115,
      "n": 10,
      "floor": 12,
      "typical": 37.0,
@@ -7859,7 +7884,7 @@
      "actual": null,
      "call": "OVER",
      "why": "typical 37, over in 8/10",
-     "fav_by": 3.75
+     "fav_by": 3.0
     },
     {
      "player": "Brian Thomas Jr",
@@ -7867,9 +7892,9 @@
      "team": "JAX",
      "opp": "DAL",
      "stat": "rec_yds",
-     "line": 13.5,
-     "over_price": -115,
-     "under_price": -111,
+     "line": 14.5,
+     "over_price": -114,
+     "under_price": -114,
      "n": 12,
      "floor": 0,
      "typical": 13.3,
@@ -7884,7 +7909,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 3.75
+     "fav_by": 3.0
     },
     {
      "player": "Brevyn Spann-Ford",
@@ -7892,9 +7917,9 @@
      "team": "DAL",
      "opp": "JAX",
      "stat": "rec_yds",
-     "line": 16.5,
-     "over_price": -110,
-     "under_price": -118,
+     "line": 17.5,
+     "over_price": -114,
+     "under_price": -113,
      "n": 10,
      "floor": 0,
      "typical": 19.6,
@@ -7909,7 +7934,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -3.75
+     "fav_by": -3.0
     },
     {
      "player": "Brenton Strange",
@@ -7917,9 +7942,9 @@
      "team": "JAX",
      "opp": "DAL",
      "stat": "rec_yds",
-     "line": 28.5,
-     "over_price": -115,
-     "under_price": -112,
+     "line": 29.5,
+     "over_price": -114,
+     "under_price": -114,
      "n": 12,
      "floor": 9,
      "typical": 35.5,
@@ -7934,7 +7959,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 3.75
+     "fav_by": 3.0
     },
     {
      "player": "Nate Boerkircher",
@@ -7942,9 +7967,9 @@
      "team": "JAX",
      "opp": "DAL",
      "stat": "rec_yds",
-     "line": 8.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 7.5,
+     "over_price": -116,
+     "under_price": -112,
      "n": 6,
      "floor": 8,
      "typical": 14.2,
@@ -7954,17 +7979,16 @@
       12,
       10
      ],
-     "over": 5,
-     "over_rate": 0.83,
+     "over": 6,
+     "over_rate": 1.0,
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": 3.75
+     "fav_by": 3.0
     }
    ],
    "graded": false,
-   "checked_at": "2026-12-24T13:29Z",
-   "preview": true
+   "checked_at": "2026-12-28T00:09Z"
   },
   {
    "id": "401873155",
