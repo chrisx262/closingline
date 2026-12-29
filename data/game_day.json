@@ -7995,8 +7995,8 @@
    "game": "NYG @ DET",
    "kick": "2026-12-29T01:15:00+00:00",
    "spread": {
-    "DET": 6.0,
-    "NYG": -6.0
+    "DET": 7.0,
+    "NYG": -7.0
    },
    "total": 50.5,
    "weather": {
@@ -8012,9 +8012,9 @@
      "team": "DET",
      "opp": "NYG",
      "stat": "pass_yds",
-     "line": 255.5,
-     "over_price": -115,
-     "under_price": -112,
+     "line": 257.5,
+     "over_price": -113,
+     "under_price": -113,
      "n": 14,
      "floor": 167,
      "typical": 263.4,
@@ -8029,7 +8029,7 @@
      "actual": null,
      "call": "OVER",
      "why": "typical 263, over in 10/14",
-     "fav_by": 6.0
+     "fav_by": 7.0
     },
     {
      "player": "Jared Goff",
@@ -8037,9 +8037,9 @@
      "team": "DET",
      "opp": "NYG",
      "stat": "pass_attempts",
-     "line": 32.5,
-     "over_price": -118,
-     "under_price": -110,
+     "line": 31.5,
+     "over_price": -120,
+     "under_price": -109,
      "n": 14,
      "floor": 25,
      "typical": 31.6,
@@ -8049,12 +8049,12 @@
       33,
       26
      ],
-     "over": 5,
-     "over_rate": 0.36,
+     "over": 7,
+     "over_rate": 0.5,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 6.0
+     "fav_by": 7.0
     },
     {
      "player": "Jahmyr Gibbs",
@@ -8062,9 +8062,9 @@
      "team": "DET",
      "opp": "NYG",
      "stat": "rush_yds",
-     "line": 109.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 104.5,
+     "over_price": -115,
+     "under_price": -111,
      "n": 13,
      "floor": 34,
      "typical": 111.9,
@@ -8079,7 +8079,7 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 6.0
+     "fav_by": 7.0
     },
     {
      "player": "Jahmyr Gibbs",
@@ -8087,9 +8087,9 @@
      "team": "DET",
      "opp": "NYG",
      "stat": "rec_yds",
-     "line": 36.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 35.5,
+     "over_price": -112,
+     "under_price": -112,
      "n": 12,
      "floor": 15,
      "typical": 43.3,
@@ -8104,7 +8104,32 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 6.0
+     "fav_by": 7.0
+    },
+    {
+     "player": "Sione Vaki",
+     "pos": "RB",
+     "team": "DET",
+     "opp": "NYG",
+     "stat": "rush_yds",
+     "line": 14.5,
+     "over_price": -110,
+     "under_price": -118,
+     "n": 7,
+     "floor": 11,
+     "typical": 31.8,
+     "ceiling": 65,
+     "last3": [
+      19,
+      50,
+      36
+     ],
+     "over": 6,
+     "over_rate": 0.86,
+     "actual": null,
+     "call": "",
+     "why": "line too small",
+     "fav_by": 7.0
     },
     {
      "player": "Cam Skattebo",
@@ -8112,7 +8137,7 @@
      "team": "NYG",
      "opp": "DET",
      "stat": "rush_yds",
-     "line": 48.5,
+     "line": 45.5,
      "over_price": -114,
      "under_price": -114,
      "n": 11,
@@ -8129,7 +8154,7 @@
      "actual": null,
      "call": "watch",
      "why": "underdog - teams that fall behind stop running",
-     "fav_by": -6.0
+     "fav_by": -7.0
     },
     {
      "player": "Tyrone Tracy Jr.",
@@ -8137,8 +8162,8 @@
      "team": "NYG",
      "opp": "DET",
      "stat": "rush_yds",
-     "line": 24.5,
-     "over_price": -113,
+     "line": 22.5,
+     "over_price": -114,
      "under_price": -114,
      "n": 3,
      "floor": 15,
@@ -8154,7 +8179,31 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -6.0
+     "fav_by": -7.0
+    },
+    {
+     "player": "Tyrone Tracy Jr.",
+     "pos": "RB",
+     "team": "NYG",
+     "opp": "DET",
+     "stat": "rec_yds",
+     "line": 8.5,
+     "over_price": -122,
+     "under_price": -108,
+     "n": 2,
+     "floor": 25,
+     "typical": 26.0,
+     "ceiling": 27,
+     "last3": [
+      25,
+      27
+     ],
+     "over": 2,
+     "over_rate": 1.0,
+     "actual": null,
+     "call": "",
+     "why": "fewer than 3 games",
+     "fav_by": -7.0
     },
     {
      "player": "Cam Skattebo",
@@ -8162,9 +8211,9 @@
      "team": "NYG",
      "opp": "DET",
      "stat": "rec_yds",
-     "line": 9.5,
-     "over_price": -112,
-     "under_price": -115,
+     "line": 7.5,
+     "over_price": -117,
+     "under_price": -110,
      "n": 5,
      "floor": 12,
      "typical": 24.3,
@@ -8179,31 +8228,7 @@
      "actual": null,
      "call": "",
      "why": "line too small",
-     "fav_by": -6.0
-    },
-    {
-     "player": "Tyrone Tracy Jr.",
-     "pos": "RB",
-     "team": "NYG",
-     "opp": "DET",
-     "stat": "rec_yds",
-     "line": 7.5,
-     "over_price": -118,
-     "under_price": -110,
-     "n": 2,
-     "floor": 25,
-     "typical": 26.0,
-     "ceiling": 27,
-     "last3": [
-      25,
-      27
-     ],
-     "over": 2,
-     "over_rate": 1.0,
-     "actual": null,
-     "call": "",
-     "why": "fewer than 3 games",
-     "fav_by": -6.0
+     "fav_by": -7.0
     },
     {
      "player": "Amon-Ra St. Brown",
@@ -8211,9 +8236,9 @@
      "team": "DET",
      "opp": "NYG",
      "stat": "rec_yds",
-     "line": 73.5,
-     "over_price": -114,
-     "under_price": -114,
+     "line": 68.5,
+     "over_price": -112,
+     "under_price": -115,
      "n": 14,
      "floor": 19,
      "typical": 79.4,
@@ -8223,12 +8248,37 @@
       92,
       34
      ],
-     "over": 7,
-     "over_rate": 0.5,
+     "over": 8,
+     "over_rate": 0.57,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": 6.0
+     "fav_by": 7.0
+    },
+    {
+     "player": "Jameson Williams",
+     "pos": "WR",
+     "team": "DET",
+     "opp": "NYG",
+     "stat": "rec_yds",
+     "line": 64.5,
+     "over_price": -113,
+     "under_price": -113,
+     "n": 14,
+     "floor": 28,
+     "typical": 62.3,
+     "ceiling": 132,
+     "last3": [
+      28,
+      132,
+      78
+     ],
+     "over": 6,
+     "over_rate": 0.43,
+     "actual": null,
+     "call": "",
+     "why": "",
+     "fav_by": 7.0
     },
     {
      "player": "Malik Nabers",
@@ -8236,9 +8286,9 @@
      "team": "NYG",
      "opp": "DET",
      "stat": "rec_yds",
-     "line": 64.5,
-     "over_price": -114,
-     "under_price": -113,
+     "line": 74.5,
+     "over_price": -115,
+     "under_price": -114,
      "n": 14,
      "floor": 1,
      "typical": 70.4,
@@ -8248,12 +8298,12 @@
       66,
       94
      ],
-     "over": 8,
-     "over_rate": 0.57,
+     "over": 6,
+     "over_rate": 0.43,
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -6.0
+     "fav_by": -7.0
     },
     {
      "player": "Malachi Fields",
@@ -8262,8 +8312,8 @@
      "opp": "DET",
      "stat": "rec_yds",
      "line": 36.5,
-     "over_price": -114,
-     "under_price": -113,
+     "over_price": -115,
+     "under_price": -112,
      "n": 14,
      "floor": 0,
      "typical": 33.7,
@@ -8278,7 +8328,55 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -6.0
+     "fav_by": -7.0
+    },
+    {
+     "player": "Jalin Hyatt",
+     "pos": "WR",
+     "team": "NYG",
+     "opp": "DET",
+     "stat": "rec_yds",
+     "line": 3.5,
+     "over_price": -111,
+     "under_price": -115,
+     "n": 1,
+     "floor": 4,
+     "typical": 4.0,
+     "ceiling": 4,
+     "last3": [
+      4
+     ],
+     "over": 1,
+     "over_rate": 1.0,
+     "actual": null,
+     "call": "",
+     "why": "fewer than 3 games",
+     "fav_by": -7.0
+    },
+    {
+     "player": "Sam LaPorta",
+     "pos": "TE",
+     "team": "DET",
+     "opp": "NYG",
+     "stat": "rec_yds",
+     "line": 41.5,
+     "over_price": -115,
+     "under_price": -112,
+     "n": 14,
+     "floor": 13,
+     "typical": 40.3,
+     "ceiling": 88,
+     "last3": [
+      23,
+      28,
+      13
+     ],
+     "over": 7,
+     "over_rate": 0.5,
+     "actual": null,
+     "call": "",
+     "why": "",
+     "fav_by": 7.0
     },
     {
      "player": "Isaiah Likely",
@@ -8287,8 +8385,8 @@
      "opp": "DET",
      "stat": "rec_yds",
      "line": 53.5,
-     "over_price": -115,
-     "under_price": -113,
+     "over_price": -112,
+     "under_price": -112,
      "n": 14,
      "floor": 12,
      "typical": 53.7,
@@ -8303,12 +8401,11 @@
      "actual": null,
      "call": "",
      "why": "",
-     "fav_by": -6.0
+     "fav_by": -7.0
     }
    ],
    "graded": false,
-   "checked_at": "2026-12-24T13:29Z",
-   "preview": true
+   "checked_at": "2026-12-29T00:08Z"
   }
  ],
  "week_picked": "2026-12-24T23:56Z"
