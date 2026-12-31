@@ -36,3 +36,7 @@ logged_at_utc,season,week,day,kind,event,player,pos,team,opp,stat,side,line,pric
 2026-12-27T16:46Z,2026,16,2026-12-27,game,401873150,Malik Willis,QB,MIA,LAC,pass_yds,Over,189.5,-114,"projection 203 vs line 189.5, worst-8 pass D",confirmed,win,233
 2026-12-27T16:46Z,2026,16,2026-12-27,game,401873148,Travis Etienne Jr.,RB,NO,ARI,rush_yds,Over,50.5,-113,"projection 73 vs line 50.5, favored, worst-8 run D (tested 21-10)",confirmed,win,55
 2026-12-27T19:47Z,2026,16,2026-12-27,game,401873152,Fernando Mendoza,QB,LV,TEN,pass_yds,Over,231.5,-115,"projection 248 vs line 231.5, worst-8 pass D",confirmed,win,241
+2026-12-31T03:38Z,2026,17,2027-01-02,week,401873158,Patrick Mahomes,QB,KC,LAC,pass_attempts,Under,32.5,-106,"favored vs a worst-8 pass D, line 3+ above typical (tested 16-5)",,,
+2026-12-31T03:38Z,2026,17,2027-01-03,week,401873164,Travis Etienne Jr.,RB,NO,ATL,rush_yds,Over,42.5,-113,"projection 76 vs line 42.5, favored, worst-8 run D (tested 21-10)",,,
+2026-12-31T03:38Z,2026,17,2027-01-03,week,401873162,Quinshon Judkins,RB,CLE,IND,rush_yds,Over,49.5,-114,"projection 72 vs line 49.5, favored, worst-8 run D (tested 21-10)",,,
+2026-12-31T03:38Z,2026,17,2027-01-03,week,401873161,Kyle McCord,QB,MIA,BUF,pass_yds,Over,181.5,-114,"projection 220 vs line 181.5, worst-8 pass D",,,
